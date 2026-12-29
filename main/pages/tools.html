@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="script-src 'self' data: gap: https: 'unsafe-inline';" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-straight/css/uicons-regular-straight.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-brands/css/uicons-brands.css'>
+    <script src="../js/saves.js"></script>
+    <script src="../js/buttons.js"></script>
+    <script src="../js/simpleSaveTool.js"></script>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/almHybrid.css">
+    <title>Bundle Studio | Save Tool</title>
+</head>
+<body>
+<div class="topbar" id="titlebar">
+    <div class="titleContainer">
+        <img src="../../src/icon.png" alt="Logo">
+        <span class="Title">Bundle Studio — Простой редактор сохранения</span>
+    </div>
+    <div class="windowActions">
+        <a class="Minimize" title="Свернуть" onclick="MinimizeApp()"><i class="fi fi-rs-window-minimize"></i></a>
+        <a class="Maximize" title="Развернуть" onclick="MaximizeApp()"><i class="fi fi-rs-window-restore"></i></a>
+        <a class="close" title="Закрыть" onclick="CloseApp()"><i class="fi fi-rs-cross"></i></a>
+    </div>
+</div>
+
+<div class="sidebar">
+    <hr class="hr-text" data-content="Главное меню">
+    <a class="pageLink" href="./home.html"><i class="fi fi-rs-house-chimney"></i> Главная (Home)</a>
+
+    <hr class="hr-text" data-content="Прицепы и Моды">
+    <a class="pageLink" href="./trailerDecoder.html"><i class="fi fi-rs-trailer"></i> 3 Прицепа <span class="hybrid-badge">DECODER</span></a>
+    <a class="pageLink" href="./trailerBuilder.html"><i class="fi fi-rs-settings-sliders"></i> Конструктор сцепок</a>
+    <a class="pageLink" href="./customCargo.html"><i class="fi fi-rs-box-open-full"></i> Свои грузы <span class="alm-badge">CARGO</span></a>
+    <a class="pageLink" href="./almHub.html"><i class="fi fi-rs-sparkles"></i> Project: ALM <span class="alm-badge">HUB</span></a>
+
+    <hr class="hr-text" data-content="Сохранение">
+    <a class="pageLink activeLink" href="./tools.html"><i class="fi fi-rs-tools"></i> Save Tool</a>
+
+    <hr class="hr-text" data-content="Система">
+    <a class="pageLink" href="./settings.html"><i class="fi fi-rs-settings"></i> Настройки</a>
+
+    <div class="sidebar-truck-footer">
+        <div class="sidebar-truck-footer-title"><i class="fi fi-rs-truck-side"></i> Bundle Studio</div>
+        <div class="sidebar-truck-footer-sub">ETS2 & ATS Modding Suite<br>Полная поддержка 3 прицепов</div>
+    </div>
+</div>
+
+<div class="main">
+    <div class="hybrid-page-wrap">
+        <!-- 1. Выбор сохранения -->
+        <div class="hybrid-card">
+            <div class="hybrid-header-row">
+                <div>
+                    <div class="hybrid-title"><i class="fi fi-rs-folder-open"></i> Выбор профиля и сохранения</div>
+                    <div class="hybrid-subtitle">Выберите профиль ETS2/ATS или откройте файл <code>game.sii</code> напрямую</div>
+                </div>
+                <button class="h-btn" id="selectFileBtn" type="button"><i class="fi fi-rs-file"></i> Открыть свой game.sii</button>
+            </div>
+            <div class="hybrid-toolbar">
+                <select id="profileSelect" class="h-select" style="flex:1; min-width:210px;">
+                    <option value="">Выберите профиль...</option>
+                </select>
+                <select id="saveSelect" class="h-select" style="flex:1; min-width:210px;">
+                    <option value="">Выберите сохранение...</option>
+                </select>
+                <button class="h-btn" onclick="refreshSaves()" title="Обновить список"><i class="fi fi-rs-refresh"></i></button>
+            </div>
+        </div>
+
+        <!-- 2. Быстрые действия в 1 клик + Деньги и Опыт -->
+        <div class="three-grid" style="grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); margin-bottom:14px;">
+            <!-- Деньги и Опыт -->
+            <div class="hybrid-card" style="margin-bottom:0;">
+                <div class="hybrid-title" style="margin-bottom:10px;"><i class="fi fi-rs-coins"></i> Деньги и Уровень (XP)</div>
+
+                <div class="unit-section" style="margin-bottom:10px;">
+                    <div class="hybrid-subtitle" style="margin-bottom:6px; font-weight:700;">Баланс денег (€):</div>
+                    <div class="hybrid-toolbar">
+                        <input type="number" id="simpleMoneyInput" class="h-input" style="flex:1;" placeholder="Сумма, например 10000000" value="10000000">
+                        <button class="h-btn h-btn-primary" onclick="applySimpleMoney()">Установить €</button>
+                    </div>
+                    <div class="hybrid-toolbar" style="margin-top:6px;">
+                        <button class="h-btn h-btn-sm" onclick="quickMoney(1000000)">1 000 000 €</button>
+                        <button class="h-btn h-btn-sm" onclick="quickMoney(10000000)">10 000 000 €</button>
+                        <button class="h-btn h-btn-sm" onclick="quickMoney(100000000)">100 000 000 €</button>
+                    </div>
+                </div>
+
+                <div class="unit-section">
+                    <div class="hybrid-subtitle" style="margin-bottom:6px; font-weight:700;">Очки опыта (XP):</div>
+                    <div class="hybrid-toolbar">
+                        <input type="number" id="simpleXpInput" class="h-input" style="flex:1;" placeholder="Опыт, например 580000" value="580000">
+                        <button class="h-btn h-btn-primary" onclick="applySimpleXP()">Установить XP</button>
+                    </div>
+                    <div class="hybrid-toolbar" style="margin-top:6px;">
+                        <button class="h-btn h-btn-sm" onclick="quickXP(150000)">~35 уровень</button>
+                        <button class="h-btn h-btn-sm" onclick="quickXP(580000)">100 уровень</button>
+                        <button class="h-btn h-btn-sm" onclick="quickXP(2000000)">Макс. уровень</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Действия в 1 клик -->
+            <div class="hybrid-card" style="margin-bottom:0;">
+                <div class="hybrid-title" style="margin-bottom:10px;"><i class="fi fi-rs-bolt"></i> Быстрые действия (в 1 клик)</div>
+                <div style="display:flex; flex-direction:column; gap:9px;">
+                    <button class="h-btn h-btn-primary" style="justify-content:flex-start; padding:11px 14px;" onclick="oneClickRepairAndFuel()">
+                        <i class="fi fi-rs-wrench-alt"></i> Починить тягач + все 3 прицепа и заправить 100%
+                    </button>
+
+                    <button class="h-btn h-btn-amber" style="justify-content:flex-start; padding:11px 14px;" onclick="oneClickSuperFuel()">
+                        <i class="fi fi-rs-gas-pump"></i> Супер-бак (Запас топлива 500%)
+                    </button>
+
+                    <button class="h-btn" style="justify-content:flex-start; padding:11px 14px;" onclick="oneClickUnlockSkills()">
+                        <i class="fi fi-rs-star"></i> Прокачать все навыки водителя на максимум
+                    </button>
+
+                    <button class="h-btn" style="justify-content:flex-start; padding:11px 14px;" onclick="oneClickDiscoverMap()">
+                        <i class="fi fi-rs-map-marker"></i> Открыть 100% карты и все города (ETS2 / ATS)
+                    </button>
+
+                    <button class="h-btn" style="justify-content:flex-start; padding:11px 14px;" onclick="oneClickDecryptSave()">
+                        <i class="fi fi-rs-unlock"></i> Расшифровать game.sii в обычный текст
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. Простая замена Двигателя и КПП (база Project: ALM ETS2 + ATS) -->
+        <div class="hybrid-card">
+            <div class="hybrid-header-row">
+                <div>
+                    <div class="hybrid-title"><i class="fi fi-rs-settings"></i> Быстрая замена Двигателя и КПП (730 / 750 / 770 л.с. на любой тягач)</div>
+                    <div class="hybrid-subtitle">Выберите марку донора (например Scania S 2016 или Volvo FH 2024) и установите двигатель или коробку на свой активный тягач</div>
+                </div>
+                <select id="simpleGameCatalog" class="h-select" onchange="populateSimpleTruckBrands()">
+                    <option value="ETS2">База тягачей ETS2</option>
+                    <option value="ATS">База тягачей ATS</option>
+                </select>
+            </div>
+
+            <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap:10px; align-items:end;">
+                <div>
+                    <div class="hybrid-subtitle" style="margin-bottom:4px;">1. Марка / Модель донора:</div>
+                    <select id="simpleBrandSelect" class="h-select" style="width:100%;" onchange="populateEnginesAndGearboxes()"></select>
+                </div>
+
+                <div>
+                    <div class="hybrid-subtitle" style="margin-bottom:4px;">2. Двигатель:</div>
+                    <div style="display:flex; gap:6px;">
+                        <select id="simpleEngineSelect" class="h-select" style="flex:1;"></select>
+                        <button class="h-btn h-btn-primary" onclick="applySimpleEngine()">Поставить</button>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="hybrid-subtitle" style="margin-bottom:4px;">3. Коробка передач (КПП):</div>
+                    <div style="display:flex; gap:6px;">
+                        <select id="simpleTransSelect" class="h-select" style="flex:1;"></select>
+                        <button class="h-btn h-btn-primary" onclick="applySimpleTransmission()">Поставить</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. Простой Экспорт / Импорт / Клонирование техники -->
+        <div class="hybrid-card">
+            <div class="hybrid-header-row">
+                <div>
+                    <div class="hybrid-title"><i class="fi fi-rs-truck-side"></i> Экспорт, Импорт и Клонирование техники</div>
+                    <div class="hybrid-subtitle">Копируйте или вставляйте готовые сборки тягачей и прицепов одной кнопкой</div>
+                </div>
+                <a class="h-btn h-btn-amber" href="./trailerDecoder.html"><i class="fi fi-rs-trailer"></i> Перейти к расшифровке 3 прицепов ➔</a>
+            </div>
+
+            <div class="hybrid-toolbar" style="margin-bottom:10px;">
+                <button class="h-btn" onclick="simpleExportTruck()"><i class="fi fi-rs-copy"></i> Скопировать код моего тягача</button>
+                <button class="h-btn" onclick="simpleExportTrailer()"><i class="fi fi-rs-copy"></i> Скопировать код моей сцепки</button>
+                <button class="h-btn" onclick="toggleSimpleImportBox()"><i class="fi fi-rs-download"></i> Вставить / Импортировать код...</button>
+                <button class="h-btn" onclick="simpleCloneByTmpId('truck')"><i class="fi fi-rs-users"></i> Клонировать тягач по TMP ID</button>
+                <button class="h-btn" onclick="simpleCloneByTmpId('trailer')"><i class="fi fi-rs-users"></i> Клонировать прицеп по TMP ID</button>
+            </div>
+
+            <div id="simpleImportArea" style="display:none; margin-top:10px;">
+                <textarea id="simpleCodeBox" class="h-textarea" rows="8" placeholder="Вставьте сюда SII-код полного тягача, прицепа или отдельной детали..."></textarea>
+                <div class="hybrid-toolbar" style="margin-top:8px;">
+                    <button class="h-btn h-btn-primary" onclick="simpleRunImport('truck')">Импортировать как Тягач</button>
+                    <button class="h-btn h-btn-primary" onclick="simpleRunImport('trailer')">Импортировать как Прицеп</button>
+                    <button class="h-btn" onclick="simpleRunImport('truck_part')">Добавить деталь на Тягач</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,244 @@
+trailer : _nameless.2ae.8277.e148 {
+ trailer_definition: _nameless.2af.1c23.aba8
+ oversize: false
+ cargo_mass: 0
+ cargo_damage: 0
+ virtual_rear_wheels_offset: 0
+ slave_trailer: null
+ is_private: false
+ trailer_body_wear: 0
+ trailer_body_wear_unfixable: 0
+ accessories: 25
+ accessories[0]: _nameless.2ae.89cf.b5d8
+ accessories[1]: _nameless.2ae.a5fd.9308
+ accessories[2]: _nameless.2ae.a5fd.9188
+ accessories[3]: _nameless.2ae.a5fd.9a88
+ accessories[4]: _nameless.2ae.a5fd.7688
+ accessories[5]: _nameless.2ae.a237.5998
+ accessories[6]: _nameless.2ae.a237.48f8
+ accessories[7]: _nameless.2ae.a237.5148
+ accessories[8]: _nameless.2ae.a237.5a08
+ accessories[9]: _nameless.2ae.a237.5c38
+ accessories[10]: _nameless.2ae.a237.4c08
+ accessories[11]: _nameless.2ae.a237.6108
+ accessories[12]: _nameless.2ae.a237.54c8
+ accessories[13]: _nameless.2ae.a237.4dc8
+ accessories[14]: _nameless.2ae.a237.6178
+ accessories[15]: _nameless.2ae.a237.4818
+ accessories[16]: _nameless.2ae.a237.4f88
+ accessories[17]: _nameless.2ae.89cf.bc38
+ accessories[18]: _nameless.2ae.89cf.ba58
+ accessories[19]: _nameless.2af.297f.2518
+ accessories[20]: _nameless.2ae.a5fd.7508
+ accessories[21]: _nameless.2ae.a5fd.7f88
+ accessories[22]: _nameless.2ae.a5fd.9b48
+ accessories[23]: _nameless.2ae.a5fd.96c8
+ accessories[24]: _nameless.2ae.a5fd.7c88
+ odometer: 0
+ odometer_float_part: 0
+ integrity_odometer: 0
+ integrity_odometer_float_part: 0
+ trip_fuel_l: 0
+ trip_fuel: 0
+ trip_recuperation_kwh: 0
+ trip_recuperation: 0
+ trip_distance_km: 0
+ trip_distance: 0
+ trip_time_min: 0
+ trip_time: 0
+ license_plate: "HH<offset hshift=4 vshift=-5><img src=/material/ui/lp/germany/b.mat color=FFFFFFFF><offset hshift=4 vshift=5>FR 690|germany"
+ chassis_wear: 0
+ chassis_wear_unfixable: 0
+ wheels_wear: 3
+ wheels_wear[0]: 0
+ wheels_wear[1]: 0
+ wheels_wear[2]: 0
+ wheels_wear_unfixable: 3
+ wheels_wear_unfixable[0]: 0
+ wheels_wear_unfixable[1]: 0
+ wheels_wear_unfixable[2]: 0
+ sliding_axle_offset: 0
+}
+
+vehicle_accessory : _nameless.2ae.89cf.b5d8 {
+ data_path: "/def/vehicle/trailer_owned/kogel.cool/data.sii"
+ refund: 0
+}
+
+vehicle_addon_accessory : _nameless.2ae.a5fd.9308 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/kogel.cool/accessory/markers/simple_13.sii"
+ refund: 440
+}
+
+vehicle_addon_accessory : _nameless.2ae.a5fd.9188 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/kogel.cool/accessory/r_bumper/simple.sii"
+ refund: 440
+}
+
+vehicle_addon_accessory : _nameless.2ae.a5fd.9a88 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/kogel.cool/accessory/r_fender/plastic_1_3.sii"
+ refund: 360
+}
+
+vehicle_addon_accessory : _nameless.2ae.a5fd.7688 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/kogel.cool/accessory/rear_body/bumper_rubber.sii"
+ refund: 500
+}
+
+vehicle_wheel_accessory : _nameless.2ae.a237.5998 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_65_r22_e.sii"
+ refund: 1800
+}
+
+vehicle_wheel_accessory : _nameless.2ae.a237.48f8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_120_01_matt_gray.sii"
+ refund: 1275
+}
+
+vehicle_wheel_accessory : _nameless.2ae.a237.5148 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/kogel_2.sii"
+ refund: 1050
+}
+
+vehicle_wheel_accessory : _nameless.2ae.a237.5a08 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/kogel_plastic.sii"
+ refund: 720
+}
+
+vehicle_wheel_accessory : _nameless.2ae.a237.5c38 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_65_r22_e.sii"
+ refund: 1800
+}
+
+vehicle_wheel_accessory : _nameless.2ae.a237.4c08 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_120_01_matt_gray.sii"
+ refund: 1275
+}
+
+vehicle_wheel_accessory : _nameless.2ae.a237.6108 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/kogel_2.sii"
+ refund: 1050
+}
+
+vehicle_wheel_accessory : _nameless.2ae.a237.54c8 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/kogel_plastic.sii"
+ refund: 720
+}
+
+vehicle_wheel_accessory : _nameless.2ae.a237.4dc8 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_65_r22_e.sii"
+ refund: 1800
+}
+
+vehicle_wheel_accessory : _nameless.2ae.a237.6178 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_120_01_matt_gray.sii"
+ refund: 1275
+}
+
+vehicle_wheel_accessory : _nameless.2ae.a237.4818 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/kogel_2.sii"
+ refund: 1050
+}
+
+vehicle_wheel_accessory : _nameless.2ae.a237.4f88 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/kogel_plastic.sii"
+ refund: 720
+}
+
+vehicle_accessory : _nameless.2ae.89cf.bc38 {
+ data_path: "/def/vehicle/trailer_owned/kogel.cool/chassis/ch_3_13.sii"
+ refund: 20000
+}
+
+vehicle_accessory : _nameless.2ae.89cf.ba58 {
+ data_path: "/def/vehicle/trailer_owned/kogel.cool/body/reefer_13.sii"
+ refund: 60000
+}
+
+vehicle_paint_job_accessory : _nameless.2af.297f.2518 {
+ mask_r_color: (1, 0, 0)
+ mask_g_color: (0, 1, 0)
+ mask_b_color: (0, 0, 1)
+ flake_color: (0, 1, 0)
+ flip_color: (1, 0, 0)
+ base_color: (&3ea7d289, 0, 0)
+ data_path: "/def/vehicle/trailer_owned/kogel.cool/paint_job/color_custom.sii"
+ refund: 5200
+}
+
+vehicle_addon_accessory : _nameless.2ae.a5fd.7508 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/kogel.cool/accessory/chs_f_l/pallet_box_paint_3_13.sii"
+ refund: 4000
+}
+
+vehicle_addon_accessory : _nameless.2ae.a5fd.7f88 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/kogel.cool/accessory/chs_r_l/box_paint.sii"
+ refund: 1400
+}
+
+vehicle_addon_accessory : _nameless.2ae.a5fd.9b48 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/kogel.cool/accessory/chs_r_r/box_paint.sii"
+ refund: 1400
+}
+
+vehicle_addon_accessory : _nameless.2ae.a5fd.96c8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/kogel.cool/accessory/chs_f_r/pallet_box_paint_3_13.sii"
+ refund: 4000
+}
+
+vehicle_addon_accessory : _nameless.2ae.a5fd.7c88 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/kogel.cool/accessory/f_body/tk_s_400.sii"
+ refund: 30000
+}
+

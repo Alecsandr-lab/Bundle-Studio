@@ -1,0 +1,199 @@
+trailer : _nameless.17c.138a.0b98 {
+ trailer_definition: _nameless.17b.cb67.bd78
+ oversize: false
+ cargo_mass: 0
+ cargo_damage: 0
+ virtual_rear_wheels_offset: 0
+ slave_trailer: null
+ is_private: false
+ trailer_body_wear: 0
+ trailer_body_wear_unfixable: 0
+ accessories: 20
+ accessories[0]: _nameless.17b.4174.a5b8
+ accessories[1]: _nameless.17c.2bf3.26e8
+ accessories[2]: _nameless.17b.4174.b278
+ accessories[3]: _nameless.17b.4174.a1f8
+ accessories[4]: _nameless.17c.2bf3.3168
+ accessories[5]: _nameless.17c.2bf3.29e8
+ accessories[6]: _nameless.17b.c864.d3f8
+ accessories[7]: _nameless.17c.2bf3.4368
+ accessories[8]: _nameless.17b.c8b9.2d88
+ accessories[9]: _nameless.17b.c8b9.2ed8
+ accessories[10]: _nameless.17b.c8b9.2a08
+ accessories[11]: _nameless.17b.c8b9.2f48
+ accessories[12]: _nameless.17b.c8b9.2998
+ accessories[13]: _nameless.17b.c8b9.3aa8
+ accessories[14]: _nameless.17b.c8b9.2848
+ accessories[15]: _nameless.17b.c8b9.3f78
+ accessories[16]: _nameless.17b.c8b9.3028
+ accessories[17]: _nameless.17b.c8b9.2928
+ accessories[18]: _nameless.17b.c8b9.3958
+ accessories[19]: _nameless.17b.c8b9.3098
+ odometer: 1475
+ odometer_float_part: &3d3b120b
+ integrity_odometer: 0
+ integrity_odometer_float_part: &371936aa
+ trip_fuel_l: 0
+ trip_fuel: 0
+ trip_recuperation_kwh: 0
+ trip_recuperation: 0
+ trip_distance_km: 0
+ trip_distance: 0
+ trip_time_min: 0
+ trip_time: 0
+ license_plate: "MPM 056|sweden"
+ chassis_wear: 0
+ chassis_wear_unfixable: 0
+ wheels_wear: 3
+ wheels_wear[0]: 0
+ wheels_wear[1]: 0
+ wheels_wear[2]: 0
+ wheels_wear_unfixable: 3
+ wheels_wear_unfixable[0]: 0
+ wheels_wear_unfixable[1]: 0
+ wheels_wear_unfixable[2]: 0
+ sliding_axle_offset: 0
+}
+
+vehicle_accessory : _nameless.17b.4174.a5b8 {
+ data_path: "/def/vehicle/trailer_owned/scs.log/data.sii"
+ refund: 0
+}
+
+vehicle_addon_accessory : _nameless.17c.2bf3.26e8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.log/accessory/trlr_cables/bd_log.sii"
+ refund: 0
+}
+
+vehicle_accessory : _nameless.17b.4174.b278 {
+ data_path: "/def/vehicle/trailer_owned/scs.log/chassis/ch_3_bd.sii"
+ refund: 22000
+}
+
+vehicle_accessory : _nameless.17b.4174.a1f8 {
+ data_path: "/def/vehicle/trailer_owned/scs.log/body/steel_78.sii"
+ refund: 8000
+}
+
+vehicle_addon_accessory : _nameless.17c.2bf3.3168 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.log/accessory/f_body/cage.sii"
+ refund: 2000
+}
+
+vehicle_addon_accessory : _nameless.17c.2bf3.29e8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.log/accessory/markers/exclusive_78.sii"
+ refund: 760
+}
+
+vehicle_paint_job_accessory : _nameless.17b.c864.d3f8 {
+ mask_r_color: (1, 0, 0)
+ mask_g_color: (0, 1, 0)
+ mask_b_color: (0, 0, 1)
+ flake_color: (0, 1, 0)
+ flip_color: (1, 0, 0)
+ base_color: (&3ea7d289, 0, 0)
+ data_path: "/def/vehicle/trailer_owned/scs.log/paint_job/color4.sii"
+ refund: 5200
+}
+
+vehicle_addon_accessory : _nameless.17c.2bf3.4368 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.log/accessory/r_bumper/euro_3_bd.sii"
+ refund: 440
+}
+
+vehicle_wheel_accessory : _nameless.17b.c8b9.2d88 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.17b.c8b9.2ed8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.17b.c8b9.2a08 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.17b.c8b9.2f48 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+
+vehicle_wheel_accessory : _nameless.17b.c8b9.2998 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.17b.c8b9.3aa8 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.17b.c8b9.2848 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.17b.c8b9.3f78 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+
+vehicle_wheel_accessory : _nameless.17b.c8b9.3028 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.17b.c8b9.2928 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.17b.c8b9.3958 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.17b.c8b9.3098 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+

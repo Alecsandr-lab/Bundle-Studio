@@ -1,0 +1,129 @@
+trailer : _nameless.222.5a2e.2a28 {
+ trailer_definition: _nameless.222.5896.c808
+ oversize: false
+ cargo_mass: 0
+ cargo_damage: 0
+ virtual_rear_wheels_offset: 0
+ slave_trailer: null
+ is_private: false
+ trailer_body_wear: 0
+ trailer_body_wear_unfixable: 0
+ accessories: 12
+ accessories[0]: _nameless.222.6096.b658
+ accessories[1]: _nameless.222.6096.bad8
+ accessories[2]: _nameless.222.6096.aa58
+ accessories[3]: _nameless.222.05b5.6e18
+ accessories[4]: _nameless.221.b5d0.c9c8
+ accessories[5]: _nameless.221.b5d0.cf08
+ accessories[6]: _nameless.221.b5d0.cbf8
+ accessories[7]: _nameless.221.b5d0.d0c8
+ accessories[8]: _nameless.221.b5d0.c418
+ accessories[9]: _nameless.221.b5d0.cc68
+ accessories[10]: _nameless.221.b5d0.d4b8
+ accessories[11]: _nameless.221.b5d0.d528
+ odometer: 0
+ odometer_float_part: &35bcd76d
+ integrity_odometer: 0
+ integrity_odometer_float_part: &35bcd76d
+ trip_fuel_l: 0
+ trip_fuel: 0
+ trip_recuperation_kwh: 0
+ trip_recuperation: 0
+ trip_distance_km: 0
+ trip_distance: 0
+ trip_time_min: 0
+ trip_time: 0
+ license_plate: "HH<offset hshift=4 vshift=-5><img src=/material/ui/lp/germany/b.mat color=FFFFFFFF><offset hshift=4 vshift=5>BK 171|germany"
+ chassis_wear: 0
+ chassis_wear_unfixable: 0
+ wheels_wear: 2
+ wheels_wear[0]: 0
+ wheels_wear[1]: 0
+ wheels_wear_unfixable: 2
+ wheels_wear_unfixable[0]: 0
+ wheels_wear_unfixable[1]: 0
+ sliding_axle_offset: 0
+}
+
+vehicle_accessory : _nameless.222.6096.b658 {
+ data_path: "/def/vehicle/trailer_owned/scs.box/data.sii"
+ refund: 0
+}
+
+vehicle_accessory : _nameless.222.6096.bad8 {
+ data_path: "/def/vehicle/trailer/panel_transporter/chassis_floor.sii"
+ refund: 0
+}
+
+vehicle_accessory : _nameless.222.6096.aa58 {
+ data_path: "/def/vehicle/trailer_owned/scs.gooseneck/body/cont_20.sii"
+ refund: 0
+}
+
+vehicle_paint_job_accessory : _nameless.222.05b5.6e18 {
+ mask_r_color: (1, 0, 0)
+ mask_g_color: (0, 1, 0)
+ mask_b_color: (0, 0, 1)
+ flake_color: (0, 1, 0)
+ flip_color: (1, 0, 0)
+ base_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.box/paint_job/color_custom.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.221.b5d0.c9c8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.221.b5d0.cf08 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.221.b5d0.cbf8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.221.b5d0.d0c8 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.221.b5d0.c418 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.221.b5d0.cc68 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.221.b5d0.d4b8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.221.b5d0.d528 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 0
+}
+

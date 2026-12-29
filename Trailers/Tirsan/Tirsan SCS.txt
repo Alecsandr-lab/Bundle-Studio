@@ -1,0 +1,244 @@
+trailer : _nameless.1c6.ee35.b4e8 {
+ trailer_definition: _nameless.1c6.10da.de48
+ oversize: false
+ cargo_mass: 0
+ cargo_damage: 0
+ virtual_rear_wheels_offset: 0
+ slave_trailer: null
+ is_private: false
+ trailer_body_wear: 0
+ trailer_body_wear_unfixable: 0
+ accessories: 25
+ accessories[0]: _nameless.1c6.c911.6048
+ accessories[1]: _nameless.1c7.6712.a0f8
+ accessories[2]: _nameless.1c7.79b2.afd8
+ accessories[3]: _nameless.1c7.79b2.b898
+ accessories[4]: _nameless.1c7.79b2.b9e8
+ accessories[5]: _nameless.1c7.79b2.d968
+ accessories[6]: _nameless.1c7.79b2.c388
+ accessories[7]: _nameless.1c7.79b2.dea8
+ accessories[8]: _nameless.1c7.79b2.c3f8
+ accessories[9]: _nameless.1c7.79b2.c698
+ accessories[10]: _nameless.1c7.79b2.ccb8
+ accessories[11]: _nameless.1c7.79b2.ce08
+ accessories[12]: _nameless.1c7.79b2.e298
+ accessories[13]: _nameless.1c7.79b2.eb58
+ accessories[14]: _nameless.1c6.fdc6.34c8
+ accessories[15]: _nameless.1c6.fdc6.5bc8
+ accessories[16]: _nameless.1c6.fdc6.46c8
+ accessories[17]: _nameless.1c6.fdc6.5808
+ accessories[18]: _nameless.1c6.c911.5f88
+ accessories[19]: _nameless.1c6.c911.60a8
+ accessories[20]: _nameless.1c6.fdc6.5508
+ accessories[21]: _nameless.1c6.fdc6.4188
+ accessories[22]: _nameless.1c6.fdc6.3a08
+ accessories[23]: _nameless.1c6.fdc6.4308
+ accessories[24]: _nameless.1c6.fdc6.4488
+ odometer: 0
+ odometer_float_part: &3623d04e
+ integrity_odometer: 0
+ integrity_odometer_float_part: &3623d04e
+ trip_fuel_l: 0
+ trip_fuel: 0
+ trip_recuperation_kwh: 0
+ trip_recuperation: 0
+ trip_distance_km: 0
+ trip_distance: 0
+ trip_time_min: 0
+ trip_time: 0
+ license_plate: "RUC 286|sweden"
+ chassis_wear: 0
+ chassis_wear_unfixable: 0
+ wheels_wear: 3
+ wheels_wear[0]: 0
+ wheels_wear[1]: 0
+ wheels_wear[2]: 0
+ wheels_wear_unfixable: 3
+ wheels_wear_unfixable[0]: 0
+ wheels_wear_unfixable[1]: 0
+ wheels_wear_unfixable[2]: 0
+ sliding_axle_offset: 0
+}
+
+vehicle_accessory : _nameless.1c6.c911.6048 {
+ data_path: "/def/vehicle/trailer_owned/tirsan.scs/data.sii"
+ refund: 0
+}
+
+vehicle_paint_job_accessory : _nameless.1c7.6712.a0f8 {
+ mask_r_color: (1, 0, 0)
+ mask_g_color: (0, 1, 0)
+ mask_b_color: (0, 0, 1)
+ flake_color: (0, 1, 0)
+ flip_color: (1, 0, 0)
+ base_color: (&3ea7d289, 0, 0)
+ data_path: "/def/vehicle/trailer_owned/tirsan.scs/paint_job/color.sii"
+ refund: 5200
+}
+
+vehicle_wheel_accessory : _nameless.1c7.79b2.afd8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c7.79b2.b898 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c7.79b2.b9e8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.1c7.79b2.d968 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+
+vehicle_wheel_accessory : _nameless.1c7.79b2.c388 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c7.79b2.dea8 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c7.79b2.c3f8 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.1c7.79b2.c698 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+
+vehicle_wheel_accessory : _nameless.1c7.79b2.ccb8 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c7.79b2.ce08 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c7.79b2.e298 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.1c7.79b2.eb58 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+
+vehicle_addon_accessory : _nameless.1c6.fdc6.34c8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/tirsan.scs/accessory/markers/simple_13.sii"
+ refund: 440
+}
+
+vehicle_addon_accessory : _nameless.1c6.fdc6.5bc8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/tirsan.scs/accessory/r_bumper/simple.sii"
+ refund: 440
+}
+
+vehicle_addon_accessory : _nameless.1c6.fdc6.46c8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/tirsan.scs/accessory/rear_body/bumper_rubber.sii"
+ refund: 700
+}
+
+vehicle_addon_accessory : _nameless.1c6.fdc6.5808 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/tirsan.scs/accessory/r_fender/plastic_1_3.sii"
+ refund: 360
+}
+
+vehicle_accessory : _nameless.1c6.c911.5f88 {
+ data_path: "/def/vehicle/trailer_owned/tirsan.scs/chassis/ch_3_13.sii"
+ refund: 20000
+}
+
+vehicle_accessory : _nameless.1c6.c911.60a8 {
+ data_path: "/def/vehicle/trailer_owned/tirsan.scs/body/curtain_side_boards_al_2.sii"
+ refund: 5000
+}
+
+vehicle_addon_accessory : _nameless.1c6.fdc6.5508 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/tirsan.scs/accessory/chs_f_l/sideskirt_1_foodbox_3_13.sii"
+ refund: 2200
+}
+
+vehicle_addon_accessory : _nameless.1c6.fdc6.4188 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/tirsan.scs/accessory/l_body/extinguisher.sii"
+ refund: 140
+}
+
+vehicle_addon_accessory : _nameless.1c6.fdc6.3a08 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/tirsan.scs/accessory/chs_f_r/sideskirt_1_box_steel_3_13.sii"
+ refund: 1400
+}
+
+vehicle_addon_accessory : _nameless.1c6.fdc6.4308 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/tirsan.scs/accessory/chs_r_l/box_plastic_60.sii"
+ refund: 400
+}
+
+vehicle_addon_accessory : _nameless.1c6.fdc6.4488 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/tirsan.scs/accessory/chs_r_r/box_plastic_60.sii"
+ refund: 400
+}
+

@@ -1,0 +1,226 @@
+trailer : _nameless.2ad.c0de.8ce8 {
+ trailer_definition: _nameless.2ae.e5e4.eaf8
+ oversize: false
+ cargo_mass: 0
+ cargo_damage: 0
+ virtual_rear_wheels_offset: 0
+ slave_trailer: null
+ is_private: false
+ trailer_body_wear: 0
+ trailer_body_wear_unfixable: 0
+ accessories: 23
+ accessories[0]: _nameless.2ae.ae72.70f8
+ accessories[1]: _nameless.2ae.ae72.6c18
+ accessories[2]: _nameless.2ae.ae72.7b18
+ accessories[3]: _nameless.2ae.7f7c.f8a8
+ accessories[4]: _nameless.2ae.7f7c.fbb8
+ accessories[5]: _nameless.2ae.7f7c.fc98
+ accessories[6]: _nameless.2ae.7f7c.eb88
+ accessories[7]: _nameless.2ae.7f7c.f528
+ accessories[8]: _nameless.2ae.7f7c.ee28
+ accessories[9]: _nameless.2ae.7f7c.ef08
+ accessories[10]: _nameless.2ae.7f7c.f1a8
+ accessories[11]: _nameless.2ae.7f7c.f288
+ accessories[12]: _nameless.2ae.7f7c.f2f8
+ accessories[13]: _nameless.2ae.7f7c.f3d8
+ accessories[14]: _nameless.2ae.7f7d.1898
+ accessories[15]: _nameless.2ad.dd88.d748
+ accessories[16]: _nameless.2ad.dd88.d148
+ accessories[17]: _nameless.2ad.dd88.e108
+ accessories[18]: _nameless.2ad.c61b.2db8
+ accessories[19]: _nameless.2ad.dd88.d388
+ accessories[20]: _nameless.2ad.dd88.e7c8
+ accessories[21]: _nameless.2ad.dd88.d988
+ accessories[22]: _nameless.2ad.dd88.f488
+ odometer: 0
+ odometer_float_part: &3591c0bb
+ integrity_odometer: 0
+ integrity_odometer_float_part: &3591c0bb
+ trip_fuel_l: 0
+ trip_fuel: 0
+ trip_recuperation_kwh: 0
+ trip_recuperation: 0
+ trip_distance_km: 0
+ trip_distance: 0
+ trip_time_min: 0
+ trip_time: 0
+ license_plate: "HH<offset hshift=4 vshift=-5><img src=/material/ui/lp/germany/b.mat color=FFFFFFFF><offset hshift=4 vshift=5>TG 65|germany"
+ chassis_wear: 0
+ chassis_wear_unfixable: 0
+ wheels_wear: 3
+ wheels_wear[0]: 0
+ wheels_wear[1]: 0
+ wheels_wear[2]: 0
+ wheels_wear_unfixable: 3
+ wheels_wear_unfixable[0]: 0
+ wheels_wear_unfixable[1]: 0
+ wheels_wear_unfixable[2]: 0
+ sliding_axle_offset: 0
+}
+
+vehicle_accessory : _nameless.2ae.ae72.70f8 {
+ data_path: "/def/vehicle/trailer_owned/wielton.bulkm/data.sii"
+ refund: 0
+}
+
+vehicle_accessory : _nameless.2ae.ae72.6c18 {
+ data_path: "/def/vehicle/trailer_owned/wielton.bulkm/chassis/ch_3_single_leg.sii"
+ refund: 20000
+}
+
+vehicle_accessory : _nameless.2ae.ae72.7b18 {
+ data_path: "/def/vehicle/trailer_owned/wielton.bulkm/body/dumper.sii"
+ refund: 25000
+}
+
+vehicle_wheel_accessory : _nameless.2ae.7f7c.f8a8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.2ae.7f7c.fbb8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.2ae.7f7c.fc98 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.2ae.7f7c.eb88 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+
+vehicle_wheel_accessory : _nameless.2ae.7f7c.f528 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.2ae.7f7c.ee28 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.2ae.7f7c.ef08 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.2ae.7f7c.f1a8 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+
+vehicle_wheel_accessory : _nameless.2ae.7f7c.f288 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.2ae.7f7c.f2f8 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.2ae.7f7c.f3d8 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.2ae.7f7d.1898 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+
+vehicle_addon_accessory : _nameless.2ad.dd88.d748 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/wielton.bulkm/accessory/markers/simple.sii"
+ refund: 440
+}
+
+vehicle_addon_accessory : _nameless.2ad.dd88.d148 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/wielton.bulkm/accessory/r_fender/plastic.sii"
+ refund: 360
+}
+
+vehicle_addon_accessory : _nameless.2ad.dd88.e108 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/wielton.bulkm/accessory/m_mudflap/logo_1.sii"
+ refund: 400
+}
+
+vehicle_paint_job_accessory : _nameless.2ad.c61b.2db8 {
+ mask_r_color: (1, 0, 0)
+ mask_g_color: (0, 1, 0)
+ mask_b_color: (0, 0, 1)
+ flake_color: (0, 1, 0)
+ flip_color: (1, 0, 0)
+ base_color: (&3ea7d289, 0, 0)
+ data_path: "/def/vehicle/trailer_owned/wielton.bulkm/paint_job/color.sii"
+ refund: 5200
+}
+
+vehicle_addon_accessory : _nameless.2ad.dd88.d388 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/wielton.bulkm/accessory/chs_f_l/cage_paint.sii"
+ refund: 900
+}
+
+vehicle_addon_accessory : _nameless.2ad.dd88.e7c8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/wielton.bulkm/accessory/chs_f_r/cage_paint.sii"
+ refund: 900
+}
+
+vehicle_addon_accessory : _nameless.2ad.dd88.d988 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/wielton.bulkm/accessory/r_bumper/exclusive.sii"
+ refund: 1200
+}
+
+vehicle_addon_accessory : _nameless.2ad.dd88.f488 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/wielton.bulkm/accessory/rear_body/door_2.sii"
+ refund: 6000
+}
+

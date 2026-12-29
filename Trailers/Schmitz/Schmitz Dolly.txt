@@ -1,0 +1,140 @@
+trailer : _nameless.26a.da3d.9fc8 {
+ trailer_definition: null
+ oversize: false
+ cargo_mass: 0
+ cargo_damage: 0
+ virtual_rear_wheels_offset: 0
+ slave_trailer: null
+ is_private: false
+ trailer_body_wear: 0
+ trailer_body_wear_unfixable: 0
+ accessories: 13
+ accessories[0]: _nameless.26a.aa54.b698
+ accessories[1]: _nameless.26a.ac46.a118
+ accessories[2]: _nameless.26a.e745.6e38
+ accessories[3]: _nameless.26a.e745.5bd8
+ accessories[4]: _nameless.26a.e745.5c48
+ accessories[5]: _nameless.26a.e745.5cb8
+ accessories[6]: _nameless.26a.e745.8bf8
+ accessories[7]: _nameless.26a.e745.8c68
+ accessories[8]: _nameless.26a.e745.8728
+ accessories[9]: _nameless.26a.e745.8808
+ accessories[10]: _nameless.26a.aa54.d738
+ accessories[11]: _nameless.26a.db90.7148
+ accessories[12]: _nameless.26a.db90.6788
+ odometer: 0
+ odometer_float_part: 0
+ integrity_odometer: 0
+ integrity_odometer_float_part: 0
+ trip_fuel_l: 0
+ trip_fuel: 0
+ trip_recuperation_kwh: 0
+ trip_recuperation: 0
+ trip_distance_km: 0
+ trip_distance: 0
+ trip_time_min: 0
+ trip_time: 0
+ license_plate: "RTX 764|sweden"
+ chassis_wear: 0
+ chassis_wear_unfixable: 0
+ wheels_wear: 2
+ wheels_wear[0]: 0
+ wheels_wear[1]: 0
+ wheels_wear_unfixable: 2
+ wheels_wear_unfixable[0]: 0
+ wheels_wear_unfixable[1]: 0
+ sliding_axle_offset: 0
+}
+
+vehicle_accessory : _nameless.26a.aa54.b698 {
+ data_path: "/def/vehicle/trailer_owned/schmitz.scs/data.sii"
+ refund: 0
+}
+
+vehicle_paint_job_accessory : _nameless.26a.ac46.a118 {
+ mask_r_color: (1, &3f17311a, &3db59147)
+ mask_g_color: (&3e8a7c9e, &3e8a7c9e, &3e9c2507)
+ mask_b_color: (1, 1, 1)
+ flake_color: (&3b83ec89, &3df4d595, &3f00bba1)
+ flip_color: (&3ac7192f, &3c0c692f, &3d02a561)
+ base_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/schmitz.scs/paint_job/schmitz.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.26a.e745.6e38 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_65_r22_e.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.26a.e745.5bd8 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_65_r22_e.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.26a.e745.5c48 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_120_01.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.26a.e745.5cb8 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_120_01.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.26a.e745.8bf8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/schmitz_plastic.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.26a.e745.8c68 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/schmitz.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.26a.e745.8728 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/schmitz.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.26a.e745.8808 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/schmitz_plastic.sii"
+ refund: 0
+}
+
+vehicle_accessory : _nameless.26a.aa54.d738 {
+ data_path: "/def/vehicle/trailer_owned/schmitz.scs/chassis/dolly.sii"
+ refund: 0
+}
+
+vehicle_addon_accessory : _nameless.26a.db90.7148 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/schmitz.scs/accessory/r_bumper/simple_dolly.sii"
+ refund: 0
+}
+
+vehicle_addon_accessory : _nameless.26a.db90.6788 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/schmitz.scs/accessory/trlr_cables/cables_dolly.sii"
+ refund: 0
+}

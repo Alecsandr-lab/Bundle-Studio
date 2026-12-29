@@ -1,0 +1,15 @@
+trailer_def : _nameless.12e.9c43.bb08 {
+ trailer: ""
+ gross_trailer_weight_limit: 84000
+ chassis_mass: 12700
+ body_mass: 600
+ axles: 8
+ volume: 174
+ body_type: log
+ chain_type: single
+ country_validity: 0
+ mass_ratio: 1
+ mass_ratio[0]: &3ee66666
+ length: &41e4cccd
+ source_name: "trailer_def.scs.log.hct_3_2_3.wood"
+}

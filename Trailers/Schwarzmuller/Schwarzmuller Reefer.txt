@@ -1,0 +1,235 @@
+trailer : _nameless.2af.111a.5bf8 {
+ trailer_definition: _nameless.2ae.af92.4b98
+ oversize: false
+ cargo_mass: 0
+ cargo_damage: 0
+ virtual_rear_wheels_offset: 0
+ slave_trailer: null
+ is_private: false
+ trailer_body_wear: 0
+ trailer_body_wear_unfixable: 0
+ accessories: 24
+ accessories[0]: _nameless.2ae.2220.e508
+ accessories[1]: _nameless.2ae.2220.ece8
+ accessories[2]: _nameless.2ae.2220.f5e8
+ accessories[3]: _nameless.2ae.2241.07a8
+ accessories[4]: _nameless.2ae.2241.06e8
+ accessories[5]: _nameless.2ae.2241.0da8
+ accessories[6]: _nameless.2ae.32db.8188
+ accessories[7]: _nameless.2ae.32db.74d8
+ accessories[8]: _nameless.2ae.32db.75b8
+ accessories[9]: _nameless.2ae.32db.7628
+ accessories[10]: _nameless.2ae.32db.7778
+ accessories[11]: _nameless.2ae.32db.9d88
+ accessories[12]: _nameless.2ae.32db.9c38
+ accessories[13]: _nameless.2ae.32db.a568
+ accessories[14]: _nameless.2ae.32db.9688
+ accessories[15]: _nameless.2ae.32db.a728
+ accessories[16]: _nameless.2ae.32db.93e8
+ accessories[17]: _nameless.2ae.32db.9df8
+ accessories[18]: _nameless.2ae.8e31.40b8
+ accessories[19]: _nameless.2ae.2241.04a8
+ accessories[20]: _nameless.2ae.2241.03e8
+ accessories[21]: _nameless.2ae.2241.0ce8
+ accessories[22]: _nameless.2ae.2241.0e68
+ accessories[23]: _nameless.2ae.2241.0f28
+ odometer: 0
+ odometer_float_part: &35a83c26
+ integrity_odometer: 0
+ integrity_odometer_float_part: &35a83c26
+ trip_fuel_l: 0
+ trip_fuel: 0
+ trip_recuperation_kwh: 0
+ trip_recuperation: 0
+ trip_distance_km: 0
+ trip_distance: 0
+ trip_time_min: 0
+ trip_time: 0
+ license_plate: "HH<offset hshift=4 vshift=-5><img src=/material/ui/lp/germany/b.mat color=FFFFFFFF><offset hshift=4 vshift=5>GK 155|germany"
+ chassis_wear: 0
+ chassis_wear_unfixable: 0
+ wheels_wear: 3
+ wheels_wear[0]: 0
+ wheels_wear[1]: 0
+ wheels_wear[2]: 0
+ wheels_wear_unfixable: 3
+ wheels_wear_unfixable[0]: 0
+ wheels_wear_unfixable[1]: 0
+ wheels_wear_unfixable[2]: 0
+ sliding_axle_offset: 0
+}
+
+vehicle_accessory : _nameless.2ae.2220.e508 {
+ data_path: "/def/vehicle/trailer_owned/schwmuller.reefer/data.sii"
+ refund: 0
+}
+
+vehicle_accessory : _nameless.2ae.2220.ece8 {
+ data_path: "/def/vehicle/trailer_owned/schwmuller.reefer/chassis/chassis_3.sii"
+ refund: 20000
+}
+
+vehicle_accessory : _nameless.2ae.2220.f5e8 {
+ data_path: "/def/vehicle/trailer_owned/schwmuller.reefer/body/reefer.sii"
+ refund: 60000
+}
+
+vehicle_addon_accessory : _nameless.2ae.2241.07a8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/schwmuller.reefer/accessory/r_bumper/r_bumper_02_paint.sii"
+ refund: 1200
+}
+
+vehicle_addon_accessory : _nameless.2ae.2241.06e8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/schwmuller.reefer/accessory/markers/markers_01.sii"
+ refund: 440
+}
+
+vehicle_addon_accessory : _nameless.2ae.2241.0da8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/schwmuller.reefer/accessory/r_mudflap/logo.sii"
+ refund: 640
+}
+
+vehicle_wheel_accessory : _nameless.2ae.32db.8188 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_65_r22_e.sii"
+ refund: 1800
+}
+
+vehicle_wheel_accessory : _nameless.2ae.32db.74d8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_120_01_matt_gray.sii"
+ refund: 1275
+}
+
+vehicle_wheel_accessory : _nameless.2ae.32db.75b8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_120_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.2ae.32db.7628 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_120_01.sii"
+ refund: 450
+}
+
+vehicle_wheel_accessory : _nameless.2ae.32db.7778 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_65_r22_e.sii"
+ refund: 1800
+}
+
+vehicle_wheel_accessory : _nameless.2ae.32db.9d88 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_120_01_matt_gray.sii"
+ refund: 1275
+}
+
+vehicle_wheel_accessory : _nameless.2ae.32db.9c38 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_120_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.2ae.32db.a568 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_120_01.sii"
+ refund: 450
+}
+
+vehicle_wheel_accessory : _nameless.2ae.32db.9688 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_65_r22_e.sii"
+ refund: 1800
+}
+
+vehicle_wheel_accessory : _nameless.2ae.32db.a728 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_120_01_matt_gray.sii"
+ refund: 1275
+}
+
+vehicle_wheel_accessory : _nameless.2ae.32db.93e8 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_120_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.2ae.32db.9df8 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_120_01.sii"
+ refund: 450
+}
+
+vehicle_paint_job_accessory : _nameless.2ae.8e31.40b8 {
+ mask_r_color: (1, 0, 0)
+ mask_g_color: (0, 1, 0)
+ mask_b_color: (0, 0, 1)
+ flake_color: (0, 1, 0)
+ flip_color: (1, 0, 0)
+ base_color: (&3ea7d289, 0, 0)
+ data_path: "/def/vehicle/trailer_owned/schwmuller.reefer/paint_job/color_custom.sii"
+ refund: 5200
+}
+
+vehicle_addon_accessory : _nameless.2ae.2241.04a8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/schwmuller.reefer/accessory/f_body/tk_a_500.sii"
+ refund: 36000
+}
+
+vehicle_addon_accessory : _nameless.2ae.2241.03e8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/schwmuller.reefer/accessory/chs_f_l/pallet_02_l.sii"
+ refund: 3600
+}
+
+vehicle_addon_accessory : _nameless.2ae.2241.0ce8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/schwmuller.reefer/accessory/chs_f_r/pallet_02_r.sii"
+ refund: 3600
+}
+
+vehicle_addon_accessory : _nameless.2ae.2241.0e68 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/schwmuller.reefer/accessory/chs_r_r/storebox_02_sparetire_01_r.sii"
+ refund: 1400
+}
+
+vehicle_addon_accessory : _nameless.2ae.2241.0f28 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/schwmuller.reefer/accessory/chs_r_l/storebox_04_sparetire_01_l.sii"
+ refund: 1400
+}
+

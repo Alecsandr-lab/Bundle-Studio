@@ -1,0 +1,930 @@
+﻿[
+  {
+    "addon_hookup": "bibendum.addon_hookup",
+    "userFriendlyName": "Monsieur Bibendum"
+  },
+  {
+    "addon_hookup": "bottle.addon_hookup",
+    "userFriendlyName": "Bottle"
+  },
+  {
+    "addon_hookup": "toy_actr2014.mercedes.actros2014.addon_hookup",
+    "userFriendlyName": "Mercedes New Actros 2014 1:50"
+  },
+  {
+    "addon_hookup": "mb_cup.addon_hookup",
+    "userFriendlyName": "Mercedes Coffee Mug"
+  },
+  {
+    "addon_hookup": "mp3_toy.mercedes.actros.addon_hookup",
+    "userFriendlyName": "Mercedes Actros 2009 1:50"
+  },
+  {
+    "addon_hookup": "bhead_santa.addon_hookup",
+    "userFriendlyName": "Santa"
+  },
+  {
+    "addon_hookup": "daf_wallet.addon_hookup",
+    "userFriendlyName": "DAF Leather wallet"
+  },
+  {
+    "addon_hookup": "daf_cup04.addon_hookup",
+    "userFriendlyName": "DAF XF Black-Orange Mug"
+  },
+  {
+    "addon_hookup": "daf_cup03.addon_hookup",
+    "userFriendlyName": "DAF XF White-Orange Mug"
+  },
+  {
+    "addon_hookup": "daf_cup02.addon_hookup",
+    "userFriendlyName": "DAF Black Style Mug"
+  },
+  {
+    "addon_hookup": "daf_cup01.addon_hookup",
+    "userFriendlyName": "DAF Eindhoven Mug"
+  },
+  {
+    "addon_hookup": "daf_plush.addon_hookup",
+    "userFriendlyName": "DAF Plush Toy"
+  },
+  {
+    "addon_hookup": "daf_e6_toy.addon_hookup",
+    "userFriendlyName": "DAF XF Model 1:50"
+  },
+  {
+    "addon_hookup": "daf_105_toy.addon_hookup",
+    "userFriendlyName": "DAF XF 105 Model 1:50"
+  },
+  {
+    "addon_hookup": "harvester.addon_hookup",
+    "userFriendlyName": "Harvester"
+  },
+  {
+    "addon_hookup": "bhead_scare.addon_hookup",
+    "userFriendlyName": "Scarecrow Bobblehead"
+  },
+  {
+    "addon_hookup": "fb_mug_gr.addon_hookup",
+    "userFriendlyName": "Feldbinder Mug"
+  },
+  {
+    "addon_hookup": "fb_mug_or.addon_hookup",
+    "userFriendlyName": "Feldbinder Mug"
+  },
+  {
+    "addon_hookup": "fb_cistern.addon_hookup",
+    "userFriendlyName": "Feldbinder Tank"
+  },
+  {
+    "addon_hookup": "lep_pot.addon_hookup",
+    "userFriendlyName": "Pot of Gold"
+  },
+  {
+    "addon_hookup": "lep_hat.addon_hookup",
+    "userFriendlyName": "Leprechaun's Hat"
+  },
+  {
+    "addon_hookup": "bhead_pump.addon_hookup",
+    "userFriendlyName": "Pumpkin Bobblehead"
+  },
+  {
+    "addon_hookup": "hss_mug.addon_hookup",
+    "userFriendlyName": "HS-Schoch Mug"
+  },
+  {
+    "addon_hookup": "hss_mug_p.addon_hookup",
+    "userFriendlyName": "HS-Schoch Paper Mug"
+  },
+  {
+    "addon_hookup": "kb_flag.addon_hookup",
+    "userFriendlyName": "Kässbohrer Flag"
+  },
+  {
+    "addon_hookup": "kb_stc_toy.addon_hookup",
+    "userFriendlyName": "Kässbohrer STC Model 1:100"
+  },
+  {
+    "addon_hookup": "kb_bbh_dog.addon_hookup",
+    "userFriendlyName": "Kässbohrer Dog"
+  },
+  {
+    "addon_hookup": "kg_thermo.addon_hookup",
+    "userFriendlyName": "Kögel Thermos"
+  },
+  {
+    "addon_hookup": "kg_toytruck.addon_hookup",
+    "userFriendlyName": "Kögel Trailer & Truck Model 1:100"
+  },
+  {
+    "addon_hookup": "kg_mug.addon_hookup",
+    "userFriendlyName": "Kögel Mug"
+  },
+  {
+    "addon_hookup": "cup_krone.addon_hookup",
+    "userFriendlyName": "Krone Coffee Mug"
+  },
+  {
+    "addon_hookup": "krone_bbh.addon_hookup",
+    "userFriendlyName": "Krone Harald Minifigure"
+  },
+  {
+    "addon_hookup": "foam_truck.addon_hookup",
+    "userFriendlyName": "Krone Foam Truck"
+  },
+  {
+    "addon_hookup": "krone_bottle.addon_hookup",
+    "userFriendlyName": "Krone Bottle"
+  },
+  {
+    "addon_hookup": "kr_glasses.addon_hookup",
+    "userFriendlyName": "Krone Glasses"
+  },
+  {
+    "addon_hookup": "kr_mug.addon_hookup",
+    "userFriendlyName": "Krone Mug"
+  },
+  {
+    "addon_hookup": "kr_plush.addon_hookup",
+    "userFriendlyName": "Krone Plush Harvester"
+  },
+  {
+    "addon_hookup": "bhead_mich.addon_hookup",
+    "userFriendlyName": "Michelin Bobblehead"
+  },
+  {
+    "addon_hookup": "cup_dashb_mi.addon_hookup",
+    "userFriendlyName": "Michelin Coffee Mug"
+  },
+  {
+    "addon_hookup": "sit_bib_mi.addon_hookup",
+    "userFriendlyName": "Sitting Bibendum"
+  },
+  {
+    "addon_hookup": "mich_glasses.addon_hookup",
+    "userFriendlyName": "Michelin Glasses"
+  },
+  {
+    "addon_hookup": "mich_cup.addon_hookup",
+    "userFriendlyName": "Michelin Coffee Mug 2020"
+  },
+  {
+    "addon_hookup": "mg_wallet.addon_hookup",
+    "userFriendlyName": "Scania Leather Wallet"
+  },
+  {
+    "addon_hookup": "mg_cup02.addon_hookup",
+    "userFriendlyName": "Scania V8 Power Coffee Mug"
+  },
+  {
+    "addon_hookup": "mg_cup01.addon_hookup",
+    "userFriendlyName": "Scania Coffee Mug"
+  },
+  {
+    "addon_hookup": "scaniatoy.addon_hookup",
+    "userFriendlyName": "Scania Model 1:50"
+  },
+  {
+    "addon_hookup": "toy_next_r.addon_hookup",
+    "userFriendlyName": "Scania R 2016 Model 1:50"
+  },
+  {
+    "addon_hookup": "toy_next_s.addon_hookup",
+    "userFriendlyName": "Scania S 2016 Model 1:50"
+  },
+  {
+    "addon_hookup": "cup_pcg.addon_hookup",
+    "userFriendlyName": "PC Gamer Coffee Mug"
+  },
+  {
+    "addon_hookup": "pirate.addon_hookup",
+    "userFriendlyName": "Pirate Figure"
+  },
+  {
+    "addon_hookup": "parrot.addon_hookup",
+    "userFriendlyName": "Pirate Parrot Figure"
+  },
+  {
+    "addon_hookup": "ship_bottle.addon_hookup",
+    "userFriendlyName": "Pirate Ship in Bottle"
+  },
+  {
+    "addon_hookup": "raven.addon_hookup",
+    "userFriendlyName": "Raven Art Figure"
+  },
+  {
+    "addon_hookup": "r_t_keys.addon_hookup",
+    "userFriendlyName": "Renault Keys"
+  },
+  {
+    "addon_hookup": "r_t_mug_a.addon_hookup",
+    "userFriendlyName": "Renault Coffee Mug"
+  },
+  {
+    "addon_hookup": "r_t_mug_b.addon_hookup",
+    "userFriendlyName": "Renault Coffee Mug"
+  },
+  {
+    "addon_hookup": "r_t_thermos.addon_hookup",
+    "userFriendlyName": "Renault Thermos"
+  },
+  {
+    "addon_hookup": "r_t_torch.addon_hookup",
+    "userFriendlyName": "Renault Torch"
+  },
+  {
+    "addon_hookup": "r_t_wallet.addon_hookup",
+    "userFriendlyName": "Renault Wallet"
+  },
+  {
+    "addon_hookup": "r_t_evo.addon_hookup",
+    "userFriendlyName": "Renault T Evolution Model 1:50"
+  },
+  {
+    "addon_hookup": "car_rl.addon_hookup",
+    "userFriendlyName": "Rocket League Octane Battle-Car"
+  },
+  {
+    "addon_hookup": "sch_mug.addon_hookup",
+    "userFriendlyName": "Schmitz Mug"
+  },
+  {
+    "addon_hookup": "sch_skilight.addon_hookup",
+    "userFriendlyName": "Schmitz S.KI LIGHT Model 1:100"
+  },
+  {
+    "addon_hookup": "cup_d_schw.addon_hookup",
+    "userFriendlyName": "Schwarzmuller Coffee Mug"
+  },
+  {
+    "addon_hookup": "bhead_cosm.addon_hookup",
+    "userFriendlyName": "Cosmonaut Bobblehead"
+  },
+  {
+    "addon_hookup": "cup_tirsan.addon_hookup",
+    "userFriendlyName": "Tırsan Coffee Mug"
+  },
+  {
+    "addon_hookup": "tirsan_scs.addon_hookup",
+    "userFriendlyName": "Tırsan SCS MultiRide"
+  },
+  {
+    "addon_hookup": "tirsan_flag.addon_hookup",
+    "userFriendlyName": "Tırsan Flag"
+  },
+  {
+    "addon_hookup": "wallet_dashb.addon_hookup",
+    "userFriendlyName": "Handmade Leather Wallet"
+  },
+  {
+    "addon_hookup": "sndwch_dashb.addon_hookup",
+    "userFriendlyName": "Endless Nourishment"
+  },
+  {
+    "addon_hookup": "cup_dashb.addon_hookup",
+    "userFriendlyName": "SCS Coffee Mug"
+  },
+  {
+    "addon_hookup": "compass.addon_hookup",
+    "userFriendlyName": "Magneto-Inductive Compass"
+  },
+  {
+    "addon_hookup": "phonepear.addon_hookup",
+    "userFriendlyName": "Cellphone"
+  },
+  {
+    "addon_hookup": "glasses.addon_hookup",
+    "userFriendlyName": "Pilot Sunglasses"
+  },
+  {
+    "addon_hookup": "hulladoll.addon_hookup",
+    "userFriendlyName": "Hula Doll"
+  },
+  {
+    "addon_hookup": "bhead_dog.addon_hookup",
+    "userFriendlyName": "Chihuahua Bobblehead"
+  },
+  {
+    "addon_hookup": "bhead_dog2.addon_hookup",
+    "userFriendlyName": "Bulldog Bobblehead"
+  },
+  {
+    "addon_hookup": "volvo_cup.addon_hookup",
+    "userFriendlyName": "Volvo Coffee Mug"
+  },
+  {
+    "addon_hookup": "toy_f16.addon_hookup",
+    "userFriendlyName": "Volvo FH16 2009 Model 1:50"
+  },
+  {
+    "addon_hookup": "toy_fh16_12.addon_hookup",
+    "userFriendlyName": "Volvo FH16 2012 Model 1:50"
+  },
+  {
+    "addon_hookup": "wielton_mug.addon_hookup",
+    "userFriendlyName": "Wielton Mug"
+  },
+  {
+    "addon_hookup": "bhead_snwman.addon_hookup",
+    "userFriendlyName": "Snowman"
+  },
+  {
+    "addon_hookup": "gr_owl.addon_hookup",
+    "userFriendlyName": "Little Owl"
+  },
+  {
+    "addon_hookup": "hang_bat.addon_hookup",
+    "userFriendlyName": "Hanging Bat"
+  },
+  {
+    "addon_hookup": "hal24_ghost2.addon_hookup",
+    "userFriendlyName": "Booing Ghost"
+  },
+  {
+    "addon_hookup": "compass_eye.addon_hookup",
+    "userFriendlyName": "Witch's Compass"
+  },
+  {
+    "addon_hookup": "bhead_ibe.addon_hookup",
+    "userFriendlyName": "Iberian Mask Bobblehead"
+  },
+  {
+    "addon_hookup": "holotruck.addon_hookup",
+    "userFriendlyName": "Driving the Future"
+  },
+  {
+    "addon_hookup": "krone_cup.addon_hookup",
+    "userFriendlyName": "Hannover City Mug"
+  },
+  {
+    "addon_hookup": "wmill_dashb.addon_hookup",
+    "userFriendlyName": "Don Quixote's Windmill"
+  },
+  {
+    "addon_hookup": "brooster_ibe.addon_hookup",
+    "userFriendlyName": "Rooster of Barcelos"
+  },
+  {
+    "addon_hookup": "jcb_mug.addon_hookup",
+    "userFriendlyName": "JCB Mug"
+  },
+  {
+    "addon_hookup": "polar_helmet.addon_hookup",
+    "userFriendlyName": "Viking Helmet"
+  },
+  {
+    "addon_hookup": "eiffel.addon_hookup",
+    "userFriendlyName": "Heart of Paris"
+  },
+  {
+    "addon_hookup": "bhead_viking.addon_hookup",
+    "userFriendlyName": "Viking Warrior"
+  },
+  {
+    "addon_hookup": "bhead_pp.addon_hookup",
+    "userFriendlyName": "Pace Pete Bobblehead"
+  },
+  {
+    "addon_hookup": "bb_gate.addon_hookup",
+    "userFriendlyName": "Brandenburg Gate"
+  },
+  {
+    "addon_hookup": "deer.addon_hookup",
+    "userFriendlyName": "Golden Stag"
+  },
+  {
+    "addon_hookup": "shepherd.addon_hookup",
+    "userFriendlyName": "Shepherd Bobblehead"
+  },
+  {
+    "addon_hookup": "ghouse_dashb.addon_hookup",
+    "userFriendlyName": "Gingerbread House"
+  },
+  {
+    "addon_hookup": "bgr_toy.addon_hookup",
+    "userFriendlyName": "Adam Lacko Buggyra Model 1:50"
+  },
+  {
+    "addon_hookup": "mrcds_toy.addon_hookup",
+    "userFriendlyName": "Norbert Kiss Mercedes Model 1:50"
+  },
+  {
+    "addon_hookup": "ivc_toy.addon_hookup",
+    "userFriendlyName": "Jochen Hahn Iveco Model 1:50"
+  },
+  {
+    "addon_hookup": "etrc_mug.addon_hookup",
+    "userFriendlyName": "ETRC Mug"
+  },
+  {
+    "addon_hookup": "ch_mtrhorn.addon_hookup",
+    "userFriendlyName": "Matterhorn"
+  },
+  {
+    "addon_hookup": "tm_pedal.addon_hookup",
+    "userFriendlyName": "Thrustmaster T248 Mini Pedals"
+  },
+  {
+    "addon_hookup": "val25_heart.addon_hookup",
+    "userFriendlyName": "Neon Heart"
+  },
+  {
+    "addon_hookup": "x25_deer.addon_hookup",
+    "userFriendlyName": "Wooden Reindeer"
+  },
+  {
+    "addon_hookup": "x25_gnome.addon_hookup",
+    "userFriendlyName": "Gnome"
+  },
+  {
+    "addon_hookup": "x25_mug.addon_hookup",
+    "userFriendlyName": "Snowman Cup"
+  },
+  {
+    "addon_hookup": "owl_xmas_20.addon_hookup",
+    "userFriendlyName": "Wise Owl Offering"
+  },
+  {
+    "addon_hookup": "cup_xmas_20.addon_hookup",
+    "userFriendlyName": "Festive Mug"
+  },
+  {
+    "addon_hookup": "x21_train.addon_hookup",
+    "userFriendlyName": "Old Oak Steam Train"
+  },
+  {
+    "addon_hookup": "x21_robot.addon_hookup",
+    "userFriendlyName": "Clicky the Robot"
+  },
+  {
+    "addon_hookup": "x21_soldier.addon_hookup",
+    "userFriendlyName": "The Nutcracker's Guard"
+  },
+  {
+    "addon_hookup": "x21_car.addon_hookup",
+    "userFriendlyName": "Push N Go Race Car"
+  },
+  {
+    "addon_hookup": "x21_teddy.addon_hookup",
+    "userFriendlyName": "Yesteryear Teddy Bear"
+  },
+  {
+    "addon_hookup": "x21_mouse.addon_hookup",
+    "userFriendlyName": "Willy Wind Up Mouse"
+  },
+  {
+    "addon_hookup": "x21_horse.addon_hookup",
+    "userFriendlyName": "Beech Rocking Horse"
+  },
+  {
+    "addon_hookup": "x22_candle.addon_hookup",
+    "userFriendlyName": "Candle of Hope"
+  },
+  {
+    "addon_hookup": "x23_sled.addon_hookup",
+    "userFriendlyName": "Rudolph's Sleigh"
+  },
+  {
+    "addon_hookup": "x23_tree.addon_hookup",
+    "userFriendlyName": "Winterland Christmas Tree"
+  },
+  {
+    "addon_hookup": "x24_deer.addon_hookup",
+    "userFriendlyName": "White Deer"
+  },
+  {
+    "addon_hookup": "x24_stamps.addon_hookup",
+    "userFriendlyName": "Festive Gingerbread Stamps"
+  },
+  {
+    "addon_hookup": "penn_tria_gy.addon_hookup",
+    "userFriendlyName": "Goodyear Pennant"
+  },
+  {
+    "addon_hookup": "hss_p_w.addon_hookup",
+    "userFriendlyName": "HS-Schoch Pennant"
+  },
+  {
+    "addon_hookup": "hss_p_b.addon_hookup",
+    "userFriendlyName": "HS-Schoch Pennant"
+  },
+  {
+    "addon_hookup": "p_krne.addon_hookup",
+    "userFriendlyName": "Krone Pennant"
+  },
+  {
+    "addon_hookup": "f_michelin.addon_hookup",
+    "userFriendlyName": "Michelin Pennant"
+  },
+  {
+    "addon_hookup": "p_michelin.addon_hookup",
+    "userFriendlyName": "Michelin Pennant"
+  },
+  {
+    "addon_hookup": "p_pcg.addon_hookup",
+    "userFriendlyName": "PC Gamer Pennant"
+  },
+  {
+    "addon_hookup": "p_schw.addon_hookup",
+    "userFriendlyName": "Schwarzmuller Pennant"
+  },
+  {
+    "addon_hookup": "p_tir.addon_hookup",
+    "userFriendlyName": "Tırsan Pennant"
+  },
+  {
+    "addon_hookup": "scarf_driver.addon_hookup",
+    "userFriendlyName": "Legend Mini Scarf"
+  },
+  {
+    "addon_hookup": "scarf_truck.addon_hookup",
+    "userFriendlyName": "Trucker Mini Scarf"
+  },
+  {
+    "addon_hookup": "scarf_kotr.addon_hookup",
+    "userFriendlyName": "King Mini Scarf"
+  },
+  {
+    "addon_hookup": "scarf_europe.addon_hookup",
+    "userFriendlyName": "Europe Mini Scarf"
+  },
+  {
+    "addon_hookup": "f_volvo.addon_hookup",
+    "userFriendlyName": "Volvo Pennant"
+  },
+  {
+    "addon_hookup": "f_man.addon_hookup",
+    "userFriendlyName": "MAN Pennant"
+  },
+  {
+    "addon_hookup": "f_daf.addon_hookup",
+    "userFriendlyName": "DAF Pennant"
+  },
+  {
+    "addon_hookup": "f_iveco.addon_hookup",
+    "userFriendlyName": "Iveco Pennant"
+  },
+  {
+    "addon_hookup": "f_scania.addon_hookup",
+    "userFriendlyName": "Scania Pennant"
+  },
+  {
+    "addon_hookup": "f_mercedes.addon_hookup",
+    "userFriendlyName": "Mercedes-Benz Pennant"
+  },
+  {
+    "addon_hookup": "f_renault.addon_hookup",
+    "userFriendlyName": "Renault Pennant"
+  },
+  {
+    "addon_hookup": "pennant_scs.addon_hookup",
+    "userFriendlyName": "SCS Software Pennant"
+  },
+  {
+    "addon_hookup": "pennant_ets.addon_hookup",
+    "userFriendlyName": "Euro Trucks Pennant"
+  },
+  {
+    "addon_hookup": "pennant_wot.addon_hookup",
+    "userFriendlyName": "World of Trucks Pennant"
+  },
+  {
+    "addon_hookup": "pennant_ats.addon_hookup",
+    "userFriendlyName": "American Trucks Pennant"
+  },
+  {
+    "addon_hookup": "p_wielton.addon_hookup",
+    "userFriendlyName": "Wielton Pennant"
+  },
+  {
+    "addon_hookup": "flag_cz.addon_hookup",
+    "userFriendlyName": "Czech Republic Pennant"
+  },
+  {
+    "addon_hookup": "flag_uk.addon_hookup",
+    "userFriendlyName": "UK Pennant"
+  },
+  {
+    "addon_hookup": "flag_de.addon_hookup",
+    "userFriendlyName": "Germany Pennant"
+  },
+  {
+    "addon_hookup": "flag_at.addon_hookup",
+    "userFriendlyName": "Austria Pennant"
+  },
+  {
+    "addon_hookup": "flag_be.addon_hookup",
+    "userFriendlyName": "Belgium Pennant"
+  },
+  {
+    "addon_hookup": "flag_dk.addon_hookup",
+    "userFriendlyName": "Denmark Pennant"
+  },
+  {
+    "addon_hookup": "flag_fr.addon_hookup",
+    "userFriendlyName": "France Pennant"
+  },
+  {
+    "addon_hookup": "flag_hu.addon_hookup",
+    "userFriendlyName": "Hungary Pennant"
+  },
+  {
+    "addon_hookup": "flag_ch.addon_hookup",
+    "userFriendlyName": "Switzerland Pennant"
+  },
+  {
+    "addon_hookup": "flag_it.addon_hookup",
+    "userFriendlyName": "Italy Pennant"
+  },
+  {
+    "addon_hookup": "flag_nl.addon_hookup",
+    "userFriendlyName": "Netherlands Pennant"
+  },
+  {
+    "addon_hookup": "flag_no.addon_hookup",
+    "userFriendlyName": "Norway Pennant"
+  },
+  {
+    "addon_hookup": "flag_pl.addon_hookup",
+    "userFriendlyName": "Poland Pennant"
+  },
+  {
+    "addon_hookup": "flag_se.addon_hookup",
+    "userFriendlyName": "Sweden Pennant"
+  },
+  {
+    "addon_hookup": "flag_sk.addon_hookup",
+    "userFriendlyName": "Slovakia Pennant"
+  },
+  {
+    "addon_hookup": "flag_lx.addon_hookup",
+    "userFriendlyName": "Luxembourg Pennant"
+  },
+  {
+    "addon_hookup": "flag_fr_r.addon_hookup",
+    "userFriendlyName": "France - Gold Pennant"
+  },
+  {
+    "addon_hookup": "flag_se_r.addon_hookup",
+    "userFriendlyName": "Sweden - Gold Pennant"
+  },
+  {
+    "addon_hookup": "flag_se3_r.addon_hookup",
+    "userFriendlyName": "Sweden - Three Crowns Pennant"
+  },
+  {
+    "addon_hookup": "big_etrc.addon_hookup",
+    "userFriendlyName": "ETRC Pennant"
+  },
+  {
+    "addon_hookup": "big_krone.addon_hookup",
+    "userFriendlyName": "Krone Pennant"
+  },
+  {
+    "addon_hookup": "big_goody.addon_hookup",
+    "userFriendlyName": "Goodyear Pennant"
+  },
+  {
+    "addon_hookup": "flag_de_r.addon_hookup",
+    "userFriendlyName": "Germany - Gold Pennant"
+  },
+  {
+    "addon_hookup": "flag_al.addon_hookup",
+    "userFriendlyName": "Albania Pennant"
+  },
+  {
+    "addon_hookup": "flag_me.addon_hookup",
+    "userFriendlyName": "Montenegro Pennant"
+  },
+  {
+    "addon_hookup": "flag_ba.addon_hookup",
+    "userFriendlyName": "Bosnia and Herzegovina Pennant"
+  },
+  {
+    "addon_hookup": "flag_mk.addon_hookup",
+    "userFriendlyName": "North Macedonia Pennant"
+  },
+  {
+    "addon_hookup": "flag_bg.addon_hookup",
+    "userFriendlyName": "Bulgaria Pennant"
+  },
+  {
+    "addon_hookup": "flag_pt.addon_hookup",
+    "userFriendlyName": "Portugal Pennant"
+  },
+  {
+    "addon_hookup": "flag_ro.addon_hookup",
+    "userFriendlyName": "Romania Pennant"
+  },
+  {
+    "addon_hookup": "flag_rs.addon_hookup",
+    "userFriendlyName": "Serbia Pennant"
+  },
+  {
+    "addon_hookup": "flag_ee.addon_hookup",
+    "userFriendlyName": "Estonia Pennant"
+  },
+  {
+    "addon_hookup": "flag_si.addon_hookup",
+    "userFriendlyName": "Slovenia Pennant"
+  },
+  {
+    "addon_hookup": "flag_hr.addon_hookup",
+    "userFriendlyName": "Croatia Pennant"
+  },
+  {
+    "addon_hookup": "flag_tr.addon_hookup",
+    "userFriendlyName": "Turkey Pennant"
+  },
+  {
+    "addon_hookup": "flag_ru.addon_hookup",
+    "userFriendlyName": "Russia Pennant"
+  },
+  {
+    "addon_hookup": "flag_ko.addon_hookup",
+    "userFriendlyName": "Kosovo Pennant"
+  },
+  {
+    "addon_hookup": "flag_lt.addon_hookup",
+    "userFriendlyName": "Lithuania Pennant"
+  },
+  {
+    "addon_hookup": "flag_lv.addon_hookup",
+    "userFriendlyName": "Latvia Pennant"
+  },
+  {
+    "addon_hookup": "flag_es.addon_hookup",
+    "userFriendlyName": "Spain Pennant"
+  },
+  {
+    "addon_hookup": "flag_fi.addon_hookup",
+    "userFriendlyName": "Finland Pennant"
+  },
+  {
+    "addon_hookup": "flag_ch_r.addon_hookup",
+    "userFriendlyName": "Switzerland - Gold Pennant"
+  },
+  {
+    "addon_hookup": "wallet_gy.addon_hookup",
+    "userFriendlyName": "Goodyear Wallet"
+  },
+  {
+    "addon_hookup": "mug_gy.addon_hookup",
+    "userFriendlyName": "Goodyear Mug"
+  },
+  {
+    "addon_hookup": "airship_gy.addon_hookup",
+    "userFriendlyName": "Goodyear Blimp Model"
+  },
+  {
+    "addon_hookup": "mints_gy.addon_hookup",
+    "userFriendlyName": "Goodyear Mints"
+  },
+  {
+    "addon_hookup": "cup_gy.addon_hookup",
+    "userFriendlyName": "Goodyear Coffee Mug"
+  },
+  {
+    "addon_hookup": "money_box_gy.addon_hookup",
+    "userFriendlyName": "Goodyear Money Box"
+  },
+  {
+    "addon_hookup": "horn1.addon_hookup",
+    "userFriendlyName": "Roar"
+  },
+  {
+    "addon_hookup": "horn2_l.addon_hookup",
+    "userFriendlyName": "Tone"
+  },
+  {
+    "addon_hookup": "horn2_r.addon_hookup",
+    "userFriendlyName": "Tone"
+  },
+  {
+    "addon_hookup": "horn3_l.addon_hookup",
+    "userFriendlyName": "Thunder"
+  },
+  {
+    "addon_hookup": "horn3_r.addon_hookup",
+    "userFriendlyName": "Thunder"
+  },
+  {
+    "addon_hookup": "horn4.addon_hookup",
+    "userFriendlyName": "Screamer"
+  },
+  {
+    "addon_hookup": "cyl01.addon_hookup",
+    "userFriendlyName": "Pulsar"
+  },
+  {
+    "addon_hookup": "cyl02.addon_hookup",
+    "userFriendlyName": "Pulsar II"
+  },
+  {
+    "addon_hookup": "light1.addon_hookup",
+    "userFriendlyName": "Lumen Chrom"
+  },
+  {
+    "addon_hookup": "light2.addon_hookup",
+    "userFriendlyName": "Lumen Mark II"
+  },
+  {
+    "addon_hookup": "light3.addon_hookup",
+    "userFriendlyName": "Lumen Mark I"
+  },
+  {
+    "addon_hookup": "beacon1.addon_hookup",
+    "userFriendlyName": "Radiant"
+  },
+  {
+    "addon_hookup": "ledmarker_1w.addon_hookup",
+    "userFriendlyName": "LED I White"
+  },
+  {
+    "addon_hookup": "ledmarker_1o.addon_hookup",
+    "userFriendlyName": "LED I Orange"
+  },
+  {
+    "addon_hookup": "ledmarker_2w.addon_hookup",
+    "userFriendlyName": "LED II White"
+  },
+  {
+    "addon_hookup": "ledmarker_2o.addon_hookup",
+    "userFriendlyName": "LED II Orange"
+  },
+  {
+    "addon_hookup": "ledmarker_3w.addon_hookup",
+    "userFriendlyName": "LED III White"
+  },
+  {
+    "addon_hookup": "ledmarker_3o.addon_hookup",
+    "userFriendlyName": "LED III Orange"
+  },
+  {
+    "addon_hookup": "strobe01.addon_hookup",
+    "userFriendlyName": "LED Strobe"
+  },
+  {
+    "addon_hookup": "smalllight1.addon_hookup",
+    "userFriendlyName": "Light Chrome 1"
+  },
+  {
+    "addon_hookup": "smalllight2.addon_hookup",
+    "userFriendlyName": "Light Chrome 2"
+  },
+  {
+    "addon_hookup": "smalllight3.addon_hookup",
+    "userFriendlyName": "Light Chrome 3"
+  },
+  {
+    "addon_hookup": "smalllight4.addon_hookup",
+    "userFriendlyName": "Light Chrome 4"
+  },
+  {
+    "addon_hookup": "smalllight5.addon_hookup",
+    "userFriendlyName": "Light Chrome 5"
+  },
+  {
+    "addon_hookup": "smalllight6.addon_hookup",
+    "userFriendlyName": "Light Chrome 6"
+  },
+  {
+    "addon_hookup": "smalllight7.addon_hookup",
+    "userFriendlyName": "Small Side Marker (R)"
+  },
+  {
+    "addon_hookup": "smalllight8.addon_hookup",
+    "userFriendlyName": "Small Side Marker (L)"
+  },
+  {
+    "addon_hookup": "smalllight9.addon_hookup",
+    "userFriendlyName": "Large Side Marker (R)"
+  },
+  {
+    "addon_hookup": "smalllight10.addon_hookup",
+    "userFriendlyName": "Large Side Marker (L)"
+  },
+  {
+    "addon_hookup": "std_carbon.sw_knobs.addon_hookup",
+    "userFriendlyName": "Carbon Ball"
+  },
+  {
+    "addon_hookup": "std_chrome.sw_knobs.addon_hookup",
+    "userFriendlyName": "Chrome Ball"
+  },
+  {
+    "addon_hookup": "std_wood.sw_knobs.addon_hookup",
+    "userFriendlyName": "Wood Ball"
+  },
+  {
+    "addon_hookup": "std_v2_red.sw_knobs.addon_hookup",
+    "userFriendlyName": "Sporty Red"
+  },
+  {
+    "addon_hookup": "std_v2_green.sw_knobs.addon_hookup",
+    "userFriendlyName": "Sporty Green"
+  },
+  {
+    "addon_hookup": "std_v2_blue.sw_knobs.addon_hookup",
+    "userFriendlyName": "Sporty Blue"
+  }
+]

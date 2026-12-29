@@ -1,0 +1,586 @@
+{
+  "freightliner.cascadia2019": [
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS",
+      "path": "/def/vehicle/truck/freightliner.cascadia2019/transmission/10_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS R",
+      "path": "/def/vehicle/truck/freightliner.cascadia2019/transmission/10_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP",
+      "path": "/def/vehicle/truck/freightliner.cascadia2019/transmission/13_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP R",
+      "path": "/def/vehicle/truck/freightliner.cascadia2019/transmission/13_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP",
+      "path": "/def/vehicle/truck/freightliner.cascadia2019/transmission/18_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP R",
+      "path": "/def/vehicle/truck/freightliner.cascadia2019/transmission/18_speed_retarder.sii"
+    },
+    {
+      "name": "Allison 4500 RDS",
+      "path": "/def/vehicle/truck/freightliner.cascadia2019/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4700 RDS",
+      "path": "/def/vehicle/truck/freightliner.cascadia2019/transmission/allison4700.sii"
+    },
+    {
+      "name": "Allison 4700 RDS R",
+      "path": "/def/vehicle/truck/freightliner.cascadia2019/transmission/allison4700_retarder.sii"
+    },
+    {
+      "name": "Allison 4500 RDS R",
+      "path": "/def/vehicle/truck/freightliner.cascadia2019/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "Detroit DT12-DA",
+      "path": "/def/vehicle/truck/freightliner.cascadia2019/transmission/dt12_da.sii"
+    },
+    {
+      "name": "Detroit DT12-OA",
+      "path": "/def/vehicle/truck/freightliner.cascadia2019/transmission/dt12_oa.sii"
+    },
+    {
+      "name": "Eaton Endurant EEO-18F112C",
+      "path": "/def/vehicle/truck/freightliner.cascadia2019/transmission/eaton_eeo18f112c.sii"
+    }
+  ],
+  "intnational.9900i": [
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS",
+      "path": "/def/vehicle/truck/intnational.9900i/transmission/10_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS R",
+      "path": "/def/vehicle/truck/intnational.9900i/transmission/10_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP",
+      "path": "/def/vehicle/truck/intnational.9900i/transmission/13_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP R",
+      "path": "/def/vehicle/truck/intnational.9900i/transmission/13_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP",
+      "path": "/def/vehicle/truck/intnational.9900i/transmission/18_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP R",
+      "path": "/def/vehicle/truck/intnational.9900i/transmission/18_speed_retarder.sii"
+    }
+  ],
+  "intnational.lonestar": [
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS",
+      "path": "/def/vehicle/truck/intnational.lonestar/transmission/10_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS R",
+      "path": "/def/vehicle/truck/intnational.lonestar/transmission/10_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP",
+      "path": "/def/vehicle/truck/intnational.lonestar/transmission/13_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP R",
+      "path": "/def/vehicle/truck/intnational.lonestar/transmission/13_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP",
+      "path": "/def/vehicle/truck/intnational.lonestar/transmission/18_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP R",
+      "path": "/def/vehicle/truck/intnational.lonestar/transmission/18_speed_retarder.sii"
+    },
+    {
+      "name": "Allison 4500 RDS",
+      "path": "/def/vehicle/truck/intnational.lonestar/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4700 RDS",
+      "path": "/def/vehicle/truck/intnational.lonestar/transmission/allison4700.sii"
+    },
+    {
+      "name": "Allison 4700 RDS R",
+      "path": "/def/vehicle/truck/intnational.lonestar/transmission/allison4700_retarder.sii"
+    },
+    {
+      "name": "Allison 4500 RDS R",
+      "path": "/def/vehicle/truck/intnational.lonestar/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "Allison TC10",
+      "path": "/def/vehicle/truck/intnational.lonestar/transmission/allison_tc10.sii"
+    },
+    {
+      "name": "Eaton Endurant EEO-18F112C",
+      "path": "/def/vehicle/truck/intnational.lonestar/transmission/eaton_eeo18f112c.sii"
+    }
+  ],
+  "intnational.lt": [
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP",
+      "path": "/def/vehicle/truck/intnational.lt/transmission/13_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP R",
+      "path": "/def/vehicle/truck/intnational.lt/transmission/13_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP",
+      "path": "/def/vehicle/truck/intnational.lt/transmission/18_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP R",
+      "path": "/def/vehicle/truck/intnational.lt/transmission/18_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton Endurant EE-17F111B",
+      "path": "/def/vehicle/truck/intnational.lt/transmission/eaton_ee17f111b.sii"
+    },
+    {
+      "name": "Eaton Endurant EEO-18F112C",
+      "path": "/def/vehicle/truck/intnational.lt/transmission/eaton_eeo18f112c.sii"
+    },
+    {
+      "name": "Eaton Advantage FAM-15810B",
+      "path": "/def/vehicle/truck/intnational.lt/transmission/eaton_fam15810b.sii"
+    },
+    {
+      "name": "Eaton Advantage FAO-16810C",
+      "path": "/def/vehicle/truck/intnational.lt/transmission/eaton_fao16810c.sii"
+    }
+  ],
+  "kenworth.t680": [
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS",
+      "path": "/def/vehicle/truck/kenworth.t680/transmission/10_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS R",
+      "path": "/def/vehicle/truck/kenworth.t680/transmission/10_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP",
+      "path": "/def/vehicle/truck/kenworth.t680/transmission/13_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP R",
+      "path": "/def/vehicle/truck/kenworth.t680/transmission/13_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP",
+      "path": "/def/vehicle/truck/kenworth.t680/transmission/18_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP R",
+      "path": "/def/vehicle/truck/kenworth.t680/transmission/18_speed_retarder.sii"
+    },
+    {
+      "name": "Allison 4500 RDS",
+      "path": "/def/vehicle/truck/kenworth.t680/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4700 RDS",
+      "path": "/def/vehicle/truck/kenworth.t680/transmission/allison4700.sii"
+    },
+    {
+      "name": "Allison 4700 RDS R",
+      "path": "/def/vehicle/truck/kenworth.t680/transmission/allison4700_retarder.sii"
+    },
+    {
+      "name": "Allison 4500 RDS R",
+      "path": "/def/vehicle/truck/kenworth.t680/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "Allison TC10",
+      "path": "/def/vehicle/truck/kenworth.t680/transmission/allison_tc10.sii"
+    }
+  ],
+  "kenworth.w900": [
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS",
+      "path": "/def/vehicle/truck/kenworth.w900/transmission/10_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS R",
+      "path": "/def/vehicle/truck/kenworth.w900/transmission/10_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP",
+      "path": "/def/vehicle/truck/kenworth.w900/transmission/13_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP R",
+      "path": "/def/vehicle/truck/kenworth.w900/transmission/13_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP",
+      "path": "/def/vehicle/truck/kenworth.w900/transmission/18_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP R",
+      "path": "/def/vehicle/truck/kenworth.w900/transmission/18_speed_retarder.sii"
+    },
+    {
+      "name": "Allison 4500 RDS",
+      "path": "/def/vehicle/truck/kenworth.w900/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4700 RDS",
+      "path": "/def/vehicle/truck/kenworth.w900/transmission/allison4700.sii"
+    },
+    {
+      "name": "Allison 4700 RDS R",
+      "path": "/def/vehicle/truck/kenworth.w900/transmission/allison4700_retarder.sii"
+    },
+    {
+      "name": "Allison 4500 RDS R",
+      "path": "/def/vehicle/truck/kenworth.w900/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "Allison TC10",
+      "path": "/def/vehicle/truck/kenworth.w900/transmission/allison_tc10.sii"
+    }
+  ],
+  "mack.anthem": [
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS",
+      "path": "/def/vehicle/truck/mack.anthem/transmission/10_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS R",
+      "path": "/def/vehicle/truck/mack.anthem/transmission/10_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP",
+      "path": "/def/vehicle/truck/mack.anthem/transmission/13_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP R",
+      "path": "/def/vehicle/truck/mack.anthem/transmission/13_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP",
+      "path": "/def/vehicle/truck/mack.anthem/transmission/18_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP R",
+      "path": "/def/vehicle/truck/mack.anthem/transmission/18_speed_retarder.sii"
+    },
+    {
+      "name": "Allison 4500 RDS",
+      "path": "/def/vehicle/truck/mack.anthem/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4700 RDS",
+      "path": "/def/vehicle/truck/mack.anthem/transmission/allison4700.sii"
+    },
+    {
+      "name": "Allison 4700 RDS R",
+      "path": "/def/vehicle/truck/mack.anthem/transmission/allison4700_retarder.sii"
+    },
+    {
+      "name": "Allison 4500 RDS R",
+      "path": "/def/vehicle/truck/mack.anthem/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "mDRIVE AT2612F",
+      "path": "/def/vehicle/truck/mack.anthem/transmission/mdrive_at2612f.sii"
+    },
+    {
+      "name": "mDRIVE AT2612F R",
+      "path": "/def/vehicle/truck/mack.anthem/transmission/mdrive_at2612f_retarder.sii"
+    },
+    {
+      "name": "mDRIVE ATO2612F",
+      "path": "/def/vehicle/truck/mack.anthem/transmission/mdrive_ato2612f.sii"
+    },
+    {
+      "name": "mDRIVE ATO2612F R",
+      "path": "/def/vehicle/truck/mack.anthem/transmission/mdrive_ato2612f_retarder.sii"
+    }
+  ],
+  "peterbilt.389": [
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS",
+      "path": "/def/vehicle/truck/peterbilt.389/transmission/10_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS R",
+      "path": "/def/vehicle/truck/peterbilt.389/transmission/10_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP",
+      "path": "/def/vehicle/truck/peterbilt.389/transmission/13_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP R",
+      "path": "/def/vehicle/truck/peterbilt.389/transmission/13_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP",
+      "path": "/def/vehicle/truck/peterbilt.389/transmission/18_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP R",
+      "path": "/def/vehicle/truck/peterbilt.389/transmission/18_speed_retarder.sii"
+    },
+    {
+      "name": "Allison 4500 RDS",
+      "path": "/def/vehicle/truck/peterbilt.389/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4700 RDS",
+      "path": "/def/vehicle/truck/peterbilt.389/transmission/allison4700.sii"
+    },
+    {
+      "name": "Allison 4700 RDS R",
+      "path": "/def/vehicle/truck/peterbilt.389/transmission/allison4700_retarder.sii"
+    },
+    {
+      "name": "Allison 4500 RDS R",
+      "path": "/def/vehicle/truck/peterbilt.389/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "Allison TC10",
+      "path": "/def/vehicle/truck/peterbilt.389/transmission/allison_tc10.sii"
+    }
+  ],
+  "peterbilt.579": [
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS",
+      "path": "/def/vehicle/truck/peterbilt.579/transmission/10_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS R",
+      "path": "/def/vehicle/truck/peterbilt.579/transmission/10_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP",
+      "path": "/def/vehicle/truck/peterbilt.579/transmission/13_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP R",
+      "path": "/def/vehicle/truck/peterbilt.579/transmission/13_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP",
+      "path": "/def/vehicle/truck/peterbilt.579/transmission/18_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP R",
+      "path": "/def/vehicle/truck/peterbilt.579/transmission/18_speed_retarder.sii"
+    },
+    {
+      "name": "Allison 4500 RDS",
+      "path": "/def/vehicle/truck/peterbilt.579/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4700 RDS",
+      "path": "/def/vehicle/truck/peterbilt.579/transmission/allison4700.sii"
+    },
+    {
+      "name": "Allison 4700 RDS R",
+      "path": "/def/vehicle/truck/peterbilt.579/transmission/allison4700_retarder.sii"
+    },
+    {
+      "name": "Allison 4500 RDS R",
+      "path": "/def/vehicle/truck/peterbilt.579/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "Allison TC10",
+      "path": "/def/vehicle/truck/peterbilt.579/transmission/allison_tc10.sii"
+    }
+  ],
+  "volvo.vnl": [
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS",
+      "path": "/def/vehicle/truck/volvo.vnl/transmission/10_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS R",
+      "path": "/def/vehicle/truck/volvo.vnl/transmission/10_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP",
+      "path": "/def/vehicle/truck/volvo.vnl/transmission/13_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP R",
+      "path": "/def/vehicle/truck/volvo.vnl/transmission/13_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP",
+      "path": "/def/vehicle/truck/volvo.vnl/transmission/18_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP R",
+      "path": "/def/vehicle/truck/volvo.vnl/transmission/18_speed_retarder.sii"
+    },
+    {
+      "name": "Allison 4500 RDS",
+      "path": "/def/vehicle/truck/volvo.vnl/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4500 RDS R",
+      "path": "/def/vehicle/truck/volvo.vnl/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "I-Shift AT2812D",
+      "path": "/def/vehicle/truck/volvo.vnl/transmission/ishift_at2812d.sii"
+    },
+    {
+      "name": "I-Shift AT2812D R",
+      "path": "/def/vehicle/truck/volvo.vnl/transmission/ishift_at2812d_retarder.sii"
+    },
+    {
+      "name": "I-Shift ATO3112D",
+      "path": "/def/vehicle/truck/volvo.vnl/transmission/ishift_ato3112d.sii"
+    },
+    {
+      "name": "I-Shift ATO3112D R",
+      "path": "/def/vehicle/truck/volvo.vnl/transmission/ishift_ato3112d_retarder.sii"
+    }
+  ],
+  "westernstar.49x": [
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS",
+      "path": "/def/vehicle/truck/westernstar.49x/transmission/10_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS R",
+      "path": "/def/vehicle/truck/westernstar.49x/transmission/10_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP",
+      "path": "/def/vehicle/truck/westernstar.49x/transmission/13_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP R",
+      "path": "/def/vehicle/truck/westernstar.49x/transmission/13_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP",
+      "path": "/def/vehicle/truck/westernstar.49x/transmission/18_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP R",
+      "path": "/def/vehicle/truck/westernstar.49x/transmission/18_speed_retarder.sii"
+    },
+    {
+      "name": "Allison 4500 RDS",
+      "path": "/def/vehicle/truck/westernstar.49x/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4700 RDS",
+      "path": "/def/vehicle/truck/westernstar.49x/transmission/allison4700.sii"
+    },
+    {
+      "name": "Allison 4700 RDS R",
+      "path": "/def/vehicle/truck/westernstar.49x/transmission/allison4700_retarder.sii"
+    },
+    {
+      "name": "Allison 4500 RDS R",
+      "path": "/def/vehicle/truck/westernstar.49x/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "Detroit DT12-DV",
+      "path": "/def/vehicle/truck/westernstar.49x/transmission/dt12_dc.sii"
+    },
+    {
+      "name": "Detroit DT12-DHE",
+      "path": "/def/vehicle/truck/westernstar.49x/transmission/dt12_dc_dhe.sii"
+    },
+    {
+      "name": "Detroit DT12-OV",
+      "path": "/def/vehicle/truck/westernstar.49x/transmission/dt12_oc.sii"
+    },
+    {
+      "name": "Detroit DT12-OHE",
+      "path": "/def/vehicle/truck/westernstar.49x/transmission/dt12_oc_ohe.sii"
+    },
+    {
+      "name": "Detroit DT12-OVX",
+      "path": "/def/vehicle/truck/westernstar.49x/transmission/dt12_od.sii"
+    }
+  ],
+  "westernstar.5700xe": [
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS",
+      "path": "/def/vehicle/truck/westernstar.5700xe/transmission/10_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FM-15E310B-LAS R",
+      "path": "/def/vehicle/truck/westernstar.5700xe/transmission/10_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP",
+      "path": "/def/vehicle/truck/westernstar.5700xe/transmission/13_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-20E313A-MHP R",
+      "path": "/def/vehicle/truck/westernstar.5700xe/transmission/13_speed_retarder.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP",
+      "path": "/def/vehicle/truck/westernstar.5700xe/transmission/18_speed.sii"
+    },
+    {
+      "name": "Eaton UltraShift FO-22E318B-VXP R",
+      "path": "/def/vehicle/truck/westernstar.5700xe/transmission/18_speed_retarder.sii"
+    },
+    {
+      "name": "Detroit DT12-DA",
+      "path": "/def/vehicle/truck/westernstar.5700xe/transmission/dt12_da.sii"
+    },
+    {
+      "name": "Detroit DT12-OA",
+      "path": "/def/vehicle/truck/westernstar.5700xe/transmission/dt12_oa.sii"
+    }
+  ],
+  "westernstar.57x": [
+    {
+      "name": "Detroit DT12-DH",
+      "path": "/def/vehicle/truck/westernstar.57x/transmission/dt12_da.sii"
+    },
+    {
+      "name": "Detroit DT12-DHL",
+      "path": "/def/vehicle/truck/westernstar.57x/transmission/dt12_db_dhl.sii"
+    },
+    {
+      "name": "Detroit DT12-DHE",
+      "path": "/def/vehicle/truck/westernstar.57x/transmission/dt12_dc_dhe.sii"
+    },
+    {
+      "name": "Detroit DT12-OH",
+      "path": "/def/vehicle/truck/westernstar.57x/transmission/dt12_oa.sii"
+    },
+    {
+      "name": "Detroit DT12-OHL",
+      "path": "/def/vehicle/truck/westernstar.57x/transmission/dt12_ob_ohl.sii"
+    },
+    {
+      "name": "Detroit DT12-OHE",
+      "path": "/def/vehicle/truck/westernstar.57x/transmission/dt12_oc_ohe.sii"
+    }
+  ],
+  "skoda.superb": [
+    {
+      "name": "Manual 6-speed",
+      "path": "/def/vehicle/truck/skoda.superb/transmission/6_speed.sii"
+    }
+  ]
+}

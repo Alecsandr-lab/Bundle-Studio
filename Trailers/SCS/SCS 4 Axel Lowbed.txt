@@ -1,0 +1,260 @@
+trailer : _nameless.1c6.0d78.7bf8 {
+ trailer_definition: _nameless.1c6.c4e0.0008
+ oversize: false
+ cargo_mass: 0
+ cargo_damage: 0
+ virtual_rear_wheels_offset: 0
+ slave_trailer: null
+ is_private: false
+ trailer_body_wear: 0
+ trailer_body_wear_unfixable: 0
+ accessories: 27
+ accessories[0]: _nameless.1c7.7562.4428
+ accessories[1]: _nameless.1c6.0baf.39c8
+ accessories[2]: _nameless.1c6.0baf.1ec8
+ accessories[3]: _nameless.1c6.0baf.2888
+ accessories[4]: _nameless.1c5.cbe2.9ed8
+ accessories[5]: _nameless.1c5.cbe2.9d18
+ accessories[6]: _nameless.1c5.cbe2.9f48
+ accessories[7]: _nameless.1c5.cbe2.8f18
+ accessories[8]: _nameless.1c5.cbe2.96f8
+ accessories[9]: _nameless.1c5.cbe2.9ae8
+ accessories[10]: _nameless.1c5.cbe2.9a08
+ accessories[11]: _nameless.1c5.cbe2.9c38
+ accessories[12]: _nameless.1c5.cbe2.9ca8
+ accessories[13]: _nameless.1c5.cbe2.94c8
+ accessories[14]: _nameless.1c5.cbe2.a648
+ accessories[15]: _nameless.1c5.cbe2.8ab8
+ accessories[16]: _nameless.1c6.0baf.30c8
+ accessories[17]: _nameless.1c6.0baf.1f88
+ accessories[18]: _nameless.1c5.cbe2.9d88
+ accessories[19]: _nameless.1c5.cbe2.90d8
+ accessories[20]: _nameless.1c5.cbe2.9228
+ accessories[21]: _nameless.1c5.cbe2.9378
+ accessories[22]: _nameless.1c7.7562.3dc8
+ accessories[23]: _nameless.1c7.7562.42a8
+ accessories[24]: _nameless.1c6.0baf.3b48
+ accessories[25]: _nameless.1c6.e60b.33e8
+ accessories[26]: _nameless.1c6.0baf.3488
+ odometer: 0
+ odometer_float_part: &3589af06
+ integrity_odometer: 0
+ integrity_odometer_float_part: &3589af06
+ trip_fuel_l: 0
+ trip_fuel: 0
+ trip_recuperation_kwh: 0
+ trip_recuperation: 0
+ trip_distance_km: 0
+ trip_distance: 0
+ trip_time_min: 0
+ trip_time: 0
+ license_plate: "CBJ 454|sweden"
+ chassis_wear: 0
+ chassis_wear_unfixable: 0
+ wheels_wear: 4
+ wheels_wear[0]: 0
+ wheels_wear[1]: 0
+ wheels_wear[2]: 0
+ wheels_wear[3]: 0
+ wheels_wear_unfixable: 4
+ wheels_wear_unfixable[0]: 0
+ wheels_wear_unfixable[1]: 0
+ wheels_wear_unfixable[2]: 0
+ wheels_wear_unfixable[3]: 0
+ sliding_axle_offset: 0
+}
+
+vehicle_accessory : _nameless.1c7.7562.4428 {
+ data_path: "/def/vehicle/trailer_owned/scs.lowbed/data.sii"
+ refund: 0
+}
+
+vehicle_addon_accessory : _nameless.1c6.0baf.39c8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.lowbed/accessory/markers/simple.sii"
+ refund: 440
+}
+
+vehicle_addon_accessory : _nameless.1c6.0baf.1ec8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.lowbed/accessory/r_bumper/euro_3.sii"
+ refund: 440
+}
+
+vehicle_addon_accessory : _nameless.1c6.0baf.2888 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.lowbed/accessory/r_mudflap/simple.sii"
+ refund: 400
+}
+
+vehicle_wheel_accessory : _nameless.1c5.cbe2.9ed8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_tire/245_70_r17_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c5.cbe2.9d18 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c5.cbe2.9f48 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.1c5.cbe2.8f18 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+
+vehicle_wheel_accessory : _nameless.1c5.cbe2.96f8 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_tire/245_70_r17_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c5.cbe2.9ae8 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c5.cbe2.9a08 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.1c5.cbe2.9c38 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+
+vehicle_wheel_accessory : _nameless.1c5.cbe2.9ca8 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_tire/245_70_r17_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c5.cbe2.94c8 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c5.cbe2.a648 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.1c5.cbe2.8ab8 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+
+vehicle_addon_accessory : _nameless.1c6.0baf.30c8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.lowbed/accessory/chs_f_l/cage_short.sii"
+ refund: 600
+}
+
+vehicle_addon_accessory : _nameless.1c6.0baf.1f88 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.lowbed/accessory/chs_f_r/cage_short.sii"
+ refund: 600
+}
+
+vehicle_wheel_accessory : _nameless.1c5.cbe2.9d88 {
+ offset: 6
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_tire/245_70_r17_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c5.cbe2.90d8 {
+ offset: 6
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c5.cbe2.9228 {
+ offset: 6
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.1c5.cbe2.9378 {
+ offset: 6
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+
+vehicle_accessory : _nameless.1c7.7562.3dc8 {
+ data_path: "/def/vehicle/trailer_owned/scs.lowbed/chassis/ch_4.sii"
+ refund: 27000
+}
+
+vehicle_accessory : _nameless.1c7.7562.42a8 {
+ data_path: "/def/vehicle/trailer_owned/scs.lowbed/body/short.sii"
+ refund: 20000
+}
+
+vehicle_addon_accessory : _nameless.1c6.0baf.3b48 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.lowbed/accessory/rear_body/ramps.sii"
+ refund: 4000
+}
+
+vehicle_paint_job_accessory : _nameless.1c6.e60b.33e8 {
+ mask_r_color: (1, 0, 0)
+ mask_g_color: (0, 1, 0)
+ mask_b_color: (0, 0, 1)
+ flake_color: (0, 1, 0)
+ flip_color: (1, 0, 0)
+ base_color: (&3ea7d289, 0, 0)
+ data_path: "/def/vehicle/trailer_owned/scs.lowbed/paint_job/color4.sii"
+ refund: 5200
+}
+
+vehicle_addon_accessory : _nameless.1c6.0baf.3488 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.lowbed/accessory/f_body/paint.sii"
+ refund: 900
+}
+

@@ -1,0 +1,165 @@
+trailer : _nameless.1c6.2370.9768 {
+ trailer_definition: _nameless.1c6.e378.4468
+ oversize: false
+ cargo_mass: 0
+ cargo_damage: 0
+ virtual_rear_wheels_offset: 0
+ slave_trailer: null
+ is_private: false
+ trailer_body_wear: 0
+ trailer_body_wear_unfixable: 0
+ accessories: 16
+ accessories[0]: _nameless.1c5.cbb9.2d18
+ accessories[1]: _nameless.1c6.ec8d.2c58
+ accessories[2]: _nameless.1c6.cdc5.9cd8
+ accessories[3]: _nameless.1c6.cdc5.a098
+ accessories[4]: _nameless.1c6.cdc5.9858
+ accessories[5]: _nameless.1c6.cdc5.8dd8
+ accessories[6]: _nameless.1c7.7f28.e8c8
+ accessories[7]: _nameless.1c7.7f28.dcf8
+ accessories[8]: _nameless.1c7.7f28.d198
+ accessories[9]: _nameless.1c7.7f28.d9e8
+ accessories[10]: _nameless.1c7.7f28.eaf8
+ accessories[11]: _nameless.1c7.7f28.dd68
+ accessories[12]: _nameless.1c7.7f28.db38
+ accessories[13]: _nameless.1c7.7f28.d4a8
+ accessories[14]: _nameless.1c5.cbb9.3438
+ accessories[15]: _nameless.1c5.cbb9.3018
+ odometer: 0
+ odometer_float_part: &362d9d10
+ integrity_odometer: 0
+ integrity_odometer_float_part: &362d9d10
+ trip_fuel_l: 0
+ trip_fuel: 0
+ trip_recuperation_kwh: 0
+ trip_recuperation: 0
+ trip_distance_km: 0
+ trip_distance: 0
+ trip_time_min: 0
+ trip_time: 0
+ license_plate: "YYE 250|sweden"
+ chassis_wear: 0
+ chassis_wear_unfixable: 0
+ wheels_wear: 2
+ wheels_wear[0]: 0
+ wheels_wear[1]: 0
+ wheels_wear_unfixable: 2
+ wheels_wear_unfixable[0]: 0
+ wheels_wear_unfixable[1]: 0
+ sliding_axle_offset: 0
+}
+
+vehicle_accessory : _nameless.1c5.cbb9.2d18 {
+ data_path: "/def/vehicle/trailer_owned/scs.lowloader/data.sii"
+ refund: 0
+}
+
+vehicle_paint_job_accessory : _nameless.1c6.ec8d.2c58 {
+ mask_r_color: (1, 0, 0)
+ mask_g_color: (0, 1, 0)
+ mask_b_color: (0, 0, 1)
+ flake_color: (0, 1, 0)
+ flip_color: (1, 0, 0)
+ base_color: (&3ea7d289, 0, 0)
+ data_path: "/def/vehicle/trailer_owned/scs.lowloader/paint_job/color4.sii"
+ refund: 5200
+}
+
+vehicle_addon_accessory : _nameless.1c6.cdc5.9cd8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.lowloader/accessory/f_body/standard.sii"
+ refund: 1200
+}
+
+vehicle_addon_accessory : _nameless.1c6.cdc5.a098 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.lowloader/accessory/markers/simple.sii"
+ refund: 440
+}
+
+vehicle_addon_accessory : _nameless.1c6.cdc5.9858 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.lowloader/accessory/r_bumper/euro_3.sii"
+ refund: 440
+}
+
+vehicle_addon_accessory : _nameless.1c6.cdc5.8dd8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.lowloader/accessory/r_mudflap/simple.sii"
+ refund: 400
+}
+
+vehicle_wheel_accessory : _nameless.1c7.7f28.e8c8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_tire/245_70_r17_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c7.7f28.dcf8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c7.7f28.d198 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.1c7.7f28.d9e8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+
+vehicle_wheel_accessory : _nameless.1c7.7f28.eaf8 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_tire/245_70_r17_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c7.7f28.dd68 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c7.7f28.db38 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.1c7.7f28.d4a8 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/f_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+
+vehicle_accessory : _nameless.1c5.cbb9.3438 {
+ data_path: "/def/vehicle/trailer_owned/scs.lowloader/chassis/ch_2_ext.sii"
+ refund: 22000
+}
+
+vehicle_accessory : _nameless.1c5.cbb9.3018 {
+ data_path: "/def/vehicle/trailer_owned/scs.lowloader/body/long.sii"
+ refund: 20000
+}
+

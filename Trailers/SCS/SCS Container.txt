@@ -1,0 +1,174 @@
+trailer : _nameless.23d.46ad.01c8 {
+ trailer_definition: null
+ oversize: false
+ cargo_mass: 0
+ cargo_damage: 0
+ virtual_rear_wheels_offset: 0
+ slave_trailer: null
+ is_private: false
+ trailer_body_wear: 0
+ trailer_body_wear_unfixable: 0
+ accessories: 18
+ accessories[0]: _nameless.23d.95ac.b118
+ accessories[1]: _nameless.23d.7e45.ccd8
+ accessories[2]: _nameless.23d.95ac.a8d8
+ accessories[3]: _nameless.23c.ff0d.9278
+ accessories[4]: _nameless.23c.ff0d.9938
+ accessories[5]: _nameless.23d.95ac.b238
+ accessories[6]: _nameless.23d.64ad.ec38
+ accessories[7]: _nameless.23d.64ad.eca8
+ accessories[8]: _nameless.23d.64ad.ed18
+ accessories[9]: _nameless.23d.64ad.edf8
+ accessories[10]: _nameless.23d.64ad.f108
+ accessories[11]: _nameless.23d.64ad.f178
+ accessories[12]: _nameless.23d.64ad.f2c8
+ accessories[13]: _nameless.23d.64ad.f488
+ accessories[14]: _nameless.23d.64ad.db98
+ accessories[15]: _nameless.23d.64ae.0f38
+ accessories[16]: _nameless.23d.64ae.0918
+ accessories[17]: _nameless.23d.64ae.0b48
+ odometer: 0
+ odometer_float_part: 0
+ integrity_odometer: 0
+ integrity_odometer_float_part: 0
+ trip_fuel_l: 0
+ trip_fuel: 0
+ trip_recuperation_kwh: 0
+ trip_recuperation: 0
+ trip_distance_km: 0
+ trip_distance: 0
+ trip_time_min: 0
+ trip_time: 0
+ license_plate: "<color value=FF000000><align right=145><font xscale=1.25 yscale=1.25>PJK-500</font></align>|finland"
+ chassis_wear: 0
+ chassis_wear_unfixable: 0
+ wheels_wear: 0
+ wheels_wear_unfixable: 0
+ sliding_axle_offset: 0
+}
+
+vehicle_accessory : _nameless.23d.95ac.b118 {
+ data_path: "/def/vehicle/trailer_owned/scs.gooseneck/data.sii"
+ refund: 0
+}
+
+vehicle_paint_job_accessory : _nameless.23d.7e45.ccd8 {
+ mask_r_color: (1, 0, 0)
+ mask_g_color: (0, 1, 0)
+ mask_b_color: (0, 0, 1)
+ flake_color: (0, 1, 0)
+ flip_color: (1, 0, 0)
+ base_color: (&3cd6a162, &3ddb22d1, &3e932618)
+ data_path: "/def/vehicle/trailer_owned/scs.gooseneck/paint_job/color.sii"
+ refund: 2600
+}
+
+vehicle_accessory : _nameless.23d.95ac.a8d8 {
+ data_path: "/def/vehicle/trailer_owned/scs.gooseneck/chassis/ch_3.sii"
+ refund: 20000
+}
+
+vehicle_addon_accessory : _nameless.23c.ff0d.9278 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.gooseneck/accessory/r_bumper/euro_3.sii"
+ refund: 440
+}
+
+vehicle_addon_accessory : _nameless.23c.ff0d.9938 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.gooseneck/accessory/markers/simple_136.sii"
+ refund: 440
+}
+
+vehicle_accessory : _nameless.23d.95ac.b238 {
+ data_path: "/def/vehicle/trailer_owned/scs.gooseneck/body/cont_40.sii"
+ refund: 200
+}
+
+vehicle_wheel_accessory : _nameless.23d.64ad.ec38 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.23d.64ad.eca8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.23d.64ad.ed18 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.23d.64ad.edf8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+
+vehicle_wheel_accessory : _nameless.23d.64ad.f108 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.23d.64ad.f178 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.23d.64ad.f2c8 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.23d.64ad.f488 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+
+vehicle_wheel_accessory : _nameless.23d.64ad.db98 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.23d.64ae.0f38 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.23d.64ae.0918 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.23d.64ae.0b48 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}

@@ -1,0 +1,5198 @@
+{
+  "daf.2021": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "f_logo": [
+      {
+        "file": "ds_lit.sii",
+        "icon": "truck/daf_2021/accessory/f_logo/lit",
+        "name": "@@f_logo_lit@@"
+      }
+    ],
+    "l_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_grill": [
+      {
+        "file": "dutch_lightbox_modern_01.sii",
+        "icon": "truck/daf_2021/accessory/r_grill/dutch_lightbox_modern",
+        "name": "@@r_grill_pure_dutch_steel_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_02.sii",
+        "icon": "truck/daf_2021/accessory/r_grill/dutch_lightbox_modern_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_01.sii",
+        "icon": "truck/daf_2021/accessory/r_grill/dutch_lightbox_modern_roofbar",
+        "name": "@@r_grill_pure_dutch_steel_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_02.sii",
+        "icon": "truck/daf_2021/accessory/r_grill/dutch_lightbox_modern_roofbar_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_01.sii",
+        "icon": "truck/daf_2021/accessory/r_grill/dutch_lightbox_retro",
+        "name": "@@r_grill_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_02.sii",
+        "icon": "truck/daf_2021/accessory/r_grill/dutch_lightbox_retro_look2",
+        "name": "@@r_grill_dutch_power_lightbox@@"
+      }
+    ],
+    "r_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_mudflap": [
+      {
+        "file": "dp_b_4x2.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_b_6x2.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/dutch_power_6x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_b_6x2g.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/dutch_power_6x2g_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_b_6x4t.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/dutch_power_6x4t_pds_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_b_8x4m.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/dutch_power_8x4m_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_w_4x2.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "dp_w_6x2.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/dutch_power_6x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "dp_w_6x2g.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/dutch_power_6x2g_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "dp_w_6x4t.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/dutch_power_6x4t_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "dp_w_8x4m.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/dutch_power_8x4m_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "pds_b_4x2.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_b_6x2.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/pure_dutch_steel_6x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_b_6x2g.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/pure_dutch_steel_6x2g_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_b_6x4t.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/pure_dutch_steel_6x4t_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_b_8x4m.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/pure_dutch_steel_8x4m_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_w_4x2.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      },
+      {
+        "file": "pds_w_6x2.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/pure_dutch_steel_6x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      },
+      {
+        "file": "pds_w_6x2g.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/pure_dutch_steel_6x2g_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      },
+      {
+        "file": "pds_w_6x4t.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/pure_dutch_steel_6x4t_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      },
+      {
+        "file": "pds_w_8x4m.sii",
+        "icon": "truck/daf_2021/accessory/r_mudflap/pure_dutch_steel_8x4m_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      }
+    ],
+    "steering_w": [
+      {
+        "file": "ds_golden.sii",
+        "icon": "truck/daf_2021/accessory/steering_w/pearl_golden",
+        "name": "@@steering_w_standard_golden@@"
+      },
+      {
+        "file": "ds_green.sii",
+        "icon": "truck/daf_2021/accessory/steering_w/pearl_green",
+        "name": "@@steering_w_standard_green@@"
+      },
+      {
+        "file": "ds_hunter.sii",
+        "icon": "truck/daf_2021/accessory/steering_w/pearl_hunter",
+        "name": "@@steering_w_standard_hunter_2024@@"
+      },
+      {
+        "file": "ds_pearl.sii",
+        "icon": "truck/daf_2021/accessory/steering_w/pearl",
+        "name": "@@steering_w_standard_pearl@@"
+      },
+      {
+        "file": "ds_pink.sii",
+        "icon": "truck/daf_2021/accessory/steering_w/pearl_pink",
+        "name": "@@steering_w_standard_pink@@"
+      },
+      {
+        "file": "ds_red.sii",
+        "icon": "truck/daf_2021/accessory/steering_w/pearl_red",
+        "name": "@@steering_w_standard_red@@"
+      },
+      {
+        "file": "ds_retro_black.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_black",
+        "name": "@@steering_w_retro_black@@"
+      },
+      {
+        "file": "ds_retro_golden.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_golden",
+        "name": "@@steering_w_retro_golden@@"
+      },
+      {
+        "file": "ds_retro_green.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_green",
+        "name": "@@steering_w_retro_green@@"
+      },
+      {
+        "file": "ds_retro_ivory.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_ivory",
+        "name": "@@steering_w_retro_ivory@@"
+      },
+      {
+        "file": "ds_retro_paint.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_paint",
+        "name": "@@steering_w_retro_paint@@"
+      },
+      {
+        "file": "ds_retro_pearl.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl",
+        "name": "@@steering_w_retro_pearl@@"
+      },
+      {
+        "file": "ds_retro_pearl_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl_2",
+        "name": "@@steering_w_retro_pearl_2@@"
+      },
+      {
+        "file": "ds_retro_red.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_red",
+        "name": "@@steering_w_retro_red@@"
+      },
+      {
+        "file": "ds_retro_red_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_2_red_2",
+        "name": "@@steering_w_retro_red_2@@"
+      }
+    ]
+  },
+  "daf.xd": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "f_logo": [
+      {
+        "file": "ds_lit.sii",
+        "icon": "truck/daf_2021/accessory/f_logo/lit",
+        "name": "@@f_logo_lit@@"
+      }
+    ],
+    "l_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_grill": [
+      {
+        "file": "dutch_lightbox_modern_01.sii",
+        "icon": "truck/daf_xd/accessory/r_grill/dutch_lightbox_modern",
+        "name": "@@r_grill_pure_dutch_steel_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_02.sii",
+        "icon": "truck/daf_xd/accessory/r_grill/dutch_lightbox_modern_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_01.sii",
+        "icon": "truck/daf_xd/accessory/r_grill/dutch_lightbox_modern_roofbar",
+        "name": "@@r_grill_pure_dutch_steel_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_02.sii",
+        "icon": "truck/daf_xd/accessory/r_grill/dutch_lightbox_modern_roofbar_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_01.sii",
+        "icon": "truck/daf_xd/accessory/r_grill/dutch_lightbox_retro",
+        "name": "@@r_grill_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_02.sii",
+        "icon": "truck/daf_xd/accessory/r_grill/dutch_lightbox_retro_look2",
+        "name": "@@r_grill_dutch_power_lightbox@@"
+      }
+    ],
+    "r_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_mudflap": [
+      {
+        "file": "dp_b_4x2.sii",
+        "icon": "truck/daf_xd/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_b_6x2.sii",
+        "icon": "truck/daf_xd/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_b_6x2g.sii",
+        "icon": "truck/daf_xd/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_b_6x2t.sii",
+        "icon": "truck/daf_xd/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_b_6x4t.sii",
+        "icon": "truck/daf_xd/accessory/r_mudflap/dutch_power_6x4t_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_w_4x2.sii",
+        "icon": "truck/daf_xd/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "dp_w_6x2.sii",
+        "icon": "truck/daf_xd/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "dp_w_6x2g.sii",
+        "icon": "truck/daf_xd/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "dp_w_6x2t.sii",
+        "icon": "truck/daf_xd/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "dp_w_6x4t.sii",
+        "icon": "truck/daf_xd/accessory/r_mudflap/dutch_power_6x4t_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "pds_b_4x2.sii",
+        "icon": "truck/daf_xd/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_b_6x2.sii",
+        "icon": "truck/daf_xd/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_b_6x2g.sii",
+        "icon": "truck/daf_xd/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_b_6x2t.sii",
+        "icon": "truck/daf_xd/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_w_4x2.sii",
+        "icon": "truck/daf_xd/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      },
+      {
+        "file": "pds_w_6x2.sii",
+        "icon": "truck/daf_xd/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      },
+      {
+        "file": "pds_w_6x2g.sii",
+        "icon": "truck/daf_xd/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      },
+      {
+        "file": "pds_w_6x2t.sii",
+        "icon": "truck/daf_xd/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      }
+    ],
+    "steering_w": [
+      {
+        "file": "ds_golden.sii",
+        "icon": "truck/daf_2021/accessory/steering_w/pearl_golden",
+        "name": "@@steering_w_standard_golden@@"
+      },
+      {
+        "file": "ds_green.sii",
+        "icon": "truck/daf_2021/accessory/steering_w/pearl_green",
+        "name": "@@steering_w_standard_green@@"
+      },
+      {
+        "file": "ds_hunter.sii",
+        "icon": "truck/daf_2021/accessory/steering_w/pearl_hunter",
+        "name": "@@steering_w_standard_hunter_2024@@"
+      },
+      {
+        "file": "ds_pearl.sii",
+        "icon": "truck/daf_2021/accessory/steering_w/pearl",
+        "name": "@@steering_w_standard_pearl@@"
+      },
+      {
+        "file": "ds_pink.sii",
+        "icon": "truck/daf_2021/accessory/steering_w/pearl_pink",
+        "name": "@@steering_w_standard_pink@@"
+      },
+      {
+        "file": "ds_red.sii",
+        "icon": "truck/daf_2021/accessory/steering_w/pearl_red",
+        "name": "@@steering_w_standard_red@@"
+      },
+      {
+        "file": "ds_retro_black.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_black",
+        "name": "@@steering_w_retro_black@@"
+      },
+      {
+        "file": "ds_retro_golden.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_golden",
+        "name": "@@steering_w_retro_golden@@"
+      },
+      {
+        "file": "ds_retro_green.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_green",
+        "name": "@@steering_w_retro_green@@"
+      },
+      {
+        "file": "ds_retro_ivory.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_ivory",
+        "name": "@@steering_w_retro_ivory@@"
+      },
+      {
+        "file": "ds_retro_paint.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_paint",
+        "name": "@@steering_w_retro_paint@@"
+      },
+      {
+        "file": "ds_retro_pearl.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl",
+        "name": "@@steering_w_retro_pearl@@"
+      },
+      {
+        "file": "ds_retro_pearl_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl_2",
+        "name": "@@steering_w_retro_pearl_2@@"
+      },
+      {
+        "file": "ds_retro_red.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_red",
+        "name": "@@steering_w_retro_red@@"
+      },
+      {
+        "file": "ds_retro_red_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_2_red_2",
+        "name": "@@steering_w_retro_red_2@@"
+      }
+    ]
+  },
+  "daf.xf": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "r_grill": [
+      {
+        "file": "dutch_lightbox_modern_01.sii",
+        "icon": "truck/daf_xf/accessory/r_grill/dutch_lightbox_modern",
+        "name": "@@r_grill_pure_dutch_steel_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_02.sii",
+        "icon": "truck/daf_xf/accessory/r_grill/dutch_lightbox_modern_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_01.sii",
+        "icon": "truck/daf_xf/accessory/r_grill/dutch_lightbox_modern_roofbar",
+        "name": "@@r_grill_pure_dutch_steel_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_02.sii",
+        "icon": "truck/daf_xf/accessory/r_grill/dutch_lightbox_modern_roofbar_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_01.sii",
+        "icon": "truck/daf_xf/accessory/r_grill/dutch_lightbox_retro",
+        "name": "@@r_grill_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_02.sii",
+        "icon": "truck/daf_xf/accessory/r_grill/dutch_lightbox_retro_look2",
+        "name": "@@r_grill_dutch_power_lightbox@@"
+      }
+    ],
+    "r_mudflap": [
+      {
+        "file": "dp_b.sii",
+        "icon": "truck/daf_xf/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_w.sii",
+        "icon": "truck/daf_xf/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "pds_b.sii",
+        "icon": "truck/daf_xf/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_w.sii",
+        "icon": "truck/daf_xf/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      }
+    ]
+  },
+  "daf.xf_electric": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ]
+  },
+  "daf.xf_euro6": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "f_badge": [
+      {
+        "file": "ds_lit.sii",
+        "icon": "truck/daf_2021/accessory/f_logo/lit",
+        "name": "@@f_logo_lit@@"
+      }
+    ],
+    "l_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_grill": [
+      {
+        "file": "dutch_lightbox_modern_01.sii",
+        "icon": "truck/daf_xf_euro6/accessory/r_grill/dutch_lightbox_modern",
+        "name": "@@r_grill_pure_dutch_steel_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_02.sii",
+        "icon": "truck/daf_xf_euro6/accessory/r_grill/dutch_lightbox_modern_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_01.sii",
+        "icon": "truck/daf_xf_euro6/accessory/r_grill/dutch_lightbox_modern_roofbar",
+        "name": "@@r_grill_pure_dutch_steel_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_02.sii",
+        "icon": "truck/daf_xf_euro6/accessory/r_grill/dutch_lightbox_modern_roofbar_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_01.sii",
+        "icon": "truck/daf_xf_euro6/accessory/r_grill/dutch_lightbox_retro",
+        "name": "@@r_grill_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_02.sii",
+        "icon": "truck/daf_xf_euro6/accessory/r_grill/dutch_lightbox_retro_look2",
+        "name": "@@r_grill_dutch_power_lightbox@@"
+      }
+    ],
+    "r_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_mudflap": [
+      {
+        "file": "dp_b.sii",
+        "icon": "truck/daf_xf_euro6/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_w.sii",
+        "icon": "truck/daf_xf_euro6/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "pds_b.sii",
+        "icon": "truck/daf_xf_euro6/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_w.sii",
+        "icon": "truck/daf_xf_euro6/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      }
+    ],
+    "steering_w": [
+      {
+        "file": "ds_golden.sii",
+        "icon": "truck/daf_xf_euro6/accessory/steering_w/pearl_golden",
+        "name": "@@steering_w_standard_golden@@"
+      },
+      {
+        "file": "ds_green.sii",
+        "icon": "truck/daf_xf_euro6/accessory/steering_w/pearl_green",
+        "name": "@@steering_w_standard_green@@"
+      },
+      {
+        "file": "ds_hunter.sii",
+        "icon": "truck/daf_xf_euro6/accessory/steering_w/pearl_hunter",
+        "name": "@@steering_w_standard_hunter_2024@@"
+      },
+      {
+        "file": "ds_pearl.sii",
+        "icon": "truck/daf_xf_euro6/accessory/steering_w/pearl_pearl",
+        "name": "@@steering_w_standard_pearl@@"
+      },
+      {
+        "file": "ds_pink.sii",
+        "icon": "truck/daf_xf_euro6/accessory/steering_w/pearl_pink",
+        "name": "@@steering_w_standard_pink@@"
+      },
+      {
+        "file": "ds_red.sii",
+        "icon": "truck/daf_xf_euro6/accessory/steering_w/pearl_red",
+        "name": "@@steering_w_standard_red@@"
+      },
+      {
+        "file": "ds_retro_black.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_black",
+        "name": "@@steering_w_retro_black@@"
+      },
+      {
+        "file": "ds_retro_golden.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_golden",
+        "name": "@@steering_w_retro_golden@@"
+      },
+      {
+        "file": "ds_retro_green.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_green",
+        "name": "@@steering_w_retro_green@@"
+      },
+      {
+        "file": "ds_retro_ivory.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_ivory",
+        "name": "@@steering_w_retro_ivory@@"
+      },
+      {
+        "file": "ds_retro_paint.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_paint",
+        "name": "@@steering_w_retro_paint@@"
+      },
+      {
+        "file": "ds_retro_pearl.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl",
+        "name": "@@steering_w_retro_pearl@@"
+      },
+      {
+        "file": "ds_retro_pearl_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl_2",
+        "name": "@@steering_w_retro_pearl_2@@"
+      },
+      {
+        "file": "ds_retro_red.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_red",
+        "name": "@@steering_w_retro_red@@"
+      },
+      {
+        "file": "ds_retro_red_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_2_red_2",
+        "name": "@@steering_w_retro_red_2@@"
+      }
+    ]
+  },
+  "iveco.hiway": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ]
+  },
+  "iveco.stralis": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ]
+  },
+  "iveco.sway": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "f_logo": [
+      {
+        "file": "ds_lit.sii",
+        "icon": "truck/iveco_sway/accessory/f_logo/lit",
+        "name": "@@f_logo_lit@@"
+      }
+    ],
+    "r_grill": [
+      {
+        "file": "dutch_lightbox_modern_01.sii",
+        "icon": "truck/iveco_sway/accessory/r_grill/dutch_lightbox_modern",
+        "name": "@@r_grill_pure_dutch_steel_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_02.sii",
+        "icon": "truck/iveco_sway/accessory/r_grill/dutch_lightbox_modern_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_01.sii",
+        "icon": "truck/iveco_sway/accessory/r_grill/dutch_lightbox_modern_roofbar",
+        "name": "@@r_grill_pure_dutch_steel_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_02.sii",
+        "icon": "truck/iveco_sway/accessory/r_grill/dutch_lightbox_modern_roofbar_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_01.sii",
+        "icon": "truck/iveco_sway/accessory/r_grill/dutch_lightbox_retro",
+        "name": "@@r_grill_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_02.sii",
+        "icon": "truck/iveco_sway/accessory/r_grill/dutch_lightbox_retro_look2",
+        "name": "@@r_grill_dutch_power_lightbox@@"
+      }
+    ],
+    "r_mudflap": [
+      {
+        "file": "dp_b_4x2.sii",
+        "icon": "truck/iveco_sway/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_b_6x2.sii",
+        "icon": "truck/iveco_sway/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_w_4x2.sii",
+        "icon": "truck/iveco_sway/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "dp_w_6x2.sii",
+        "icon": "truck/iveco_sway/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "pds_b_4x2.sii",
+        "icon": "truck/iveco_sway/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_b_6x2.sii",
+        "icon": "truck/iveco_sway/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_w_4x2.sii",
+        "icon": "truck/iveco_sway/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      },
+      {
+        "file": "pds_w_6x2.sii",
+        "icon": "truck/iveco_sway/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      }
+    ],
+    "steering_w": [
+      {
+        "file": "ds_golden.sii",
+        "icon": "truck/iveco_sway/accessory/steering_w/pearl_golden",
+        "name": "@@steering_w_standard_golden@@"
+      },
+      {
+        "file": "ds_green.sii",
+        "icon": "truck/iveco_sway/accessory/steering_w/pearl_green",
+        "name": "@@steering_w_standard_green@@"
+      },
+      {
+        "file": "ds_hunter.sii",
+        "icon": "truck/iveco_sway/accessory/steering_w/pearl_hunter",
+        "name": "@@steering_w_standard_hunter_2024@@"
+      },
+      {
+        "file": "ds_pearl.sii",
+        "icon": "truck/iveco_sway/accessory/steering_w/pearl_pearl",
+        "name": "@@steering_w_standard_pearl@@"
+      },
+      {
+        "file": "ds_pink.sii",
+        "icon": "truck/iveco_sway/accessory/steering_w/pearl_pink",
+        "name": "@@steering_w_standard_pink@@"
+      },
+      {
+        "file": "ds_red.sii",
+        "icon": "truck/iveco_sway/accessory/steering_w/pearl_red",
+        "name": "@@steering_w_standard_red@@"
+      },
+      {
+        "file": "ds_retro_black.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_black",
+        "name": "@@steering_w_retro_black@@"
+      },
+      {
+        "file": "ds_retro_golden.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_golden",
+        "name": "@@steering_w_retro_golden@@"
+      },
+      {
+        "file": "ds_retro_green.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_green",
+        "name": "@@steering_w_retro_green@@"
+      },
+      {
+        "file": "ds_retro_ivory.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_ivory",
+        "name": "@@steering_w_retro_ivory@@"
+      },
+      {
+        "file": "ds_retro_paint.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_paint",
+        "name": "@@steering_w_retro_paint@@"
+      },
+      {
+        "file": "ds_retro_pearl.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl",
+        "name": "@@steering_w_retro_pearl@@"
+      },
+      {
+        "file": "ds_retro_pearl_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl_2",
+        "name": "@@steering_w_retro_pearl_2@@"
+      },
+      {
+        "file": "ds_retro_red.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_red",
+        "name": "@@steering_w_retro_red@@"
+      },
+      {
+        "file": "ds_retro_red_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_2_red_2",
+        "name": "@@steering_w_retro_red_2@@"
+      }
+    ]
+  },
+  "man.tgx": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "r_grill": [
+      {
+        "file": "dutch_lightbox_modern_01.sii",
+        "icon": "truck/man_tgx/accessory/r_grill/dutch_lightbox_modern",
+        "name": "@@r_grill_pure_dutch_steel_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_02.sii",
+        "icon": "truck/man_tgx/accessory/r_grill/dutch_lightbox_modern_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_01.sii",
+        "icon": "truck/man_tgx/accessory/r_grill/dutch_lightbox_modern_roofbar",
+        "name": "@@r_grill_pure_dutch_steel_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_02.sii",
+        "icon": "truck/man_tgx/accessory/r_grill/dutch_lightbox_modern_roofbar_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_01.sii",
+        "icon": "truck/man_tgx/accessory/r_grill/dutch_lightbox_retro",
+        "name": "@@r_grill_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_02.sii",
+        "icon": "truck/man_tgx/accessory/r_grill/dutch_lightbox_retro_look2",
+        "name": "@@r_grill_dutch_power_lightbox@@"
+      }
+    ],
+    "steering_w": [
+      {
+        "file": "ds_golden.sii",
+        "icon": "truck/man_tgx_euro6/accessory/steering_w/pearl_golden",
+        "name": "@@steering_w_standard_golden@@"
+      },
+      {
+        "file": "ds_green.sii",
+        "icon": "truck/man_tgx_euro6/accessory/steering_w/pearl_green",
+        "name": "@@steering_w_standard_green@@"
+      },
+      {
+        "file": "ds_hunter.sii",
+        "icon": "truck/man_tgx_euro6/accessory/steering_w/pearl_hunter",
+        "name": "@@steering_w_standard_hunter_2024@@"
+      },
+      {
+        "file": "ds_pearl.sii",
+        "icon": "truck/man_tgx_euro6/accessory/steering_w/pearl_pearl",
+        "name": "@@steering_w_standard_pearl@@"
+      },
+      {
+        "file": "ds_pink.sii",
+        "icon": "truck/man_tgx_euro6/accessory/steering_w/pearl_pink",
+        "name": "@@steering_w_standard_pink@@"
+      },
+      {
+        "file": "ds_red.sii",
+        "icon": "truck/man_tgx_euro6/accessory/steering_w/pearl_red",
+        "name": "@@steering_w_standard_red@@"
+      },
+      {
+        "file": "ds_retro_black.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_black",
+        "name": "@@steering_w_retro_black@@"
+      },
+      {
+        "file": "ds_retro_golden.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_golden",
+        "name": "@@steering_w_retro_golden@@"
+      },
+      {
+        "file": "ds_retro_green.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_green",
+        "name": "@@steering_w_retro_green@@"
+      },
+      {
+        "file": "ds_retro_ivory.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_ivory",
+        "name": "@@steering_w_retro_ivory@@"
+      },
+      {
+        "file": "ds_retro_paint.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_paint",
+        "name": "@@steering_w_retro_paint@@"
+      },
+      {
+        "file": "ds_retro_pearl.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl",
+        "name": "@@steering_w_retro_pearl@@"
+      },
+      {
+        "file": "ds_retro_pearl_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl_2",
+        "name": "@@steering_w_retro_pearl_2@@"
+      },
+      {
+        "file": "ds_retro_red.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_red",
+        "name": "@@steering_w_retro_red@@"
+      },
+      {
+        "file": "ds_retro_red_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_2_red_2",
+        "name": "@@steering_w_retro_red_2@@"
+      }
+    ]
+  },
+  "man.tgx_2020": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "f_badge": [
+      {
+        "file": "ds_lit.sii",
+        "icon": "truck/man_tgx_2020/accessory/f_badge/lit",
+        "name": "@@f_logo_lit@@"
+      }
+    ],
+    "f_logo": [
+      {
+        "file": "ds_lit.sii",
+        "icon": "truck/man_tgx_2020/accessory/f_logo/lit",
+        "name": "@@f_logo_lit@@"
+      }
+    ],
+    "l_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_grill": [
+      {
+        "file": "dutch_lightbox_modern_01.sii",
+        "icon": "truck/man_tgx_2020/accessory/r_grill/dutch_lightbox_modern",
+        "name": "@@r_grill_pure_dutch_steel_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_02.sii",
+        "icon": "truck/man_tgx_2020/accessory/r_grill/dutch_lightbox_modern_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_01.sii",
+        "icon": "truck/man_tgx_2020/accessory/r_grill/dutch_lightbox_modern_roofbar",
+        "name": "@@r_grill_pure_dutch_steel_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_02.sii",
+        "icon": "truck/man_tgx_2020/accessory/r_grill/dutch_lightbox_modern_roofbar_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_01.sii",
+        "icon": "truck/man_tgx_2020/accessory/r_grill/dutch_lightbox_retro",
+        "name": "@@r_grill_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_02.sii",
+        "icon": "truck/man_tgx_2020/accessory/r_grill/dutch_lightbox_retro_look2",
+        "name": "@@r_grill_dutch_power_lightbox@@"
+      }
+    ],
+    "r_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_mudflap": [
+      {
+        "file": "dp_b.sii",
+        "icon": "truck/man_tgx_2020/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_w.sii",
+        "icon": "truck/man_tgx_2020/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "pds_b.sii",
+        "icon": "truck/man_tgx_2020/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_w.sii",
+        "icon": "truck/man_tgx_2020/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      }
+    ],
+    "steering_w": [
+      {
+        "file": "ds_golden.sii",
+        "icon": "truck/man_tgx_2020/accessory/steering_w/pearl_golden",
+        "name": "@@steering_w_standard_golden@@"
+      },
+      {
+        "file": "ds_green.sii",
+        "icon": "truck/man_tgx_2020/accessory/steering_w/pearl_green",
+        "name": "@@steering_w_standard_green@@"
+      },
+      {
+        "file": "ds_hunter.sii",
+        "icon": "truck/man_tgx_2020/accessory/steering_w/pearl_hunter",
+        "name": "@@steering_w_standard_hunter_2024@@"
+      },
+      {
+        "file": "ds_pearl.sii",
+        "icon": "truck/man_tgx_2020/accessory/steering_w/pearl_pearl",
+        "name": "@@steering_w_standard_pearl@@"
+      },
+      {
+        "file": "ds_pink.sii",
+        "icon": "truck/man_tgx_2020/accessory/steering_w/pearl_pink",
+        "name": "@@steering_w_standard_pink@@"
+      },
+      {
+        "file": "ds_red.sii",
+        "icon": "truck/man_tgx_2020/accessory/steering_w/pearl_red",
+        "name": "@@steering_w_standard_red@@"
+      },
+      {
+        "file": "ds_retro_black.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_black",
+        "name": "@@steering_w_retro_black@@"
+      },
+      {
+        "file": "ds_retro_golden.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_golden",
+        "name": "@@steering_w_retro_golden@@"
+      },
+      {
+        "file": "ds_retro_green.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_green",
+        "name": "@@steering_w_retro_green@@"
+      },
+      {
+        "file": "ds_retro_ivory.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_ivory",
+        "name": "@@steering_w_retro_ivory@@"
+      },
+      {
+        "file": "ds_retro_paint.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_paint",
+        "name": "@@steering_w_retro_paint@@"
+      },
+      {
+        "file": "ds_retro_pearl.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl",
+        "name": "@@steering_w_retro_pearl@@"
+      },
+      {
+        "file": "ds_retro_pearl_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl_2",
+        "name": "@@steering_w_retro_pearl_2@@"
+      },
+      {
+        "file": "ds_retro_red.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_red",
+        "name": "@@steering_w_retro_red@@"
+      },
+      {
+        "file": "ds_retro_red_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_2_red_2",
+        "name": "@@steering_w_retro_red_2@@"
+      }
+    ]
+  },
+  "man.tgx_euro6": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "f_logo": [
+      {
+        "file": "ds_lit.sii",
+        "icon": "truck/man_tgx_euro6/accessory/f_logo/lit",
+        "name": "@@f_logo_lit@@"
+      }
+    ],
+    "l_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_grill": [
+      {
+        "file": "dutch_lightbox_modern_01.sii",
+        "icon": "truck/man_tgx_euro6/accessory/r_grill/dutch_lightbox_modern",
+        "name": "@@r_grill_pure_dutch_steel_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_02.sii",
+        "icon": "truck/man_tgx_euro6/accessory/r_grill/dutch_lightbox_modern_look2",
+        "name": "@@Dutch Holland On Wheels Modern@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_01.sii",
+        "icon": "truck/man_tgx_euro6/accessory/r_grill/dutch_lightbox_retro",
+        "name": "@@Holland Style Retro paint@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_02.sii",
+        "icon": "truck/man_tgx_euro6/accessory/r_grill/dutch_lightbox_retro_look2",
+        "name": "@@Dutch Power@@"
+      }
+    ],
+    "r_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "steering_w": [
+      {
+        "file": "ds_golden.sii",
+        "icon": "truck/man_tgx_euro6/accessory/steering_w/pearl_golden",
+        "name": "@@steering_w_standard_golden@@"
+      },
+      {
+        "file": "ds_green.sii",
+        "icon": "truck/man_tgx_euro6/accessory/steering_w/pearl_green",
+        "name": "@@steering_w_standard_green@@"
+      },
+      {
+        "file": "ds_hunter.sii",
+        "icon": "truck/man_tgx_euro6/accessory/steering_w/pearl_hunter",
+        "name": "@@steering_w_standard_hunter_2024@@"
+      },
+      {
+        "file": "ds_pearl.sii",
+        "icon": "truck/man_tgx_euro6/accessory/steering_w/pearl_pearl",
+        "name": "@@steering_w_standard_pearl@@"
+      },
+      {
+        "file": "ds_pink.sii",
+        "icon": "truck/man_tgx_euro6/accessory/steering_w/pearl_pink",
+        "name": "@@steering_w_standard_pink@@"
+      },
+      {
+        "file": "ds_red.sii",
+        "icon": "truck/man_tgx_euro6/accessory/steering_w/pearl_red",
+        "name": "@@steering_w_standard_red@@"
+      },
+      {
+        "file": "ds_retro_black.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_black",
+        "name": "@@steering_w_retro_black@@"
+      },
+      {
+        "file": "ds_retro_golden.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_golden",
+        "name": "@@steering_w_retro_golden@@"
+      },
+      {
+        "file": "ds_retro_green.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_green",
+        "name": "@@steering_w_retro_green@@"
+      },
+      {
+        "file": "ds_retro_ivory.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_ivory",
+        "name": "@@steering_w_retro_ivory@@"
+      },
+      {
+        "file": "ds_retro_paint.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_paint",
+        "name": "@@steering_w_retro_paint@@"
+      },
+      {
+        "file": "ds_retro_pearl.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl",
+        "name": "@@steering_w_retro_pearl@@"
+      },
+      {
+        "file": "ds_retro_pearl_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl_2",
+        "name": "@@steering_w_retro_pearl_2@@"
+      },
+      {
+        "file": "ds_retro_red.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_red",
+        "name": "@@steering_w_retro_red@@"
+      },
+      {
+        "file": "ds_retro_red_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_2_red_2",
+        "name": "@@steering_w_retro_red_2@@"
+      }
+    ]
+  },
+  "mercedes.actros": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ]
+  },
+  "mercedes.actros2014": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "f_logo": [
+      {
+        "file": "ds_lit.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/f_logo/lit",
+        "name": "@@f_logo_lit@@"
+      }
+    ],
+    "l_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_grill": [
+      {
+        "file": "dutch_lightbox_modern_01.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/r_grill/dutch_lightbox_modern",
+        "name": "@@r_grill_pure_dutch_steel_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_02.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/r_grill/dutch_lightbox_modern_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_01.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/r_grill/dutch_lightbox_modern_roofbar",
+        "name": "@@r_grill_pure_dutch_steel_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_02.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/r_grill/dutch_lightbox_modern_roofbar_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_01.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/r_grill/dutch_lightbox_retro",
+        "name": "@@r_grill_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_02.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/r_grill/dutch_lightbox_retro_look2",
+        "name": "@@r_grill_dutch_power_lightbox@@"
+      }
+    ],
+    "r_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_mudflap": [
+      {
+        "file": "dp_b.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_w.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "goin_b.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/r_mudflap/goinstyle_wide_4x2_gis_black",
+        "name": "@@mudflap_go_in_style_black@@"
+      },
+      {
+        "file": "goin_f.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/r_mudflap/goinstyle_wide_4x2_gis_white_f",
+        "name": "@@mudflap_go_in_style_flag@@"
+      },
+      {
+        "file": "goin_w.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/r_mudflap/goinstyle_wide_4x2_gis_white",
+        "name": "@@mudflap_go_in_style_white@@"
+      },
+      {
+        "file": "pds_b.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_w.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      },
+      {
+        "file": "truckj.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/r_mudflap/tj_wide_4x2_gis_white_f",
+        "name": "@@mudflap_truckjunkie@@"
+      }
+    ],
+    "steering_w": [
+      {
+        "file": "ds_golden.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/steering_w/pearl_golden",
+        "name": "@@steering_w_standard_golden@@"
+      },
+      {
+        "file": "ds_green.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/steering_w/pearl_green",
+        "name": "@@steering_w_standard_green@@"
+      },
+      {
+        "file": "ds_hunter.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/steering_w/pearl_hunter",
+        "name": "@@steering_w_standard_hunter_2024@@"
+      },
+      {
+        "file": "ds_pearl.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/steering_w/pearl_pearl",
+        "name": "@@steering_w_standard_pearl@@"
+      },
+      {
+        "file": "ds_pink.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/steering_w/pearl_pink",
+        "name": "@@steering_w_standard_pink@@"
+      },
+      {
+        "file": "ds_red.sii",
+        "icon": "truck/mercedes_actros_2014/accessory/steering_w/pearl_red",
+        "name": "@@steering_w_standard_red@@"
+      },
+      {
+        "file": "ds_retro_black.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_black",
+        "name": "@@steering_w_retro_black@@"
+      },
+      {
+        "file": "ds_retro_golden.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_golden",
+        "name": "@@steering_w_retro_golden@@"
+      },
+      {
+        "file": "ds_retro_green.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_green",
+        "name": "@@steering_w_retro_green@@"
+      },
+      {
+        "file": "ds_retro_ivory.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_ivory",
+        "name": "@@steering_w_retro_ivory@@"
+      },
+      {
+        "file": "ds_retro_paint.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_paint",
+        "name": "@@steering_w_retro_paint@@"
+      },
+      {
+        "file": "ds_retro_pearl.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl",
+        "name": "@@steering_w_retro_pearl@@"
+      },
+      {
+        "file": "ds_retro_pearl_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl_2",
+        "name": "@@steering_w_retro_pearl_2@@"
+      },
+      {
+        "file": "ds_retro_red.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_red",
+        "name": "@@steering_w_retro_red@@"
+      },
+      {
+        "file": "ds_retro_red_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_2_red_2",
+        "name": "@@steering_w_retro_red_2@@"
+      }
+    ]
+  },
+  "renault.etech_t": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ]
+  },
+  "renault.magnum": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "l_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ]
+  },
+  "renault.premium": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "l_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ]
+  },
+  "renault.t": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "f_inlay_chs": [
+      {
+        "file": "lit_24.sii",
+        "icon": "truck/renault_t/accessory/f_inlay_chs/lit_24",
+        "name": "@@f_inlay_chs_lit_24@@"
+      }
+    ],
+    "l_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_grill": [
+      {
+        "file": "dutch_lightbox_modern_01.sii",
+        "icon": "truck/renault_t/accessory/r_grill/dutch_lightbox_modern",
+        "name": "@@r_grill_pure_dutch_steel_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_02.sii",
+        "icon": "truck/renault_t/accessory/r_grill/dutch_lightbox_modern_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_01.sii",
+        "icon": "truck/renault_t/accessory/r_grill/dutch_lightbox_modern_roofbar",
+        "name": "@@r_grill_pure_dutch_steel_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_02.sii",
+        "icon": "truck/renault_t/accessory/r_grill/dutch_lightbox_modern_roofbar_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_01.sii",
+        "icon": "truck/renault_t/accessory/r_grill/dutch_lightbox_retro",
+        "name": "@@r_grill_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_02.sii",
+        "icon": "truck/renault_t/accessory/r_grill/dutch_lightbox_retro_look2",
+        "name": "@@r_grill_dutch_power_lightbox@@"
+      }
+    ],
+    "r_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_mudflap": [
+      {
+        "file": "dp_b_4x2.sii",
+        "icon": "truck/renault_t/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_b_6x2.sii",
+        "icon": "truck/renault_t/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_w_4x2.sii",
+        "icon": "truck/renault_t/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "dp_w_6x2.sii",
+        "icon": "truck/renault_t/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "goin_b_4x2.sii",
+        "icon": "truck/renault_t/accessory/r_mudflap/goinstyle_w_4x2_gis_black",
+        "name": "@@mudflap_go_in_style_black@@"
+      },
+      {
+        "file": "goin_f_4x2.sii",
+        "icon": "truck/renault_t/accessory/r_mudflap/goinstyle_w_4x2_gis_white_f",
+        "name": "@@mudflap_go_in_style_flag@@"
+      },
+      {
+        "file": "goin_w_4x2.sii",
+        "icon": "truck/renault_t/accessory/r_mudflap/goinstyle_w_4x2_gis_white",
+        "name": "@@mudflap_go_in_style_white@@"
+      },
+      {
+        "file": "pds_b_4x2.sii",
+        "icon": "truck/renault_t/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_b_6x2.sii",
+        "icon": "truck/renault_t/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_w_4x2.sii",
+        "icon": "truck/renault_t/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      },
+      {
+        "file": "pds_w_6x2.sii",
+        "icon": "truck/renault_t/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      },
+      {
+        "file": "truckj_4x2.sii",
+        "icon": "truck/renault_t/accessory/r_mudflap/truckj_w_4x2_gis_white_f",
+        "name": "@@mudflap_truckjunkie@@"
+      }
+    ],
+    "steering_w": [
+      {
+        "file": "ds_golden.sii",
+        "icon": "truck/renault_t/accessory/steering_w/pearl_golden",
+        "name": "@@steering_w_standard_golden@@"
+      },
+      {
+        "file": "ds_golden_24.sii",
+        "icon": "truck/renault_t/accessory/steering_w/pearl_24_golden",
+        "name": "@@steering_w_standard_golden_2024@@"
+      },
+      {
+        "file": "ds_green.sii",
+        "icon": "truck/renault_t/accessory/steering_w/pearl_green",
+        "name": "@@steering_w_standard_green@@"
+      },
+      {
+        "file": "ds_green_24.sii",
+        "icon": "truck/renault_t/accessory/steering_w/pearl_24_green",
+        "name": "@@steering_w_standard_green_2024@@"
+      },
+      {
+        "file": "ds_hunter.sii",
+        "icon": "truck/renault_t/accessory/steering_w/pearl_hunter",
+        "name": "@@steering_w_standard_hunter_2024@@"
+      },
+      {
+        "file": "ds_hunter_24.sii",
+        "icon": "truck/renault_t/accessory/steering_w/pearl_24_hunter",
+        "name": "@@steering_w_standard_hunter_2024@@"
+      },
+      {
+        "file": "ds_pearl.sii",
+        "icon": "truck/renault_t/accessory/steering_w/pearl_pearl",
+        "name": "@@steering_w_standard_pearl@@"
+      },
+      {
+        "file": "ds_pearl_24.sii",
+        "icon": "truck/renault_t/accessory/steering_w/pearl_24_pearl",
+        "name": "@@steering_w_standard_pearl_2024@@"
+      },
+      {
+        "file": "ds_pink.sii",
+        "icon": "truck/renault_t/accessory/steering_w/pearl_pink",
+        "name": "@@steering_w_standard_pink@@"
+      },
+      {
+        "file": "ds_pink_24.sii",
+        "icon": "truck/renault_t/accessory/steering_w/pearl_24_pink",
+        "name": "@@steering_w_standard_pink_2024@@"
+      },
+      {
+        "file": "ds_red.sii",
+        "icon": "truck/renault_t/accessory/steering_w/pearl_red",
+        "name": "@@steering_w_standard_red@@"
+      },
+      {
+        "file": "ds_red_24.sii",
+        "icon": "truck/renault_t/accessory/steering_w/pearl_24_red",
+        "name": "@@steering_w_standard_red_2024@@"
+      },
+      {
+        "file": "ds_retro_black.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_black",
+        "name": "@@steering_w_retro_black@@"
+      },
+      {
+        "file": "ds_retro_golden.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_golden",
+        "name": "@@steering_w_retro_golden@@"
+      },
+      {
+        "file": "ds_retro_green.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_green",
+        "name": "@@steering_w_retro_green@@"
+      },
+      {
+        "file": "ds_retro_ivory.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_ivory",
+        "name": "@@steering_w_retro_ivory@@"
+      },
+      {
+        "file": "ds_retro_paint.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_paint",
+        "name": "@@steering_w_retro_paint@@"
+      },
+      {
+        "file": "ds_retro_pearl.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl",
+        "name": "@@steering_w_retro_pearl@@"
+      },
+      {
+        "file": "ds_retro_pearl_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl_2",
+        "name": "@@steering_w_retro_pearl_2@@"
+      },
+      {
+        "file": "ds_retro_red.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_red",
+        "name": "@@steering_w_retro_red@@"
+      },
+      {
+        "file": "ds_retro_red_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_2_red_2",
+        "name": "@@steering_w_retro_red_2@@"
+      }
+    ]
+  },
+  "scania.r": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "f_logo": [
+      {
+        "file": "ds_lit.sii",
+        "icon": "truck/scania_2016/accessory/f_logo/lit",
+        "name": "@@f_logo_lit@@"
+      }
+    ],
+    "l_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_grill": [
+      {
+        "file": "dutch_lightbox_modern_01.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_grill/dutch_lightbox_modern",
+        "name": "@@r_grill_pure_dutch_steel_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_02.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_grill/dutch_lightbox_modern_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_01.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_grill/dutch_lightbox_modern_roofbar",
+        "name": "@@r_grill_pure_dutch_steel_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_02.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_grill/dutch_lightbox_modern_roofbar_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_01.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_grill/dutch_lightbox_retro",
+        "name": "@@r_grill_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_02.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_grill/dutch_lightbox_retro_look2",
+        "name": "@@r_grill_dutch_power_lightbox@@"
+      }
+    ],
+    "r_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_mudflap": [
+      {
+        "file": "dp_b.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_w.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "goin_b.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_mudflap/goinstyle_4x2_gis_black",
+        "name": "@@mudflap_go_in_style_black@@"
+      },
+      {
+        "file": "goin_f.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_mudflap/goinstyle_4x2_gis_white_f",
+        "name": "@@mudflap_go_in_style_flag@@"
+      },
+      {
+        "file": "goin_w.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_mudflap/goinstyle_4x2_gis_white",
+        "name": "@@mudflap_go_in_style_white@@"
+      },
+      {
+        "file": "pds_b.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_w.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      },
+      {
+        "file": "truckj.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_mudflap/truckj_4x2_tj_white",
+        "name": "@@mudflap_truckjunkie@@"
+      }
+    ]
+  },
+  "scania.r_2016": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "f_logo": [
+      {
+        "file": "ds_lit.sii",
+        "icon": "truck/scania_2016/accessory/f_logo/lit",
+        "name": "@@f_logo_lit@@"
+      }
+    ],
+    "l_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_grill": [
+      {
+        "file": "dutch_lightbox_modern_01.sii",
+        "icon": "truck/scania_2016/accessory/r_grill/dutch_lightbox_modern",
+        "name": "@@r_grill_pure_dutch_steel_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_02.sii",
+        "icon": "truck/scania_2016/accessory/r_grill/dutch_lightbox_modern_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_01.sii",
+        "icon": "truck/scania_2016/accessory/r_grill/dutch_lightbox_modern_roofbar",
+        "name": "@@r_grill_pure_dutch_steel_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_02.sii",
+        "icon": "truck/scania_2016/accessory/r_grill/dutch_lightbox_modern_roofbar_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_01.sii",
+        "icon": "truck/scania_2016/accessory/r_grill/dutch_lightbox_retro",
+        "name": "@@r_grill_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_02.sii",
+        "icon": "truck/scania_2016/accessory/r_grill/dutch_lightbox_retro_look2",
+        "name": "@@r_grill_dutch_power_lightbox@@"
+      }
+    ],
+    "r_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_mudflap": [
+      {
+        "file": "dp_b.sii",
+        "icon": "truck/scania_2016/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_w.sii",
+        "icon": "truck/scania_2016/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "pds_b.sii",
+        "icon": "truck/scania_2016/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_w.sii",
+        "icon": "truck/scania_2016/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      }
+    ],
+    "steering_w": [
+      {
+        "file": "ds_golden.sii",
+        "icon": "truck/scania_2016/accessory/steering_w/pearl_golden",
+        "name": "@@steering_w_standard_golden@@"
+      },
+      {
+        "file": "ds_green.sii",
+        "icon": "truck/scania_2016/accessory/steering_w/pearl_green",
+        "name": "@@steering_w_standard_green@@"
+      },
+      {
+        "file": "ds_hunter.sii",
+        "icon": "truck/scania_2016/accessory/steering_w/pearl_hunter",
+        "name": "@@steering_w_standard_hunter_2024@@"
+      },
+      {
+        "file": "ds_pearl.sii",
+        "icon": "truck/scania_2016/accessory/steering_w/pearl_pearl",
+        "name": "@@steering_w_standard_pearl@@"
+      },
+      {
+        "file": "ds_pink.sii",
+        "icon": "truck/scania_2016/accessory/steering_w/pearl_pink",
+        "name": "@@steering_w_standard_pink@@"
+      },
+      {
+        "file": "ds_red.sii",
+        "icon": "truck/scania_2016/accessory/steering_w/pearl_red",
+        "name": "@@steering_w_standard_red@@"
+      },
+      {
+        "file": "ds_retro_black.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_black",
+        "name": "@@steering_w_retro_black@@"
+      },
+      {
+        "file": "ds_retro_golden.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_golden",
+        "name": "@@steering_w_retro_golden@@"
+      },
+      {
+        "file": "ds_retro_green.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_green",
+        "name": "@@steering_w_retro_green@@"
+      },
+      {
+        "file": "ds_retro_ivory.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_ivory",
+        "name": "@@steering_w_retro_ivory@@"
+      },
+      {
+        "file": "ds_retro_paint.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_paint",
+        "name": "@@steering_w_retro_paint@@"
+      },
+      {
+        "file": "ds_retro_pearl.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl",
+        "name": "@@steering_w_retro_pearl@@"
+      },
+      {
+        "file": "ds_retro_pearl_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl_2",
+        "name": "@@steering_w_retro_pearl_2@@"
+      },
+      {
+        "file": "ds_retro_red.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_red",
+        "name": "@@steering_w_retro_red@@"
+      },
+      {
+        "file": "ds_retro_red_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_2_red_2",
+        "name": "@@steering_w_retro_red_2@@"
+      }
+    ]
+  },
+  "scania.streamline": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "l_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_grill": [
+      {
+        "file": "dutch_lightbox_modern_01.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_grill/dutch_lightbox_modern",
+        "name": "@@r_grill_pure_dutch_steel_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_02.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_grill/dutch_lightbox_modern_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_01.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_grill/dutch_lightbox_modern_roofbar",
+        "name": "@@r_grill_pure_dutch_steel_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_02.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_grill/dutch_lightbox_modern_roofbar_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_01.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_grill/dutch_lightbox_retro",
+        "name": "@@r_grill_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_02.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_grill/dutch_lightbox_retro_look2",
+        "name": "@@r_grill_dutch_power_lightbox@@"
+      }
+    ],
+    "r_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_mudflap": [
+      {
+        "file": "dp_b.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_w.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "goin_b.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_mudflap/goinstyle_4x2_gis_black",
+        "name": "@@mudflap_go_in_style_black@@"
+      },
+      {
+        "file": "goin_f.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_mudflap/goinstyle_4x2_gis_white_f",
+        "name": "@@mudflap_go_in_style_flag@@"
+      },
+      {
+        "file": "goin_w.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_mudflap/goinstyle_4x2_gis_white",
+        "name": "@@mudflap_go_in_style_white@@"
+      },
+      {
+        "file": "pds_b.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_w.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      },
+      {
+        "file": "truckj.sii",
+        "icon": "truck/scania_rcab_2009/accessory/r_mudflap/truckj_4x2_tj_white",
+        "name": "@@mudflap_truckjunkie@@"
+      }
+    ]
+  },
+  "scania.s_2016": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "f_logo": [
+      {
+        "file": "ds_lit.sii",
+        "icon": "truck/scania_2016/accessory/f_logo/lit",
+        "name": "@@f_logo_lit@@"
+      }
+    ],
+    "l_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_grill": [
+      {
+        "file": "dutch_lightbox_modern_01.sii",
+        "icon": "truck/scania_2016/accessory/r_grill/dutch_lightbox_modern",
+        "name": "@@r_grill_pure_dutch_steel_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_02.sii",
+        "icon": "truck/scania_2016/accessory/r_grill/dutch_lightbox_modern_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_01.sii",
+        "icon": "truck/scania_2016/accessory/r_grill/dutch_lightbox_modern_roofbar",
+        "name": "@@r_grill_pure_dutch_steel_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_02.sii",
+        "icon": "truck/scania_2016/accessory/r_grill/dutch_lightbox_modern_roofbar_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_01.sii",
+        "icon": "truck/scania_2016/accessory/r_grill/dutch_lightbox_retro",
+        "name": "@@r_grill_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_02.sii",
+        "icon": "truck/scania_2016/accessory/r_grill/dutch_lightbox_retro_look2",
+        "name": "@@r_grill_dutch_power_lightbox@@"
+      }
+    ],
+    "r_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_mudflap": [
+      {
+        "file": "dp_b.sii",
+        "icon": "truck/scania_2016/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_w.sii",
+        "icon": "truck/scania_2016/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "pds_b.sii",
+        "icon": "truck/scania_2016/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_w.sii",
+        "icon": "truck/scania_2016/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      }
+    ],
+    "steering_w": [
+      {
+        "file": "ds_golden.sii",
+        "icon": "truck/scania_2016/accessory/steering_w/pearl_golden",
+        "name": "@@steering_w_standard_golden@@"
+      },
+      {
+        "file": "ds_green.sii",
+        "icon": "truck/scania_2016/accessory/steering_w/pearl_green",
+        "name": "@@steering_w_standard_green@@"
+      },
+      {
+        "file": "ds_hunter.sii",
+        "icon": "truck/scania_2016/accessory/steering_w/pearl_hunter",
+        "name": "@@steering_w_standard_hunter_2024@@"
+      },
+      {
+        "file": "ds_pearl.sii",
+        "icon": "truck/scania_2016/accessory/steering_w/pearl_pearl",
+        "name": "@@steering_w_standard_pearl@@"
+      },
+      {
+        "file": "ds_pink.sii",
+        "icon": "truck/scania_2016/accessory/steering_w/pearl_pink",
+        "name": "@@steering_w_standard_pink@@"
+      },
+      {
+        "file": "ds_red.sii",
+        "icon": "truck/scania_2016/accessory/steering_w/pearl_red",
+        "name": "@@steering_w_standard_red@@"
+      },
+      {
+        "file": "ds_retro_black.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_black",
+        "name": "@@steering_w_retro_black@@"
+      },
+      {
+        "file": "ds_retro_golden.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_golden",
+        "name": "@@steering_w_retro_golden@@"
+      },
+      {
+        "file": "ds_retro_green.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_green",
+        "name": "@@steering_w_retro_green@@"
+      },
+      {
+        "file": "ds_retro_ivory.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_ivory",
+        "name": "@@steering_w_retro_ivory@@"
+      },
+      {
+        "file": "ds_retro_paint.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_paint",
+        "name": "@@steering_w_retro_paint@@"
+      },
+      {
+        "file": "ds_retro_pearl.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl",
+        "name": "@@steering_w_retro_pearl@@"
+      },
+      {
+        "file": "ds_retro_pearl_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl_2",
+        "name": "@@steering_w_retro_pearl_2@@"
+      },
+      {
+        "file": "ds_retro_red.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_red",
+        "name": "@@steering_w_retro_red@@"
+      },
+      {
+        "file": "ds_retro_red_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_2_red_2",
+        "name": "@@steering_w_retro_red_2@@"
+      }
+    ]
+  },
+  "scania.s_2024e": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "l_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ]
+  },
+  "volvo.fh16": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "f_intake_cab": [
+      {
+        "file": "ds_lit.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/f_intake_cab/lit",
+        "name": "@@f_logo_lit@@"
+      }
+    ],
+    "l_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_grill": [
+      {
+        "file": "dutch_lightbox_modern_01.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/r_grill/dutch_lightbox_modern",
+        "name": "@@r_grill_pure_dutch_steel_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_02.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/r_grill/dutch_lightbox_modern_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_01.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/r_grill/dutch_lightbox_modern_roofbar",
+        "name": "@@r_grill_pure_dutch_steel_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_02.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/r_grill/dutch_lightbox_modern_roofbar_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_01.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/r_grill/dutch_lightbox_retro",
+        "name": "@@r_grill_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_02.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/r_grill/dutch_lightbox_retro_look2",
+        "name": "@@r_grill_dutch_power_lightbox@@"
+      }
+    ],
+    "r_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_mudflap": [
+      {
+        "file": "dp_b.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_w.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "goin_b.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/r_mudflap/goinstyle_w_4x2_gis_black",
+        "name": "@@mudflap_go_in_style_black@@"
+      },
+      {
+        "file": "goin_f.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/r_mudflap/goinstyle_4x2_gis_white_f",
+        "name": "@@mudflap_go_in_style_flag@@"
+      },
+      {
+        "file": "goin_w.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/r_mudflap/goinstyle_4x2_gis_white",
+        "name": "@@mudflap_go_in_style_white@@"
+      },
+      {
+        "file": "pds_b.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_w.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      },
+      {
+        "file": "truckj.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/r_mudflap/truckj_4x2_tj_white",
+        "name": "@@mudflap_truckjunkie@@"
+      }
+    ],
+    "steering_w": [
+      {
+        "file": "ds_golden.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/steering_w/pearl_golden",
+        "name": "@@steering_w_standard_golden@@"
+      },
+      {
+        "file": "ds_green.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/steering_w/pearl_green",
+        "name": "@@steering_w_standard_green@@"
+      },
+      {
+        "file": "ds_hunter.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/steering_w/pearl_hunter",
+        "name": "@@steering_w_standard_hunter_2024@@"
+      },
+      {
+        "file": "ds_pearl.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/steering_w/pearl_pearl",
+        "name": "@@steering_w_standard_pearl@@"
+      },
+      {
+        "file": "ds_pink.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/steering_w/pearl_pink",
+        "name": "@@steering_w_standard_pink@@"
+      },
+      {
+        "file": "ds_red.sii",
+        "icon": "truck/volvo_fh16_2009/accessory/steering_w/pearl_red",
+        "name": "@@steering_w_standard_red@@"
+      },
+      {
+        "file": "ds_retro_black.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_black",
+        "name": "@@steering_w_retro_black@@"
+      },
+      {
+        "file": "ds_retro_golden.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_golden",
+        "name": "@@steering_w_retro_golden@@"
+      },
+      {
+        "file": "ds_retro_green.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_green",
+        "name": "@@steering_w_retro_green@@"
+      },
+      {
+        "file": "ds_retro_ivory.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_ivory",
+        "name": "@@steering_w_retro_ivory@@"
+      },
+      {
+        "file": "ds_retro_paint.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_paint",
+        "name": "@@steering_w_retro_paint@@"
+      },
+      {
+        "file": "ds_retro_pearl.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl",
+        "name": "@@steering_w_retro_pearl@@"
+      },
+      {
+        "file": "ds_retro_pearl_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl_2",
+        "name": "@@steering_w_retro_pearl_2@@"
+      },
+      {
+        "file": "ds_retro_red.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_red",
+        "name": "@@steering_w_retro_red@@"
+      },
+      {
+        "file": "ds_retro_red_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_2_red_2",
+        "name": "@@steering_w_retro_red_2@@"
+      }
+    ]
+  },
+  "volvo.fh16_2012": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "f_intake_bar": [
+      {
+        "file": "ds_lit.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/f_intake_bar/lit",
+        "name": "@@f_logo_lit@@"
+      }
+    ],
+    "f_logo": [
+      {
+        "file": "ds_lit.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/f_logo/lit",
+        "name": "@@f_logo_lit@@"
+      }
+    ],
+    "l_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_grill": [
+      {
+        "file": "dutch_lightbox_modern_01.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_grill/dutch_lightbox_modern",
+        "name": "@@r_grill_pure_dutch_steel_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_02.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_grill/dutch_lightbox_modern_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_01.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_grill/dutch_lightbox_modern_roofbar",
+        "name": "@@Pure Dutch Steel Modern Roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_02.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_grill/dutch_lightbox_modern_roofbar_look2",
+        "name": "@@Dutch Holland On Wheels Modern Roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_01.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_grill/dutch_lightbox_retro",
+        "name": "@@r_grill_dutch_power_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_02.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_grill/dutch_lightbox_retro_look2",
+        "name": "@@Dutch Power@@"
+      }
+    ],
+    "r_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_mudflap": [
+      {
+        "file": "dp_b.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_w.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "goin_b.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_mudflap/goinstyle_w_4x2_gis_black",
+        "name": "@@mudflap_go_in_style_black@@"
+      },
+      {
+        "file": "goin_f.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_mudflap/goinstyle_4x2_gis_white_f",
+        "name": "@@mudflap_go_in_style_flag@@"
+      },
+      {
+        "file": "goin_w.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_mudflap/goinstyle_4x2_gis_white",
+        "name": "@@mudflap_go_in_style_white@@"
+      },
+      {
+        "file": "pds_b.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_w.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      },
+      {
+        "file": "truckj.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_mudflap/truckj_4x2_tj_white",
+        "name": "@@mudflap_truckjunkie@@"
+      }
+    ],
+    "steering_w": [
+      {
+        "file": "ds_golden.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/steering_w/pearl_golden",
+        "name": "@@steering_w_standard_golden@@"
+      },
+      {
+        "file": "ds_green.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/steering_w/pearl_green",
+        "name": "@@steering_w_standard_green@@"
+      },
+      {
+        "file": "ds_hunter.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/steering_w/pearl_hunter",
+        "name": "@@steering_w_standard_hunter_2024@@"
+      },
+      {
+        "file": "ds_pearl.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/steering_w/pearl_pearl",
+        "name": "@@steering_w_standard_pearl@@"
+      },
+      {
+        "file": "ds_pink.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/steering_w/pearl_pink",
+        "name": "@@steering_w_standard_pink@@"
+      },
+      {
+        "file": "ds_red.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/steering_w/pearl_red",
+        "name": "@@steering_w_standard_red@@"
+      },
+      {
+        "file": "ds_retro_black.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_black",
+        "name": "@@steering_w_retro_black@@"
+      },
+      {
+        "file": "ds_retro_golden.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_golden",
+        "name": "@@steering_w_retro_golden@@"
+      },
+      {
+        "file": "ds_retro_green.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_green",
+        "name": "@@steering_w_retro_green@@"
+      },
+      {
+        "file": "ds_retro_ivory.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_ivory",
+        "name": "@@steering_w_retro_ivory@@"
+      },
+      {
+        "file": "ds_retro_paint.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_paint",
+        "name": "@@steering_w_retro_paint@@"
+      },
+      {
+        "file": "ds_retro_pearl.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl",
+        "name": "@@steering_w_retro_pearl@@"
+      },
+      {
+        "file": "ds_retro_pearl_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl_2",
+        "name": "@@steering_w_retro_pearl_2@@"
+      },
+      {
+        "file": "ds_retro_red.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_red",
+        "name": "@@steering_w_retro_red@@"
+      },
+      {
+        "file": "ds_retro_red_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_2_red_2",
+        "name": "@@steering_w_retro_red_2@@"
+      }
+    ]
+  },
+  "volvo.fh_2021": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "f_intake_bar": [
+      {
+        "file": "ds_lit.sii",
+        "icon": "truck/volvo_fh_2021/accessory/f_intake_bar/lit",
+        "name": "@@f_logo_lit@@"
+      }
+    ],
+    "f_logo": [
+      {
+        "file": "ds_lit.sii",
+        "icon": "truck/volvo_fh_2021/accessory/f_logo/lit",
+        "name": "@@f_logo_lit@@"
+      }
+    ],
+    "l_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_grill": [
+      {
+        "file": "dutch_lightbox_modern_01.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_grill/dutch_lightbox_modern",
+        "name": "@@r_grill_pure_dutch_steel_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_02.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_grill/dutch_lightbox_modern_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_01.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_grill/dutch_lightbox_modern_roofbar",
+        "name": "@@r_grill_pure_dutch_steel_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_02.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_grill/dutch_lightbox_modern_roofbar_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_01.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_grill/dutch_lightbox_retro",
+        "name": "@@r_grill_dutch_power_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_02.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_grill/dutch_lightbox_retro_look2",
+        "name": "@@Dutch Power@@"
+      }
+    ],
+    "r_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_mudflap": [
+      {
+        "file": "dp_b.sii",
+        "icon": "truck/volvo_fh_2021/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_w.sii",
+        "icon": "truck/volvo_fh_2021/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "goin_b.sii",
+        "icon": "truck/volvo_fh_2021/accessory/r_mudflap/goinstyle_w_4x2_gis_black",
+        "name": "@@mudflap_go_in_style_black@@"
+      },
+      {
+        "file": "goin_f.sii",
+        "icon": "truck/volvo_fh_2021/accessory/r_mudflap/goinstyle_4x2_gis_white_f",
+        "name": "@@mudflap_go_in_style_flag@@"
+      },
+      {
+        "file": "goin_w.sii",
+        "icon": "truck/volvo_fh_2021/accessory/r_mudflap/goinstyle_4x2_gis_white",
+        "name": "@@mudflap_go_in_style_white@@"
+      },
+      {
+        "file": "pds_b.sii",
+        "icon": "truck/volvo_fh_2021/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_w.sii",
+        "icon": "truck/volvo_fh_2021/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      },
+      {
+        "file": "truckj.sii",
+        "icon": "truck/volvo_fh_2021/accessory/r_mudflap/truckj_4x2_tj_white",
+        "name": "@@mudflap_truckjunkie@@"
+      }
+    ],
+    "steering_w": [
+      {
+        "file": "ds_golden.sii",
+        "icon": "truck/volvo_fh_2021/accessory/steering_w/pearl_golden",
+        "name": "@@steering_w_standard_golden@@"
+      },
+      {
+        "file": "ds_green.sii",
+        "icon": "truck/volvo_fh_2021/accessory/steering_w/pearl_green",
+        "name": "@@steering_w_standard_green@@"
+      },
+      {
+        "file": "ds_hunter.sii",
+        "icon": "truck/volvo_fh_2021/accessory/steering_w/pearl_hunter",
+        "name": "@@steering_w_standard_hunter_2024@@"
+      },
+      {
+        "file": "ds_pearl.sii",
+        "icon": "truck/volvo_fh_2021/accessory/steering_w/pearl_pearl",
+        "name": "@@steering_w_standard_pearl@@"
+      },
+      {
+        "file": "ds_pink.sii",
+        "icon": "truck/volvo_fh_2021/accessory/steering_w/pearl_pink",
+        "name": "@@steering_w_standard_pink@@"
+      },
+      {
+        "file": "ds_red.sii",
+        "icon": "truck/volvo_fh_2021/accessory/steering_w/pearl_red",
+        "name": "@@steering_w_standard_red@@"
+      },
+      {
+        "file": "ds_retro_black.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_black",
+        "name": "@@steering_w_retro_black@@"
+      },
+      {
+        "file": "ds_retro_golden.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_golden",
+        "name": "@@steering_w_retro_golden@@"
+      },
+      {
+        "file": "ds_retro_green.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_green",
+        "name": "@@steering_w_retro_green@@"
+      },
+      {
+        "file": "ds_retro_ivory.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_ivory",
+        "name": "@@steering_w_retro_ivory@@"
+      },
+      {
+        "file": "ds_retro_paint.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_paint",
+        "name": "@@steering_w_retro_paint@@"
+      },
+      {
+        "file": "ds_retro_pearl.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl",
+        "name": "@@steering_w_retro_pearl@@"
+      },
+      {
+        "file": "ds_retro_pearl_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl_2",
+        "name": "@@steering_w_retro_pearl_2@@"
+      },
+      {
+        "file": "ds_retro_red.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_red",
+        "name": "@@steering_w_retro_red@@"
+      },
+      {
+        "file": "ds_retro_red_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_2_red_2",
+        "name": "@@steering_w_retro_red_2@@"
+      }
+    ]
+  },
+  "volvo.fh_2024": {
+    "codrv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "drv_plate": [
+      {
+        "file": "dutch_lbox1.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox1",
+        "name": "@@drv_plate_old_skool_club_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox2.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox2",
+        "name": "@@drv_plate_holland_windmill_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox3.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox3",
+        "name": "@@drv_plate_truckjunkie_old_skool_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox4.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox4",
+        "name": "@@drv_plate_truckjunkie_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox5.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox5",
+        "name": "@@drv_plate_truckerlady_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox6.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox6",
+        "name": "@@drv_plate_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lbox7.sii",
+        "icon": "truck/upgrade/frntglass_mid/dutch_lbox7",
+        "name": "@@drv_plate_truckjunkie_family_lightbox@@"
+      }
+    ],
+    "f_chs_logo": [
+      {
+        "file": "ds_lit.sii",
+        "icon": "truck/volvo_fh_2024/accessory/f_chs_logo/lit",
+        "name": "@@f_logo_lit@@"
+      }
+    ],
+    "f_intake_bar": [
+      {
+        "file": "ds_lit.sii",
+        "icon": "truck/volvo_fh_2024/accessory/f_intake_bar/lit",
+        "name": "@@f_logo_lit@@"
+      },
+      {
+        "file": "lit_aero.sii",
+        "icon": "truck/volvo_fh_2024/accessory/f_intake_bar/lit_aero",
+        "name": "@@f_intake_bar_lit@@"
+      },
+      {
+        "file": "lit_aero_digi.sii",
+        "icon": "truck/volvo_fh_2024/accessory/f_intake_bar/lit_aero_d",
+        "name": "@@f_intake_bar_lit@@"
+      },
+      {
+        "file": "lit_digi.sii",
+        "icon": "truck/volvo_fh_2024/accessory/f_intake_bar/lit_d",
+        "name": "@@f_intake_bar_lit@@"
+      }
+    ],
+    "f_logo": [
+      {
+        "file": "ds_lit.sii",
+        "icon": "truck/volvo_fh_2024/accessory/f_logo/lit",
+        "name": "@@f_logo_lit@@"
+      }
+    ],
+    "l_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_grill": [
+      {
+        "file": "dutch_lightbox_modern_01.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_grill/dutch_lightbox_modern",
+        "name": "@@r_grill_pure_dutch_steel_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_02.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_grill/dutch_lightbox_modern_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_01.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_grill/dutch_lightbox_modern_roofbar",
+        "name": "@@r_grill_pure_dutch_steel_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_modern_roofbar_02.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_grill/dutch_lightbox_modern_roofbar_look2",
+        "name": "@@r_grill_holland_on_wheels_lightbox_roofbar@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_01.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_grill/dutch_lightbox_retro",
+        "name": "@@r_grill_holland_style_lightbox@@"
+      },
+      {
+        "file": "dutch_lightbox_retro_02.sii",
+        "icon": "truck/volvo_fh16_2012/accessory/r_grill/dutch_lightbox_retro_look2",
+        "name": "@@r_grill_dutch_power_lightbox@@"
+      }
+    ],
+    "r_horn": [
+      {
+        "file": "ds_horn_ahooga.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_ahooga@@"
+      },
+      {
+        "file": "ds_horn_whistle.sii",
+        "icon": "horn/horn_05s_lns",
+        "name": "@@horn_whistle@@"
+      },
+      {
+        "file": "ds_omnius_coltrane_750.sii",
+        "icon": "truck/upgrade/horn/ds_horn_small",
+        "name": "@@horn_omnius_coltrane_750_stainless_steel@@"
+      }
+    ],
+    "r_mudflap": [
+      {
+        "file": "dp_b.sii",
+        "icon": "truck/volvo_fh_2024/accessory/r_mudflap/dutch_power_4x2_dp_black",
+        "name": "@@mudflap_dutch_power_black@@"
+      },
+      {
+        "file": "dp_w.sii",
+        "icon": "truck/volvo_fh_2024/accessory/r_mudflap/dutch_power_4x2_dp_white",
+        "name": "@@mudflap_dutch_power_white@@"
+      },
+      {
+        "file": "goin_b.sii",
+        "icon": "truck/volvo_fh_2024/accessory/r_mudflap/goinstyle_w_4x2_gis_black",
+        "name": "@@mudflap_go_in_style_black@@"
+      },
+      {
+        "file": "goin_f.sii",
+        "icon": "truck/volvo_fh_2024/accessory/r_mudflap/goinstyle_4x2_gis_white_f",
+        "name": "@@mudflap_go_in_style_flag@@"
+      },
+      {
+        "file": "goin_w.sii",
+        "icon": "truck/volvo_fh_2024/accessory/r_mudflap/goinstyle_4x2_gis_white",
+        "name": "@@mudflap_go_in_style_white@@"
+      },
+      {
+        "file": "pds_b.sii",
+        "icon": "truck/volvo_fh_2024/accessory/r_mudflap/pure_dutch_steel_4x2_pds_black",
+        "name": "@@mudflap_pure_dutch_steel_black@@"
+      },
+      {
+        "file": "pds_w.sii",
+        "icon": "truck/volvo_fh_2024/accessory/r_mudflap/pure_dutch_steel_4x2_pds_white",
+        "name": "@@mudflap_pure_dutch_steel_white@@"
+      },
+      {
+        "file": "truckj.sii",
+        "icon": "truck/volvo_fh_2024/accessory/r_mudflap/truckj_4x2_tj_white",
+        "name": "@@mudflap_truckjunkie@@"
+      }
+    ],
+    "steering_w": [
+      {
+        "file": "ds_golden.sii",
+        "icon": "truck/volvo_fh_2021/accessory/steering_w/pearl_golden",
+        "name": "@@steering_w_standard_golden@@"
+      },
+      {
+        "file": "ds_green.sii",
+        "icon": "truck/volvo_fh_2021/accessory/steering_w/pearl_green",
+        "name": "@@steering_w_standard_green@@"
+      },
+      {
+        "file": "ds_hunter.sii",
+        "icon": "truck/volvo_fh_2021/accessory/steering_w/pearl_hunter",
+        "name": "@@steering_w_standard_hunter_2024@@"
+      },
+      {
+        "file": "ds_pearl.sii",
+        "icon": "truck/volvo_fh_2021/accessory/steering_w/pearl_pearl",
+        "name": "@@steering_w_standard_pearl@@"
+      },
+      {
+        "file": "ds_pink.sii",
+        "icon": "truck/volvo_fh_2021/accessory/steering_w/pearl_pink",
+        "name": "@@steering_w_standard_pink@@"
+      },
+      {
+        "file": "ds_red.sii",
+        "icon": "truck/volvo_fh_2021/accessory/steering_w/pearl_red",
+        "name": "@@steering_w_standard_red@@"
+      },
+      {
+        "file": "ds_retro_black.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_black",
+        "name": "@@steering_w_retro_black@@"
+      },
+      {
+        "file": "ds_retro_golden.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_golden",
+        "name": "@@steering_w_retro_golden@@"
+      },
+      {
+        "file": "ds_retro_green.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_green",
+        "name": "@@steering_w_retro_green@@"
+      },
+      {
+        "file": "ds_retro_ivory.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_ivory",
+        "name": "@@steering_w_retro_ivory@@"
+      },
+      {
+        "file": "ds_retro_paint.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_paint",
+        "name": "@@steering_w_retro_paint@@"
+      },
+      {
+        "file": "ds_retro_pearl.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl",
+        "name": "@@steering_w_retro_pearl@@"
+      },
+      {
+        "file": "ds_retro_pearl_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_pearl_2",
+        "name": "@@steering_w_retro_pearl_2@@"
+      },
+      {
+        "file": "ds_retro_red.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_red",
+        "name": "@@steering_w_retro_red@@"
+      },
+      {
+        "file": "ds_retro_red_2.sii",
+        "icon": "truck/upgrade/steering_w/dutch/dutch_retro_2_red_2",
+        "name": "@@steering_w_retro_red_2@@"
+      }
+    ]
+  }
+}

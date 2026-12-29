@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="script-src 'self' data: gap: https: 'unsafe-inline';" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-straight/css/uicons-regular-straight.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-brands/css/uicons-brands.css'>
+    <script src="../js/saves.js"></script>
+    <script src="../js/buttons.js"></script>
+    <script src="../js/almHub.js"></script>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/almHybrid.css">
+    <title>Bundle Studio | Project: ALM — Прописка грузовиков и Локальные моды</title>
+</head>
+<body>
+<div class="topbar" id="titlebar">
+    <div class="titleContainer">
+        <img src="../../src/icon.png" alt="Logo">
+        <span class="Title">Bundle Studio — Project: ALM (Прописка грузовиков и Локальные моды)</span>
+    </div>
+    <div class="windowActions">
+        <a class="Minimize" title="Свернуть" onclick="MinimizeApp()"><i class="fi fi-rs-window-minimize"></i></a>
+        <a class="Maximize" title="Развернуть" onclick="MaximizeApp()"><i class="fi fi-rs-window-restore"></i></a>
+        <a class="close" title="Закрыть" onclick="CloseApp()"><i class="fi fi-rs-cross"></i></a>
+    </div>
+</div>
+
+<div class="sidebar">
+    <hr class="hr-text" data-content="Главное меню">
+    <a class="pageLink" href="./home.html"><i class="fi fi-rs-house-chimney"></i> Главная (Home)</a>
+
+    <hr class="hr-text" data-content="Прицепы и Моды">
+    <a class="pageLink" href="./trailerDecoder.html"><i class="fi fi-rs-trailer"></i> 3 Прицепа <span class="hybrid-badge">DECODER</span></a>
+    <a class="pageLink" href="./trailerBuilder.html"><i class="fi fi-rs-settings-sliders"></i> Конструктор сцепок</a>
+    <a class="pageLink" href="./customCargo.html"><i class="fi fi-rs-box-open-full"></i> Свои грузы <span class="alm-badge">CARGO</span></a>
+    <a class="pageLink activeLink" href="./almHub.html"><i class="fi fi-rs-sparkles"></i> Project: ALM <span class="alm-badge">HUB</span></a>
+
+    <hr class="hr-text" data-content="Сохранение">
+    <a class="pageLink" href="./tools.html"><i class="fi fi-rs-tools"></i> Save Tool</a>
+
+    <hr class="hr-text" data-content="Система">
+    <a class="pageLink" href="./settings.html"><i class="fi fi-rs-settings"></i> Настройки</a>
+
+    <div class="sidebar-truck-footer">
+        <div class="sidebar-truck-footer-title"><i class="fi fi-rs-truck-side"></i> Bundle Studio</div>
+        <div class="sidebar-truck-footer-sub">ETS2 & ATS Modding Suite<br>Прописка тягачей и 3 прицепов</div>
+    </div>
+</div>
+
+<div class="main">
+    <div class="hybrid-page-wrap">
+        <!-- Save Selector Bar -->
+        <div class="hybrid-card">
+            <div class="hybrid-header-row">
+                <div class="hybrid-title"><i class="fi fi-rs-sparkles"></i> Project: ALM — Прописка грузовиков, Локальные моды и Инструменты</div>
+                <div class="hybrid-toolbar">
+                    <button class="h-btn" id="selectFileBtn" type="button"><i class="fi fi-rs-folder-open"></i> Выбрать game.sii вручную</button>
+                </div>
+            </div>
+            <div class="hybrid-toolbar">
+                <select id="profileSelect" class="h-select" style="flex:1; min-width:210px;"><option value="">Выберите профиль...</option></select>
+                <select id="saveSelect" class="h-select" style="flex:1; min-width:210px;"><option value="">Выберите сохранение...</option></select>
+                <button class="h-btn" onclick="refreshSaves(); setTimeout(loadTruckRegistration, 400);" title="Обновить"><i class="fi fi-rs-refresh"></i></button>
+            </div>
+        </div>
+
+        <!-- ALM Navigation Tabs -->
+        <div class="h-tabs" id="almMainTabs">
+            <button class="h-tab active" onclick="switchAlmTab('trucks', this)"><i class="fi fi-rs-truck-moving"></i> 1. Прописка грузовиков</button>
+            <button class="h-tab" onclick="switchAlmTab('install', this)">2. Установка локальных модов</button>
+            <button class="h-tab" onclick="switchAlmTab('viewmods', this)">3. Установленные моды</button>
+            <button class="h-tab" onclick="switchAlmTab('pmd', this)">4. Конвертер PMD / MAT / TOBJ</button>
+            <button class="h-tab" onclick="switchAlmTab('config', this)">5. Config.cfg и Бэкапы</button>
+        </div>
+
+        <!-- ==================================================================
+             TAB 1: ПРОПИСКА ГРУЗОВИКОВ (Truck Registration & Hybrid Coding)
+             ================================================================== -->
+        <div id="almTab_trucks" class="alm-tab-pane">
+            <!-- Garage Truck Picker & Actions -->
+            <div class="hybrid-card">
+                <div class="hybrid-header-row">
+                    <div>
+                        <div class="hybrid-title"><i class="fi fi-rs-truck-side"></i> Выбор грузовика в гараже и управление пропиской</div>
+                        <div class="hybrid-subtitle">Полная расшифровка всех узлов тягача, гибридная прописка деталей от 26 тягачей (Scania, Volvo, DAF и др.) + мульти-наложение аксессуаров</div>
+                    </div>
+                    <div class="hybrid-toolbar">
+                        <button class="h-btn" id="btnSetActiveTruck" style="display:none;" onclick="setSelectedTruckActive()">
+                            <i class="fi fi-rs-check-circle"></i> Сделать активным
+                        </button>
+                        <label class="h-btn" style="cursor:pointer;">
+                            <i class="fi fi-rs-palette"></i> Цвет тягача:
+                            <input type="color" id="truckGlobalColorPicker" value="#E78A4E" onchange="repaintCurrentTruck('all', this.value)" style="width:22px; height:20px; border:none; background:none; padding:0; cursor:pointer;">
+                        </label>
+                        <button class="h-btn" onclick="exportCurrentTruck(false)"><i class="fi fi-rs-copy"></i> Копировать прописку</button>
+                        <button class="h-btn" onclick="exportCurrentTruck(true)"><i class="fi fi-rs-disk"></i> Экспорт .TXT</button>
+                        <button class="h-btn h-btn-amber" onclick="openFullTruckImportModal()"><i class="fi fi-rs-download"></i> Импорт тягача</button>
+                    </div>
+                </div>
+
+                <div class="hybrid-toolbar">
+                    <select id="ownedTruckSelect" class="h-select" style="flex:1; min-width:260px;" onchange="onOwnedTruckChange()">
+                        <option value="">Выберите сохранение сверху, чтобы загрузить список тягачей...</option>
+                    </select>
+                    <button class="h-btn h-btn-primary" onclick="loadTruckRegistration()"><i class="fi fi-rs-refresh"></i> Загрузить прописку</button>
+                </div>
+
+                <!-- Summary KPI Strip -->
+                <div id="truckPassportBox" style="display:none; margin-top:12px;">
+                    <div class="kpi-grid" id="truckKpiGrid"></div>
+                </div>
+            </div>
+
+            <!-- Hybrid Part Registration Constructor (Каталог прописки деталей от 26 грузовиков + Dutch Style + Свой путь) -->
+            <div class="hybrid-card">
+                <div class="hybrid-title" style="margin-bottom:4px;"><i class="fi fi-rs-wrench-alt"></i> Быстрая прописка деталей на тягач (Гибридный тюнинг и мульти-прописка)</div>
+                <div class="hybrid-subtitle" style="margin-bottom:12px;">
+                    Выберите любого донора (например кенгурятник, бампер, руль, выхлоп, лайтбокс <code>Dutch Style</code>, двигатель или КПП от другого грузовика) или пропишите любой свой путь <code>.sii</code>:
+                </div>
+
+                <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap:10px; align-items:end; margin-bottom:10px;">
+                    <div>
+                        <div class="hybrid-subtitle" style="margin-bottom:4px;">1. Тягач-донор (26 моделей):</div>
+                        <select id="donorTruckSelect" class="h-select" style="width:100%;" onchange="onDonorTruckChange()"></select>
+                    </div>
+
+                    <div>
+                        <div class="hybrid-subtitle" style="margin-bottom:4px;">2. Категория узла:</div>
+                        <select id="donorCategorySelect" class="h-select" style="width:100%;" onchange="onDonorCategoryChange()"></select>
+                    </div>
+
+                    <div>
+                        <div class="hybrid-subtitle" style="margin-bottom:4px;">3. Деталь для прописки:</div>
+                        <select id="donorPartSelect" class="h-select" style="width:100%;" onchange="syncCustomDataPathPreview()"></select>
+                    </div>
+
+                    <div>
+                        <div class="hybrid-subtitle" style="margin-bottom:4px;">4. Режим установки:</div>
+                        <select id="registerModeSelect" class="h-select" style="width:100%;">
+                            <option value="replace_category">Заменить деталь этой категории</option>
+                            <option value="stack_add">Наложить поверх (Мульти-прописка)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="hybrid-toolbar">
+                    <input id="customDataPathInput" class="h-input" style="flex:1; font-family:'Cascadia Code',Consolas,monospace; font-size:12px;" placeholder="/def/vehicle/truck/scania.s_2016/accessory/b_grill/...">
+                    <label class="h-btn" style="cursor:pointer;" title="Цвет окрашиваемой детали">
+                        Цвет: <input type="color" id="registerPartColor" value="#FFFFFF" style="width:22px; height:20px; border:none; background:none; padding:0; cursor:pointer;">
+                    </label>
+                    <button class="h-btn h-btn-primary" onclick="registerChosenPartOnTruck()">
+                        <i class="fi fi-rs-plus"></i> Прописать деталь на тягач
+                    </button>
+                    <button class="h-btn" onclick="openTruckPartRawModal(null)">
+                        <i class="fi fi-rs-code-simple"></i> Свой SII-блок
+                    </button>
+                </div>
+            </div>
+
+            <!-- Installed Truck Parts Breakdown Table & Filters -->
+            <div class="hybrid-card" id="truckPartsCard" style="display:none;">
+                <div class="hybrid-header-row">
+                    <div class="hybrid-title" id="truckPartsHeading">Установленная прописка деталей тягача</div>
+                    <input id="truckPartSearch" class="h-input" style="min-width:240px;" placeholder="Поиск по названию, категории или .sii..." oninput="renderTruckPartsList()">
+                </div>
+
+                <div class="h-tabs" id="truckGroupTabs" style="margin-bottom:10px;">
+                    <button class="h-tab active" onclick="setTruckGroupFilter('all', this)">Все детали</button>
+                    <button class="h-tab" onclick="setTruckGroupFilter('core', this)">База / Кабина / Шасси / Мотор</button>
+                    <button class="h-tab" onclick="setTruckGroupFilter('exterior', this)">Внешний обвес</button>
+                    <button class="h-tab" onclick="setTruckGroupFilter('interior', this)">Салон и Руль</button>
+                    <button class="h-tab" onclick="setTruckGroupFilter('hookups', this)">Свет / Дудки / ALM Слоты</button>
+                    <button class="h-tab" onclick="setTruckGroupFilter('wheels', this)">Колёса</button>
+                    <button class="h-tab" onclick="setTruckGroupFilter('hybrid', this)">★ Только Гибридные</button>
+                </div>
+
+                <div id="truckPartsListContainer" style="max-height:470px; overflow-y:auto; padding-right:4px;"></div>
+            </div>
+        </div>
+
+        <!-- TAB 2: ALM Smart Local Mod Installer -->
+        <div id="almTab_install" class="alm-tab-pane" style="display:none;">
+            <div class="hybrid-card">
+                <div class="hybrid-title" style="margin-bottom:6px;">Умная установка локальных модов (Тягач + Прицепы №1 / №2 / №3 + Слоты Hookup)</div>
+                <div class="hybrid-subtitle" style="margin-bottom:12px;">
+                    Автоматически распознаёт папки <code>copy_to_docs</code> / <code>modfiles</code>, конвертирует стандартные файлы и рули в формат ALM <code>bus_job_log</code> и показывает человекочитаемые названия 460+ слотов из базы Project: ALM.
+                </div>
+
+                <div class="hybrid-toolbar" style="margin-bottom:12px;">
+                    <button class="h-btn h-btn-amber" onclick="pickAlmModFolder()"><i class="fi fi-rs-folder"></i> Выбрать папку локального мода</button>
+                    <input id="almModFolderInput" class="h-input" style="flex:1;" readonly placeholder="Папка мода не выбрана...">
+                </div>
+
+                <div id="almModAnalysisBox" class="unit-section" style="display:none; margin-bottom:12px;"></div>
+
+                <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:12px; margin-bottom:12px;">
+                    <div>
+                        <div class="hybrid-subtitle" style="margin-bottom:4px;">Режим установки (Куда установить мод):</div>
+                        <select id="almInstallMode" class="h-select" style="width:100%;" onchange="onAlmInstallModeChange()">
+                            <option value="truck">Активный тягач (Truck Local Mod)</option>
+                            <option value="trailer_1">Прицеп №1 — Ведущее звено</option>
+                            <option value="trailer_2">Прицеп №2 — Среднее звено / Dolly</option>
+                            <option value="trailer_3">Прицеп №3 — Заднее звено</option>
+                            <option value="all_trailers">Сразу на ВСЕ 3 прицепа сцепки</option>
+                            <option value="addon_slot">Замена слота аксессуара (Add-on Hookup Slot)</option>
+                            <option value="paste_only">Только регистрация в bus_job_log + Документы</option>
+                        </select>
+                    </div>
+
+                    <div id="almHookupSlotWrap" style="display:none;">
+                        <div class="hybrid-subtitle" style="margin-bottom:4px;">Целевой узел для поиска слотов Hookup:</div>
+                        <div style="display:flex; gap:6px;">
+                            <select id="almSlotOwnerType" class="h-select" onchange="loadTargetHookupSlots()">
+                                <option value="truck">Тягач</option>
+                                <option value="all_trailers">Все 3 прицепа</option>
+                            </select>
+                            <select id="almHookupSlotSelect" class="h-select" style="flex:1;">
+                                <option value="">Нажмите «Обновить слоты»...</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="h-btn h-btn-primary" onclick="executeAlmModInstall()">
+                    <i class="fi fi-rs-download"></i> Установить локальный мод в сохранение
+                </button>
+            </div>
+        </div>
+
+        <!-- TAB 3: Form_ViewMods — Installed Local Mods Manager -->
+        <div id="almTab_viewmods" class="alm-tab-pane" style="display:none;">
+            <div class="hybrid-card">
+                <div class="hybrid-header-row">
+                    <div>
+                        <div class="hybrid-title">Установленные локальные модификации (<code>bus_job_log</code>)</div>
+                        <div class="hybrid-subtitle">Просмотр всех активных локальных модов в сохранении и чистое удаление без вылетов игры</div>
+                    </div>
+                    <div class="hybrid-toolbar">
+                        <input id="almModSearch" class="h-input" placeholder="Поиск по ID или пути .pmd..." oninput="renderInstalledModsTable()">
+                        <button class="h-btn" onclick="loadInstalledMods()"><i class="fi fi-rs-refresh"></i> Обновить</button>
+                        <button class="h-btn h-btn-danger" onclick="uninstallSelectedMods()"><i class="fi fi-rs-trash"></i> Удалить выбранные</button>
+                    </div>
+                </div>
+                <div style="max-height:420px; overflow-y:auto;">
+                    <table class="alm-table">
+                        <thead>
+                            <tr>
+                                <th style="width:36px;"><input type="checkbox" onchange="toggleAllInstalledCheckboxes(this.checked)"></th>
+                                <th>Hookup / Запись</th>
+                                <th>Тип блока</th>
+                                <th>Путь к модели (.pmd / .sii)</th>
+                                <th>Использований на технике</th>
+                            </tr>
+                        </thead>
+                        <tbody id="installedModsTbody">
+                            <tr><td colspan="5">Выберите сохранение и нажмите «Обновить»</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 4: Binary PMD / MAT / TOBJ Path Converter -->
+        <div id="almTab_pmd" class="alm-tab-pane" style="display:none;">
+            <div class="hybrid-card">
+                <div class="hybrid-header-row">
+                    <div>
+                        <div class="hybrid-title">Бинарный конвертер путей PMD v4 / MAT / TOBJ</div>
+                        <div class="hybrid-subtitle">Читает таблицу указателей материалов Prism3D <code>.pmd</code>, обновляет пути к <code>/home/...</code> для локальных модов TruckersMP и создаёт <code>.alm_bak</code> для мгновенного отката</div>
+                    </div>
+                    <div class="hybrid-toolbar">
+                        <button class="h-btn h-btn-amber" onclick="pickPmdFolder()"><i class="fi fi-rs-folder"></i> Выбрать папку с PMD</button>
+                        <button class="h-btn h-btn-danger" onclick="undoPmdConversion()"><i class="fi fi-rs-rotate-left"></i> Отменить конвертацию (Undo)</button>
+                    </div>
+                </div>
+
+                <div class="hybrid-toolbar" style="margin:10px 0;">
+                    <input id="pmdFolderInput" class="h-input" style="flex:1;" readonly placeholder="Папка с .pmd/.mat/.tobj не выбрана...">
+                    <input id="pmdOldPrefix" class="h-input" style="width:210px;" placeholder="Что заменить (напр. /automat/)" value="/automat/">
+                    <input id="pmdNewPrefix" class="h-input" style="width:240px;" placeholder="На что (напр. /home/my_mod/automat/)" value="/home/local_mod/automat/">
+                    <button class="h-btn h-btn-primary" onclick="runPmdConversion()">Конвертировать пути</button>
+                </div>
+
+                <div id="pmdScanSummary" class="hybrid-subtitle" style="margin-bottom:8px;"></div>
+                <div id="pmdDetailsList" style="max-height:360px; overflow-y:auto;"></div>
+            </div>
+        </div>
+
+        <!-- TAB 5: ETS2/ATS config.cfg Editor & Save Backups -->
+        <div id="almTab_config" class="alm-tab-pane" style="display:none;">
+            <div class="three-grid" style="grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));">
+                <div class="hybrid-card">
+                    <div class="hybrid-header-row">
+                        <div class="hybrid-title">Редактор config.cfg (ETS2 / ATS)</div>
+                        <select id="cfgGameSelect" class="h-select" onchange="loadGameConfig()">
+                            <option value="ETS2">Euro Truck Simulator 2</option>
+                            <option value="ATS">American Truck Simulator</option>
+                        </select>
+                    </div>
+                    <div id="cfgRunningBanner" class="hybrid-subtitle" style="margin-bottom:10px;"></div>
+
+                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; font-size:13px;">
+                        <label>Режим разработчика (<code>g_developer</code>):
+                            <select id="cfg_g_developer" class="h-select" style="width:100%; margin-top:4px;">
+                                <option value="1">1 — Включён</option>
+                                <option value="0">0 — Выключен</option>
+                            </select>
+                        </label>
+                        <label>Консоль <code>~</code> (<code>g_console</code>):
+                            <select id="cfg_g_console" class="h-select" style="width:100%; margin-top:4px;">
+                                <option value="1">1 — Включена</option>
+                                <option value="0">0 — Выключена</option>
+                            </select>
+                        </label>
+                        <label>Формат сохранений (<code>g_save_format</code>):
+                            <select id="cfg_g_save_format" class="h-select" style="width:100%; margin-top:4px;">
+                                <option value="2">2 — Текстовый SII (Рекомендуется)</option>
+                                <option value="0">0 — Стандартный бинарный</option>
+                                <option value="3">3 — Гибридный</option>
+                            </select>
+                        </label>
+                        <label>Буфер геометрии модов (<code>r_buffer_page_size</code>):
+                            <select id="cfg_r_buffer_page_size" class="h-select" style="width:100%; margin-top:4px;">
+                                <option value="10">10 МБ (Стандарт)</option>
+                                <option value="30">30 МБ (Для тяжёлых локальных модов)</option>
+                                <option value="50">50 МБ (Максимум без вылетов)</option>
+                            </select>
+                        </label>
+                        <label>Скорость свободной камеры <code>0</code> (<code>g_flyspeed</code>):
+                            <input id="cfg_g_flyspeed" class="h-input" style="width:100%; box-sizing:border-box; margin-top:4px;" value="100.0">
+                        </label>
+                        <label>Трафик (<code>g_traffic</code>):
+                            <input id="cfg_g_traffic" class="h-input" style="width:100%; box-sizing:border-box; margin-top:4px;" value="1.0">
+                        </label>
+                    </div>
+
+                    <div class="hybrid-toolbar" style="margin-top:14px;">
+                        <button class="h-btn" onclick="loadGameConfig()">Перечитать config.cfg</button>
+                        <button class="h-btn h-btn-primary" onclick="saveGameConfig()">Сохранить config.cfg</button>
+                    </div>
+                </div>
+
+                <div class="hybrid-card">
+                    <div class="hybrid-header-row">
+                        <div>
+                            <div class="hybrid-title">Автобэкапы сохранения (Rollback)</div>
+                            <div class="hybrid-subtitle">Перед каждым изменением автоматически создаётся копия <code>game.sii</code></div>
+                        </div>
+                        <button class="h-btn" onclick="loadBackupsList()"><i class="fi fi-rs-refresh"></i></button>
+                    </div>
+                    <div id="backupsListBox" style="max-height:300px; overflow-y:auto;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Edit / Add Truck Part Raw SII -->
+<div class="h-modal-backdrop" id="truckPartModal">
+    <div class="h-modal">
+        <div class="hybrid-header-row">
+            <div class="hybrid-title" id="truckPartModalTitle">Редактор прописки детали тягача</div>
+            <button class="h-btn h-btn-sm" onclick="closeTruckPartModal()">✕ Закрыть</button>
+        </div>
+        <div class="hybrid-subtitle" id="truckPartModalSub" style="margin-bottom:8px;"></div>
+        <textarea id="truckPartRawTextarea" class="h-textarea" rows="14"></textarea>
+        <div class="hybrid-toolbar" style="justify-content:space-between; margin-top:12px;">
+            <button class="h-btn h-btn-danger" id="btnDeleteTruckPart" onclick="deleteCurrentTruckPart()">Удалить деталь</button>
+            <div style="display:flex; gap:8px;">
+                <button class="h-btn" onclick="closeTruckPartModal()">Отмена</button>
+                <button class="h-btn h-btn-primary" onclick="saveCurrentTruckPartRaw()">Сохранить прописку</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Import Full Truck SII -->
+<div class="h-modal-backdrop" id="fullTruckImportModal">
+    <div class="h-modal">
+        <div class="hybrid-header-row">
+            <div class="hybrid-title">Импорт полной прописки грузовика</div>
+            <button class="h-btn h-btn-sm" onclick="closeFullTruckImportModal()">✕ Закрыть</button>
+        </div>
+        <p class="hybrid-subtitle">Вставьте готовый SII-код грузовика (заменит выбранный в списке тягач в сохранении):</p>
+        <textarea id="fullTruckImportTextarea" class="h-textarea" rows="14" placeholder="vehicle : _nameless.xxx { ... }"></textarea>
+        <div class="hybrid-toolbar" style="justify-content:flex-end; margin-top:12px;">
+            <button class="h-btn" onclick="closeFullTruckImportModal()">Отмена</button>
+            <button class="h-btn h-btn-primary" onclick="executeFullTruckImport()">Импортировать грузовик</button>
+        </div>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,15 @@
+trailer_def : _nameless.174.8fd7.d178 {
+ trailer: ""
+ gross_trailer_weight_limit: 65000
+ chassis_mass: 12320
+ body_mass: 2250
+ axles: 3
+ volume: 137
+ body_type: dryvan
+ chain_type: single
+ country_validity: 0
+ mass_ratio: 1
+ mass_ratio[0]: &4149999a
+ length: &41b5999a
+ source_name: "trailer_def.scs.box.bdouble_3_3.dryvan"
+}

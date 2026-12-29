@@ -1,0 +1,865 @@
+.top-section,
+    .lower-section{
+        background-color: var(--bg-secondary);
+    }
+
+    .lower-section{
+        margin-top: 10px;
+    }
+
+    .title {
+        background: var(--bg-hover);
+        padding: 10px;
+        top: 0;
+    }
+
+    #folder-label{
+        cursor: pointer; 
+        background-color: var(--bg-hover);
+        color: var(--text-primary); 
+        padding: 20px 70px; 
+        margin: 10px;
+        margin-right: 30px;
+        font-size: 20px;
+    }
+
+    .notice{
+        float: right;
+        color: rgba(167, 47, 47, 0.596);
+        font-size: small;
+    }
+
+    #selectFileBtn{
+        height: 60px;
+        background-color: var(--bg-hover);
+        border: none;
+        color: var(--text-primary);
+        font-size: 20px;
+        padding: 10px 70px;
+        margin: 10px;
+        margin-right: 30px;
+        cursor: pointer;
+        width: 300px;
+    }
+
+    #selectedFile:hover{
+        cursor: pointer;
+    }
+
+    #selectedFile{
+        background: transparent;
+        border: none;
+        color: var(--text-primary);
+        font-size: 18px;
+        width: calc(100% - 400px);
+        user-select: none;
+    }
+
+    #selectedFile:focus{
+        outline: none;
+    }
+
+    #selectFolderBtn{
+        height: 60px;
+        background-color: var(--bg-hover);
+        border: none;
+        color: var(--text-primary);
+        font-size: 20px;
+        padding: 10px 70px;
+        margin: 10px;
+        margin-right: 30px;
+        cursor: pointer;
+        width: 300px;
+    }
+
+    #selectedFolder{
+        background: transparent;
+        border: none;
+        color: var(--text-primary);
+        font-size: 18px;
+        width: calc(100% - 400px);
+        user-select: none;
+    }
+
+    #selectedFolder:focus{
+        outline: none;
+    }
+
+    .main{
+    color: var(--text-primary);
+    height: calc(100vh - 70px);
+    overflow-y: scroll;
+    padding: 10px;
+    }
+
+    .menu-selections{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        justify-content: space-between;
+        padding: 10px;
+        gap: 2px;
+        margin-bottom: 22px;
+    }
+
+    .menu-button{
+        height: 50px;
+        width: 100%;
+        border: none;
+        background-color: var(--bg-hover);
+        color: var(--text-primary);
+        font-size: 20px;
+        border-bottom: var(--bg-hover) 2px solid;
+        border-top: var(--bg-hover) 5px solid;
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .menu-button i{
+        color: var(--accent-blue);
+    }
+
+    .menu-button.disabled{
+        cursor: not-allowed;
+    }
+
+    .menu-button.menu-button.disabled:hover{
+        cursor: not-allowed;
+    }
+
+    .menu-button.active{
+        border-bottom: var(--accent-blue-alt) 2px solid;
+    }
+
+    .menu-button:hover{
+        cursor: pointer;
+    }
+
+    .menu-page{
+        display: none;
+    }
+
+    .menu-page.active{
+        display: block;
+        height: calc(100vh - 330px);
+        margin-bottom: -5px;
+        min-height: fit-content;
+    }
+
+    .menu-main{
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        padding: 0 10px 10px;
+        gap: 10px;
+        height: calc(100% - 28px);
+        min-height: fit-content;
+        contain: content;
+        overflow-y: scroll;
+        position: relative;
+    }
+
+    .side-buttons{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .side-buttons hr{
+        margin: 0;
+        border: 1px solid var(--bg-hover);
+    }
+
+    .menu-side-button{
+        height: 30px;
+        width: 100%;
+        border: none;
+        background-color: var(--bg-hover);
+        color: var(--text-primary);
+        font-size: 20px;
+    }
+
+    .menu-side-button:hover{
+        cursor: pointer;
+    }
+
+    .side-main textarea{
+        height: calc(100% - 20px);
+        padding: 10px;
+        width: calc(100% - 20px);
+        border: none;
+        background-color: var(--bg-hover);
+        color: var(--text-primary);
+        resize: vertical;
+        font-size: 16px;
+        font-family: Arial, sans-serif;
+    }
+
+    .side-main textarea:focus{
+        outline: none;
+    }
+
+        .editor-container {
+      position: relative;
+      width: 100%;
+    }
+
+    #TruckData, #TrailerData {
+      width: 100%;
+      height: calc(100vh - 358px);
+      background-color: var(--bg-hover);
+      color: var(--text-primary);
+      font-size: 14px;
+      line-height: 1;
+      padding: 10px;
+      white-space: pre-wrap;
+      word-break: break-all;
+      outline: none;
+      overflow-y: auto;
+      box-sizing: border-box;
+    }
+
+    #TruckData div, #TruckData p, #TruckData span, #TrailerData div, #TrailerData p, #TrailerData span {
+      margin: 0 !important;
+      padding: 0 !important;
+      line-height: inherit;
+    }
+
+    .scs-color-tag {
+      display: inline-block;
+      background-color: #2a2a2a;
+      border: 1px solid #444;
+      padding: 4px;
+      margin: 0 2px;
+      vertical-align: baseline;
+      white-space: nowrap;
+    }
+
+    .color-preview-swatch {
+      display: inline-block;
+      width: 11px;
+      height: 11px;
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      cursor: pointer;
+      user-select: none;
+      margin-right: 5px;
+      vertical-align: middle;
+    }
+
+    .color-preview-swatch:hover {
+      transform: scale(1.2);
+      border-color: #fff;
+    }
+
+    .vehicles-panel{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        height: 100%;
+        min-height: 0;
+    }
+
+    .vehicles-label{
+        font-size: 18px;
+        color: var(--text-primary);
+    }
+
+    .vehicles-list{
+        flex: 1;
+        min-height: 0;
+        overflow-y: auto;
+        padding: 8px 12px;
+        border: 1px solid rgba(255, 255, 255, 0.22);
+        background-color: var(--bg-hover);
+        box-sizing: border-box;
+        scrollbar-width: thin;
+        scrollbar-color: var(--accent-blue-alt) var(--bg-secondary);
+    }
+
+    .vehicles-list::-webkit-scrollbar{
+        width: 10px;
+    }
+
+    .vehicles-list::-webkit-scrollbar-track{
+        background: var(--bg-secondary);
+    }
+
+    .vehicles-list::-webkit-scrollbar-thumb{
+        background: var(--accent-blue-alt);
+    }
+
+    .vehicle-option{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 2px 0;
+        color: var(--text-primary);
+        font-size: 16px;
+        cursor: pointer;
+        user-select: none;
+    }
+
+    .vehicle-option input {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 16px;
+        height: 16px;
+        margin: 0;
+        flex-shrink: 0;
+        background-color: var(--bg-tertiary);
+        border: 1px solid var(--text-primary);
+        cursor: pointer;
+        display: inline-block;
+        position: relative;
+    }
+    
+    .vehicle-option input:checked {
+        background-color: var(--accent-blue-alt);
+        border-color: var(--accent-blue-alt);
+    }
+
+    .vehicle-option span{
+        line-height: 1.2;
+    }
+
+.side-checks {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.side-check {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    width: calc(50% - 10px);
+    font-size: 15px;
+    color: var(--text-primary);
+    cursor: pointer;
+    user-select: none;
+    margin-top: -10px;
+    margin-bottom: -10px;
+}
+
+.side-check input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.Checkmark {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    background-color: var(--bg-primary);
+    border: 2px solid var(--accent-blue-alt);
+    position: relative;
+    transition: all 0.2s ease;
+}
+
+.side-check:hover .Checkmark {
+    background-color: var(--bg-secondary);
+}
+
+.side-check input:checked ~ .Checkmark {
+    background-color: var(--accent-blue-alt);
+    border-color: var(--accent-blue-alt);
+}
+
+.Checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+.side-check input:checked ~ .Checkmark:after {
+    display: block;
+}
+
+.side-check .Checkmark:after {
+    left: 5px;
+    top: 1px;
+    width: 4px;
+    height: 8px;
+    border: solid var(--text-primary);
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.paint-color-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.72);
+}
+
+.paint-color-modal-content {
+    width: min(460px, calc(100vw - 32px));
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 1px solid var(--bg-hover);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    padding: 18px;
+}
+
+.paint-color-modal-content h2 {
+    margin: 0 0 8px;
+    font-size: 22px;
+}
+
+.paint-color-modal-content p {
+    margin: 0 0 14px;
+    color: var(--text-secondary);
+    line-height: 1.4;
+}
+
+.paint-color-input {
+    width: 72px;
+    height: 54px;
+    padding: 0;
+    border: 1px solid var(--bg-primary);
+    background: transparent;
+    cursor: pointer;
+}
+
+.paint-color-picker-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.paint-color-preview {
+    flex: 1;
+    min-height: 54px;
+    display: flex;
+    align-items: center;
+    padding: 0 14px;
+    background: var(--bg-hover);
+    border: 1px solid var(--bg-primary);
+    color: var(--text-primary);
+    font-size: 16px;
+    font-family: monospace;
+}
+
+.paint-color-row {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.paint-color-label {
+    color: var(--text-primary);
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.paint-color-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 14px;
+}
+
+.paint-color-actions button {
+    min-width: 110px;
+    height: 38px;
+    border: none;
+    background: var(--bg-hover);
+    color: var(--text-primary);
+    cursor: pointer;
+}
+
+.paint-color-actions button:hover {
+    background: var(--accent-blue-alt);
+}
+
+.import-truck-select {
+    height: 38px;
+    padding: 0 8px;
+    border: 1px solid var(--bg-primary);
+    background: var(--bg-hover);
+    color: var(--text-primary);
+}
+
+
+
+    .profile-apply-changes{
+        height: 50px;
+        width: fit-content;
+        padding-left: 40px;
+        padding-right: 40px;
+        border: none;
+        background-color: var(--bg-hover);
+        color: var(--text-primary);
+        font-size: 20px;
+        cursor: pointer;
+    }
+
+    .menu-page.profile.active .side-main{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .profile-top,
+    .profile-bottom{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .profile-top input{
+        height: 20px;
+        width: calc(100% - 20px);
+        border: none;
+        background-color: var(--bg-hover);
+        color: var(--text-primary);
+        font-size: 20px;
+        padding: 10px;
+    }
+
+    .profile-top input[type="number"]::-webkit-inner-spin-button,
+    .profile-top input[type="number"]::-webkit-outer-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+
+    .profile-top input:focus{
+        outline: none;
+    }
+
+    .profile-bottom-dropdowns,
+    .profile-bottom-buttons,
+    .profile-top-buttons{
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .profile-bottom-dropdowns select,
+    .profile-bottom-buttons button,
+    .profile-top-buttons button{
+        height: 50px;
+        width: 50%;
+        border: none;
+        background-color: var(--bg-hover);
+        color: var(--text-primary);
+        font-size: 20px;
+        cursor: pointer;
+    }
+
+    .profile-bottom-dropdowns select:focus{
+        outline: none;
+    }
+
+    .profile-bottom-dropdowns select:hover,
+    .profile-bottom-buttons button:hover{
+        cursor: pointer;
+    }
+
+    .profile-bottom-dropdowns select option{
+        background-color: var(--bg-seconday);
+        color: var(--text-primary);
+        font-size: 12px;
+    }
+
+    /* Width Sizing */
+
+    @media only screen and (max-width: 740px) {
+        .menu-selections{
+            display: block;
+        }
+
+        .menu-button{
+            margin-bottom: 10px;
+        }
+
+        .menu-main{
+            grid-template-columns: 1fr;
+            grid-template-rows: 1fr 1fr;
+        }
+
+        .importButtons{
+            display: block!important;
+            margin-top: -10px;
+        }
+
+        .importButtons button{
+            width: 100%;
+            margin-bottom: 10px;
+        }
+    }
+
+
+
+    .topButtonRow{
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        margin: 10px;
+    }
+
+    .topButtonRow button, .topButtonRow select {
+        flex: 1;
+        background: var(--bg-hover);
+        border: none;
+        border-bottom: 4px solid transparent;
+        color: var(--text-primary);
+        font-size: 16px;
+        padding: 10px;
+        cursor: pointer;
+    }
+
+    .topButtonRow button:hover, .topButtonRow select:hover {
+        background: var(--bg-hover);
+        border-bottom: 4px solid var(--accent-blue-alt);
+    }
+
+    .topButtonRow select:focus{
+        outline: none;
+    }
+
+    .modalContent textarea{
+        margin: 10px;
+        padding: 10px;
+        min-width: calc(100% - 40px);
+        max-width: calc(100% - 40px);
+        height: 100%;
+        background: var(--bg-hover);
+        color: var(--text-primary);
+        border: none;
+    }
+
+    .modalContent textarea:focus{
+        outline: none;
+    }
+
+    .saveTruck {
+        background: var(--accent-blue-alt);
+        border: none;
+        color: var(--text-primary);
+        font-size: 20px;
+        padding: 10px;
+        margin: 10px;
+        margin-top: 0px;
+        cursor: pointer;
+    }
+
+    .modifyModal {
+        display: none;
+        position: fixed;
+        z-index: 1;
+        padding-top: 100px;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        overflow: auto;
+        background-color: rgb(0,0,0);
+        background-color: rgba(0,0,0,0.4);
+    }
+
+    .modalContent {
+        background-color: var(--bg-secondary);
+        width: 80%;
+        box-shadow: var(--bg-secondary) 0px 0px 10px;
+        margin: auto;
+        margin-bottom: 120px;
+    }
+
+    .modalContent .close {
+        color: var(--text-primary);
+        float: right;
+        font-size: 35px;
+        font-weight: bold;
+        margin-top: -10px;
+    }
+
+    .modalContent .close:hover,
+    .modalContent .close:focus {
+        color: var(--accent-red);
+        text-decoration: none;
+        cursor: pointer;
+    }
+
+    .title {
+        background: var(--bg-hover);
+        padding: 10px;
+        top: 0;
+    }
+
+
+
+    .importButtons{
+        display: flex;
+        justify-content: space-between;
+        gap: 100px;
+        margin-left: auto;
+        margin-right: auto;
+        width: 80%;
+    }
+
+    .importButtons button {
+        flex: 1;
+        background: var(--bg-hover);
+        border: none;
+        border-bottom: 4px solid transparent;
+        color: var(--text-primary);
+        font-size: 26px;
+        font-weight: bold;
+        padding: 10px;
+        padding-bottom: 5px;
+        cursor: pointer;
+    }
+
+
+    .confirmation{
+        background-color: var(--bg-hover);
+        padding: 10px;
+    }
+
+    .confirmation button{
+        background: #0e5a18;
+        border: none;
+        color: var(--text-primary);
+        font-size: 20px;
+        padding: 10px;
+        cursor: pointer;
+        width: 200px;
+    }
+
+    #0066ff {
+        color: #0066ffbb;
+    }
+
+
+
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.modal-content {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    overflow-y: scroll;
+    height: 400px;
+    margin: 10% auto;
+    padding: 10px;
+    width: 60%;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.close-btn {
+    float: right;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    color: var(--accent-red);
+}
+
+select option:disabled {
+    color: var(--accent-red);
+    background-color: var(--bg-hover);  /* Match the background color */
+}
+
+select option{
+    background-color: var(--bg-hover);
+    color: var(--text-primary);
+}
+
+select{
+    outline: none;
+    background-color: var(--bg-hover);
+}
+
+#sendHookupBtn, #sendBusJobBtn{
+    height: 50px;
+    width: 100%;
+    border: none;
+    background-color: var(--bg-hover);
+    color: var(--text-primary);
+    font-size: 20px;
+    border-bottom: var(--bg-hover) 5px solid;
+    border-top: var(--bg-hover) 5px solid;
+    margin-top: 10px;
+    border-left: 2px var(--text-primary) solid;
+    cursor: pointer;
+}
+
+
+.toggle-container{
+    float: right;
+}
+
+.toggle-label {
+    font-size: 14px;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 48px;
+    height: 24px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--overlay-dark);
+    transition: .3s;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: .3s;
+}
+
+input:checked + .slider {
+    background-color: var(--accent-blue);
+}
+
+input:focus + .slider {
+    box-shadow: 0 0 1px var(--accent-blue);
+}
+
+input:checked + .slider:before {
+    transform: translateX(24px);
+}
+
+.slider.round {
+    border-radius: 24px;
+}
+
+.slider.round:before {
+    border-radius: 50%;
+}

@@ -1,0 +1,99 @@
+trailer : _nameless.13b.4f81.6708 {
+ trailer_definition: trailer_def.vans_id.van_trans
+ oversize: false
+ cargo_mass: 6150
+ cargo_damage: 0
+ virtual_rear_wheels_offset: 0
+ slave_trailer: null
+ is_private: false
+ trailer_body_wear: 0
+ trailer_body_wear_unfixable: 0
+ accessories: 7
+ accessories[0]: _nameless.13b.6500.20f8
+ accessories[1]: _nameless.13b.ac83.6d28
+ accessories[2]: _nameless.13b.ac83.73b8
+ accessories[3]: _nameless.13b.ac83.7b28
+ accessories[4]: _nameless.13b.75b3.2ee8
+ accessories[5]: _nameless.13b.6500.24b8
+ accessories[6]: _nameless.13b.d1a5.88e8
+ odometer: 0
+ odometer_float_part: &3d17f55a
+ integrity_odometer: 0
+ integrity_odometer_float_part: &3d17f55a
+ trip_fuel_l: 0
+ trip_fuel: 0
+ trip_recuperation_kwh: 0
+ trip_recuperation: 0
+ trip_distance_km: 0
+ trip_distance: 0
+ trip_time_min: 0
+ trip_time: 0
+ license_plate: "AG16 LOJ|uk"
+ chassis_wear: 0
+ chassis_wear_unfixable: 0
+ wheels_wear: 3
+ wheels_wear[0]: 0
+ wheels_wear[1]: 0
+ wheels_wear[2]: 0
+ wheels_wear_unfixable: 3
+ wheels_wear_unfixable[0]: 0
+ wheels_wear_unfixable[1]: 0
+ wheels_wear_unfixable[2]: 0
+ sliding_axle_offset: 0
+}
+
+vehicle_accessory : _nameless.13b.6500.20f8 {
+ data_path: "/def/vehicle/trailer/van_transporter/chassis.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.13b.ac83.6d28 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/t_wheel/overweight.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.13b.ac83.73b8 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/t_wheel/overweight.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.13b.ac83.7b28 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/t_wheel/overweight.sii"
+ refund: 0
+}
+
+vehicle_paint_job_accessory : _nameless.13b.75b3.2ee8 {
+ mask_r_color: (1, 0, 0)
+ mask_g_color: (0, 1, 0)
+ mask_b_color: (0, 0, 1)
+ flake_color: (0, 1, 0)
+ flip_color: (1, 0, 0)
+ base_color: (&3efe69ad, &3c1eecc0, &3d0240b8)
+ data_path: "/def/vehicle/trailer/van_transporter/custom_paint_job/red.sii"
+ refund: 0
+}
+
+vehicle_accessory : _nameless.13b.6500.24b8 {
+ data_path: "/def/vehicle/trailer/van_transporter/accessory/body.sii"
+ refund: 0
+}
+
+vehicle_cargo_accessory : _nameless.13b.d1a5.88e8 {
+ cargo_data: cargo.vans_id
+ model_seed: 0
+ loading_method: custom
+ lashing_method: none
+ lashing_gear_type: none
+ lashing_hook_angle_constraints: (90, 90, 90)
+ units_to_visualize: 1
+ models_count: 1
+ model_dimensions: (&3c23d70a, &3c23d70a, &3c23d70a)
+ data_path: "/def/vehicle/cargo/vans_id/accessory_car.sii"
+ refund: 0
+}

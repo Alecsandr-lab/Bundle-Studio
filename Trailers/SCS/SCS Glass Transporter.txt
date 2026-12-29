@@ -1,0 +1,163 @@
+trailer : _nameless.220.935f.1018 {
+ trailer_definition: _nameless.222.5896.c808
+ oversize: false
+ cargo_mass: 0
+ cargo_damage: 0
+ virtual_rear_wheels_offset: 0
+ slave_trailer: null
+ is_private: false
+ trailer_body_wear: 0
+ trailer_body_wear_unfixable: 0
+ accessories: 16
+ accessories[0]: _nameless.220.96e6.8928
+ accessories[1]: _nameless.220.96e6.9ca8
+ accessories[2]: _nameless.220.96e6.9348
+ accessories[3]: _nameless.221.b5d4.1518
+ accessories[4]: _nameless.222.0270.c978
+ accessories[5]: _nameless.222.0270.be18
+ accessories[6]: _nameless.222.0270.c9e8
+ accessories[7]: _nameless.222.0270.ca58
+ accessories[8]: _nameless.222.0270.b788
+ accessories[9]: _nameless.222.0270.e738
+ accessories[10]: _nameless.222.0270.e118
+ accessories[11]: _nameless.222.0270.e5e8
+ accessories[12]: _nameless.222.0270.d0e8
+ accessories[13]: _nameless.222.0270.ea48
+ accessories[14]: _nameless.222.0270.e818
+ accessories[15]: _nameless.222.0270.d628
+ odometer: 0
+ odometer_float_part: &35aceb9a
+ integrity_odometer: 0
+ integrity_odometer_float_part: &35aceb9a
+ trip_fuel_l: 0
+ trip_fuel: 0
+ trip_recuperation_kwh: 0
+ trip_recuperation: 0
+ trip_distance_km: 0
+ trip_distance: 0
+ trip_time_min: 0
+ trip_time: 0
+ license_plate: "HH<offset hshift=4 vshift=-5><img src=/material/ui/lp/germany/b.mat color=FFFFFFFF><offset hshift=4 vshift=5>GO 17|germany"
+ chassis_wear: 0
+ chassis_wear_unfixable: 0
+ wheels_wear: 3
+ wheels_wear[0]: 0
+ wheels_wear[1]: 0
+ wheels_wear[2]: 0
+ wheels_wear_unfixable: 3
+ wheels_wear_unfixable[0]: 0
+ wheels_wear_unfixable[1]: 0
+ wheels_wear_unfixable[2]: 0
+ sliding_axle_offset: 0
+}
+
+vehicle_accessory : _nameless.220.96e6.8928 {
+ data_path: "/def/vehicle/trailer_owned/scs.box/data.sii"
+ refund: 0
+}
+
+vehicle_accessory : _nameless.220.96e6.9ca8 {
+ data_path: "/def/vehicle/trailer/glass_trailer/chassis.sii"
+ refund: 0
+}
+
+vehicle_accessory : _nameless.220.96e6.9348 {
+ data_path: "/def/vehicle/trailer_owned/scs.gooseneck/body/cont_20.sii"
+ refund: 0
+}
+
+vehicle_paint_job_accessory : _nameless.221.b5d4.1518 {
+ mask_r_color: (1, 0, 0)
+ mask_g_color: (0, 1, 0)
+ mask_b_color: (0, 0, 1)
+ flake_color: (0, 1, 0)
+ flip_color: (1, 0, 0)
+ base_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.box/paint_job/color_custom.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.222.0270.c978 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.222.0270.be18 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.222.0270.c9e8 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.222.0270.ca58 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.222.0270.b788 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.222.0270.e738 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.222.0270.e118 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.222.0270.e5e8 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.222.0270.d0e8 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.222.0270.ea48 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.222.0270.e818 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.222.0270.d628 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 0
+}
+

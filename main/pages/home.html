@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="script-src 'self' data: gap: https: 'unsafe-inline';" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-straight/css/uicons-regular-straight.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-brands/css/uicons-brands.css'>
+    <script src="../js/saves.js"></script>
+    <script src="../js/buttons.js"></script>
+    <script src="../js/home.js"></script>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/almHybrid.css">
+    <link rel="stylesheet" href="../css/home.css">
+    <title>Bundle Studio | Главная</title>
+</head>
+<body>
+<div class="topbar" id="titlebar">
+    <div class="titleContainer">
+        <img src="../../src/icon.png" alt="Logo">
+        <span class="Title">Bundle Studio</span>
+        <span class="alm-badge" style="margin-left:4px;">STUDIO</span>
+    </div>
+    <div class="windowActions">
+        <a class="Minimize" title="Свернуть" onclick="MinimizeApp()"><i class="fi fi-rs-window-minimize"></i></a>
+        <a class="Maximize" title="Развернуть" onclick="MaximizeApp()"><i class="fi fi-rs-window-restore"></i></a>
+        <a class="close" title="Закрыть" onclick="CloseApp()"><i class="fi fi-rs-cross"></i></a>
+    </div>
+</div>
+
+<div class="sidebar">
+    <hr class="hr-text" data-content="Главное меню">
+    <a class="pageLink activeLink" href="./home.html"><i class="fi fi-rs-house-chimney"></i> Главная (Home)</a>
+
+    <hr class="hr-text" data-content="Прицепы и Моды">
+    <a class="pageLink" href="./trailerDecoder.html"><i class="fi fi-rs-trailer"></i> 3 Прицепа <span class="hybrid-badge">DECODER</span></a>
+    <a class="pageLink" href="./trailerBuilder.html"><i class="fi fi-rs-settings-sliders"></i> Конструктор сцепок</a>
+    <a class="pageLink" href="./customCargo.html"><i class="fi fi-rs-box-open-full"></i> Свои грузы <span class="alm-badge">CARGO</span></a>
+    <a class="pageLink" href="./almHub.html"><i class="fi fi-rs-sparkles"></i> Project: ALM <span class="alm-badge">HUB</span></a>
+
+    <hr class="hr-text" data-content="Сохранение">
+    <a class="pageLink" href="./tools.html"><i class="fi fi-rs-tools"></i> Save Tool</a>
+
+    <hr class="hr-text" data-content="Система">
+    <a class="pageLink" href="./settings.html"><i class="fi fi-rs-settings"></i> Настройки</a>
+
+    <div class="sidebar-truck-footer">
+        <div class="sidebar-truck-footer-title"><i class="fi fi-rs-truck-side"></i> Bundle Studio</div>
+        <div class="sidebar-truck-footer-sub">ETS2 & ATS Modding Suite<br>Полная поддержка 3 прицепов</div>
+    </div>
+</div>
+
+<div class="main">
+    <div class="home-wrap">
+        <!-- Hero Banner with Custom Road-Train Semi-Truck -->
+        <section class="truck-hero">
+            <div class="truck-hero-bg"></div>
+            <div class="truck-hero-overlay"></div>
+            <div class="truck-hero-content">
+                <div>
+                    <div class="hero-kicker-row">
+                        <span class="hero-pill"><i class="fi fi-rs-truck-moving"></i> BUNDLE STUDIO · ETS2 & ATS</span>
+                        <span class="hero-pill blue" id="heroSaveBadge">Готов к работе</span>
+                    </div>
+                    <h1 class="hero-headline">
+                        Тюнинг тягачей и <span>полная расшифровка 3 прицепов</span>
+                    </h1>
+                    <p class="hero-desc">
+                        Единая платформа <b>Bundle Studio</b>: глубокий разбор тройных автопоездов (Triple и Double HTC с Dolly), локальные моды <code>bus_job_log</code>, конвертер путей <code>.pmd</code> и быстрое редактирование сохранений.
+                    </p>
+                </div>
+
+                <div class="hero-cta-row">
+                    <a class="h-btn h-btn-primary hero-btn-main" href="./trailerDecoder.html">
+                        <i class="fi fi-rs-trailer"></i> Расшифровать 3 прицепа
+                    </a>
+                    <a class="h-btn h-btn-amber hero-btn-main" href="./customCargo.html">
+                        <i class="fi fi-rs-box-open-full"></i> Свои грузы
+                    </a>
+                    <a class="h-btn hero-btn-main" href="./almHub.html">
+                        <i class="fi fi-rs-sparkles"></i> Локальные моды ALM
+                    </a>
+                    <a class="h-btn hero-btn-main" href="./trailerBuilder.html">
+                        <i class="fi fi-rs-settings-sliders"></i> Собрать сцепку
+                    </a>
+                </div>
+            </div>
+            <div class="truck-hero-led-strip"></div>
+        </section>
+
+        <!-- Active Profile & Save Selector Strip -->
+        <section class="home-save-bar">
+            <div style="display:flex; align-items:center; gap:10px;">
+                <div class="telemetry-icon" style="width:38px; height:38px; font-size:16px;"><i class="fi fi-rs-folder-open"></i></div>
+                <div>
+                    <div style="font-size:13.5px; font-weight:800;">Активное сохранение профиля</div>
+                    <div class="hybrid-subtitle" style="font-size:11.5px;">Выбранное здесь сохранение автоматически применяется во всех разделах программы</div>
+                </div>
+            </div>
+
+            <div class="home-save-controls">
+                <select id="profileSelect" class="h-select" style="flex:1; min-width:190px;">
+                    <option value="">Выберите профиль...</option>
+                </select>
+                <select id="saveSelect" class="h-select" style="flex:1; min-width:190px;">
+                    <option value="">Выберите сохранение...</option>
+                </select>
+                <button class="h-btn" onclick="refreshSaves(); setTimeout(refreshHomeTelemetry, 450);" title="Обновить список сохранений">
+                    <i class="fi fi-rs-refresh"></i>
+                </button>
+                <button class="h-btn" id="selectFileBtn" type="button" style="width:auto; height:auto; margin:0; padding:8px 13px; font-size:13px;">
+                    <i class="fi fi-rs-file"></i> Свой .sii
+                </button>
+            </div>
+        </section>
+
+        <!-- Live Telemetry Strip -->
+        <section class="home-telemetry-grid">
+            <div class="telemetry-tile">
+                <div class="telemetry-icon"><i class="fi fi-rs-user"></i></div>
+                <div>
+                    <div class="telemetry-meta-label">Профили на ПК</div>
+                    <div class="telemetry-meta-value" id="statProfilesCount">Сканирование...</div>
+                </div>
+            </div>
+
+            <div class="telemetry-tile">
+                <div class="telemetry-icon amber"><i class="fi fi-rs-trailer"></i></div>
+                <div>
+                    <div class="telemetry-meta-label">Активная сцепка</div>
+                    <div class="telemetry-meta-value" id="statTrailerChain">Выберите сохранение</div>
+                </div>
+            </div>
+
+            <div class="telemetry-tile">
+                <div class="telemetry-icon"><i class="fi fi-rs-sparkles"></i></div>
+                <div>
+                    <div class="telemetry-meta-label">Локальные моды ALM</div>
+                    <div class="telemetry-meta-value" id="statLocalMods">0 записей</div>
+                </div>
+            </div>
+
+            <div class="telemetry-tile">
+                <div class="telemetry-icon amber"><i class="fi fi-rs-database"></i></div>
+                <div>
+                    <div class="telemetry-meta-label">Встроенная база</div>
+                    <div class="telemetry-meta-value">100+ прицепов · 460+ слотов</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bento Quick-Launch Grid -->
+        <section class="bento-grid">
+            <a class="bento-card wide" href="./trailerDecoder.html">
+                <div>
+                    <div class="bento-top">
+                        <div class="bento-icon"><i class="fi fi-rs-trailer"></i></div>
+                        <span class="hybrid-badge">3 UNITS · SII & IEEE-754</span>
+                    </div>
+                    <div class="bento-title">Полная расшифровка 3 прицепов</div>
+                    <p class="bento-desc">
+                        Поблочный разбор всех 3 звеньев автопоезда (<code>slave_trailer</code>), паспорта <code>trailer_def</code>, цветов <code>#HEX</code>, осей, шин, обвеса и слотов локальных модов с редактированием каждой детали.
+                    </p>
+                    <div class="mini-roadtrain">
+                        <span class="mini-rt-unit">Тягач</span>
+                        <span style="color:#E78A4E; font-weight:bold;">➔</span>
+                        <span class="mini-rt-unit">Звено №1</span>
+                        <span style="color:#E78A4E; font-weight:bold;">➔</span>
+                        <span class="mini-rt-unit dolly">Звено №2 / Dolly</span>
+                        <span style="color:#E78A4E; font-weight:bold;">➔</span>
+                        <span class="mini-rt-unit">Звено №3</span>
+                    </div>
+                </div>
+                <div class="bento-footer">
+                    <span>Открыть инспектор и симулятор сцепки</span>
+                    <span>➔</span>
+                </div>
+            </a>
+
+            <a class="bento-card wide amber-accent" href="./almHub.html">
+                <div>
+                    <div class="bento-top">
+                        <div class="bento-icon"><i class="fi fi-rs-sparkles"></i></div>
+                        <span class="alm-badge">PROJECT: ALM v4.5.3</span>
+                    </div>
+                    <div class="bento-title">Project: ALM — Прописка грузовиков и Локальные моды</div>
+                    <p class="bento-desc">
+                        Полная прописка и гибридный тюнинг тягачей (каталог деталей от 26 грузовиков + мульти-наложение), установка локальных модов <code>bus_job_log</code>, конвертер путей <code>.pmd</code> и <code>config.cfg</code>.
+                    </p>
+                </div>
+                <div class="bento-footer">
+                    <span>Перейти к инструментам ALM</span>
+                    <span>➔</span>
+                </div>
+            </a>
+
+            <a class="bento-card" href="./trailerBuilder.html">
+                <div>
+                    <div class="bento-top">
+                        <div class="bento-icon"><i class="fi fi-rs-settings-sliders"></i></div>
+                        <span class="hybrid-badge">B-DOUBLE · HTC · TRIPLE</span>
+                    </div>
+                    <div class="bento-title">Конструктор сцепок</div>
+                    <p class="bento-desc">Визуальная сборка 2–3 прицепов, загрузка своих <code>.TXT</code> прицепов и режим <b>Free 3-Trailer</b>.</p>
+                </div>
+                <div class="bento-footer"><span>Собрать сцепку</span><span>➔</span></div>
+            </a>
+
+            <a class="bento-card amber-accent" href="./customCargo.html">
+                <div>
+                    <div class="bento-top">
+                        <div class="bento-icon"><i class="fi fi-rs-box-open-full"></i></div>
+                        <span class="alm-badge">CUSTOM CARGO · 1-3 ЗВЕНА</span>
+                    </div>
+                    <div class="bento-title">Свои грузы (Погрузка)</div>
+                    <p class="bento-desc">Добавление своих грузов через конструктор, SII или <code>.TXT</code> и погрузка на 1, 2 или все 3 прицепа с авто-обходом Dolly.</p>
+                </div>
+                <div class="bento-footer"><span>Открыть Свои грузы</span><span>➔</span></div>
+            </a>
+
+            <a class="bento-card" href="./tools.html">
+                <div>
+                    <div class="bento-top">
+                        <div class="bento-icon"><i class="fi fi-rs-tools"></i></div>
+                        <span class="alm-badge">1-CLICK SAVE TOOL</span>
+                    </div>
+                    <div class="bento-title">Простой Save Tool</div>
+                    <p class="bento-desc">Деньги, XP, ремонт тягача и всех 3 прицепов в 1 клик, открытие всей карты и замена ДВС/КПП.</p>
+                </div>
+                <div class="bento-footer"><span>Открыть Save Tool</span><span>➔</span></div>
+            </a>
+        </section>
+    </div>
+</div>
+</body>
+</html>

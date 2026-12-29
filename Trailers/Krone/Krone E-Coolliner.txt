@@ -1,0 +1,187 @@
+trailer : _nameless.1c6.e373.b8b8 {
+ trailer_definition: _nameless.1c7.4c49.2b08
+ oversize: false
+ cargo_mass: 0
+ cargo_damage: 0
+ virtual_rear_wheels_offset: 0
+ slave_trailer: null
+ is_private: false
+ trailer_body_wear: 0
+ trailer_body_wear_unfixable: 0
+ accessories: 19
+ accessories[0]: _nameless.1c6.edb1.9c58
+ accessories[1]: _nameless.1c6.edb1.a378
+ accessories[2]: _nameless.1c6.edb1.9a78
+ accessories[3]: _nameless.1c6.edb1.a9d8
+ accessories[4]: _nameless.1c6.edb1.a4f8
+ accessories[5]: _nameless.1c7.6712.7bd8
+ accessories[6]: _nameless.1c5.d2ee.1978
+ accessories[7]: _nameless.1c5.d2ee.1ac8
+ accessories[8]: _nameless.1c5.d2ee.0a98
+ accessories[9]: _nameless.1c5.d2ee.0b08
+ accessories[10]: _nameless.1c5.d2ee.0cc8
+ accessories[11]: _nameless.1c5.d2ee.1c88
+ accessories[12]: _nameless.1c5.d2ee.1cf8
+ accessories[13]: _nameless.1c5.d2ee.2008
+ accessories[14]: _nameless.1c5.d2ee.1d68
+ accessories[15]: _nameless.1c5.d2ee.1dd8
+ accessories[16]: _nameless.1c5.d2ee.1eb8
+ accessories[17]: _nameless.1c5.d2ee.0d38
+ accessories[18]: _nameless.1c7.6712.6688
+ odometer: 0
+ odometer_float_part: &359ad4ba
+ integrity_odometer: 0
+ integrity_odometer_float_part: &359ad4ba
+ trip_fuel_l: 0
+ trip_fuel: 0
+ trip_recuperation_kwh: 0
+ trip_recuperation: 0
+ trip_distance_km: 0
+ trip_distance: 0
+ trip_time_min: 0
+ trip_time: 0
+ license_plate: "HH<offset hshift=4 vshift=-5><img src=/material/ui/lp/germany/b.mat color=FFFFFFFF><offset hshift=4 vshift=5>GV 721|germany"
+ chassis_wear: 0
+ chassis_wear_unfixable: 0
+ wheels_wear: 3
+ wheels_wear[0]: 0
+ wheels_wear[1]: 0
+ wheels_wear[2]: 0
+ wheels_wear_unfixable: 3
+ wheels_wear_unfixable[0]: 0
+ wheels_wear_unfixable[1]: 0
+ wheels_wear_unfixable[2]: 0
+ sliding_axle_offset: 0
+}
+
+vehicle_accessory : _nameless.1c6.edb1.9c58 {
+ data_path: "/def/vehicle/trailer_owned/krone.coolliner/data.sii"
+ refund: 0
+}
+
+vehicle_accessory : _nameless.1c6.edb1.a378 {
+ data_path: "/def/vehicle/trailer/krone/ecoolliner/e_trailer.sii"
+ refund: 0
+}
+
+vehicle_accessory : _nameless.1c6.edb1.9a78 {
+ data_path: "/def/vehicle/trailer_owned/krone.ecoolliner/body/default.sii"
+ refund: 60000
+}
+
+vehicle_accessory : _nameless.1c6.edb1.a9d8 {
+ data_path: "/def/vehicle/trailer_owned/krone.coolliner/engine/electric.sii"
+ refund: 22200
+}
+
+vehicle_accessory : _nameless.1c6.edb1.a4f8 {
+ data_path: "/def/vehicle/trailer_owned/krone.coolliner/transmission/transmission.sii"
+ refund: 10500
+}
+
+vehicle_paint_job_accessory : _nameless.1c7.6712.7bd8 {
+ mask_r_color: (1, 0, 0)
+ mask_g_color: (0, 1, 0)
+ mask_b_color: (0, 0, 1)
+ flake_color: (0, 1, 0)
+ flip_color: (1, 0, 0)
+ base_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer/krone/ecoolliner/custom_paint_job/etrailer_1.sii"
+ refund: 0
+}
+
+vehicle_wheel_accessory : _nameless.1c5.d2ee.1978 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_65_r22_krone.sii"
+ refund: 2610
+}
+
+vehicle_wheel_accessory : _nameless.1c5.d2ee.1ac8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_120_01_matt_gray.sii"
+ refund: 1275
+}
+
+vehicle_wheel_accessory : _nameless.1c5.d2ee.0a98 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_krone.sii"
+ refund: 1020
+}
+
+vehicle_wheel_accessory : _nameless.1c5.d2ee.0b08 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_120_01.sii"
+ refund: 450
+}
+
+vehicle_wheel_accessory : _nameless.1c5.d2ee.0cc8 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_65_r22_krone.sii"
+ refund: 2610
+}
+
+vehicle_wheel_accessory : _nameless.1c5.d2ee.1c88 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_120_01_matt_gray.sii"
+ refund: 1275
+}
+
+vehicle_wheel_accessory : _nameless.1c5.d2ee.1cf8 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_krone_p.sii"
+ refund: 1
+}
+
+vehicle_wheel_accessory : _nameless.1c5.d2ee.2008 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_120_01.sii"
+ refund: 450
+}
+
+vehicle_wheel_accessory : _nameless.1c5.d2ee.1d68 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_65_r22_krone.sii"
+ refund: 2610
+}
+
+vehicle_wheel_accessory : _nameless.1c5.d2ee.1dd8 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_120_01_matt_gray.sii"
+ refund: 1275
+}
+
+vehicle_wheel_accessory : _nameless.1c5.d2ee.1eb8 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_krone.sii"
+ refund: 1020
+}
+
+vehicle_wheel_accessory : _nameless.1c5.d2ee.0d38 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_120_01.sii"
+ refund: 450
+}
+
+vehicle_paint_job_accessory : _nameless.1c7.6712.6688 {
+ mask_r_color: (1, 0, 0)
+ mask_g_color: (0, 1, 0)
+ mask_b_color: (0, 0, 1)
+ flake_color: (0, 1, 0)
+ flip_color: (1, 0, 0)
+ base_color: (&3e95c28f, &3bded289, &3ca7ef9e)
+ data_path: "/def/vehicle/trailer_owned/krone.coolliner/paint_job/color2.sii"
+ refund: 2600
+}
+

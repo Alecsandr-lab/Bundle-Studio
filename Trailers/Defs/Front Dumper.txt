@@ -1,0 +1,15 @@
+trailer_def : _nameless.247.1a13.c3e8 {
+ trailer: ""
+ gross_trailer_weight_limit: 35000
+ chassis_mass: 6900
+ body_mass: 0
+ axles: 3
+ volume: 40
+ body_type: dumper
+ chain_type: single
+ country_validity: 0
+ mass_ratio: 1
+ mass_ratio[0]: &3f2b851f
+ length: &413d999a
+ source_name: "trailer_def.scs.dumper.single_3_10.steel"
+}

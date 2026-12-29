@@ -1,0 +1,15 @@
+trailer_def : _nameless.12d.ec9e.0438 {
+ trailer: ""
+ gross_trailer_weight_limit: 45000
+ chassis_mass: 10230
+ body_mass: 500
+ axles: 4
+ volume: 137
+ body_type: flatbed_brck
+ chain_type: single
+ country_validity: 0
+ mass_ratio: 1
+ mass_ratio[0]: &3f2b851f
+ length: &41b5999a
+ source_name: "trailer_def.scs.flatbed.double_3_1.brick"
+} 

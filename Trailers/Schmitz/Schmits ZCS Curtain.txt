@@ -1,0 +1,184 @@
+
+trailer : _nameless.2af.4a39.c428 {
+ trailer_definition: null
+ oversize: false
+ cargo_mass: 0
+ cargo_damage: 0
+ virtual_rear_wheels_offset: 0
+ slave_trailer: null
+ is_private: false
+ trailer_body_wear: 0
+ trailer_body_wear_unfixable: 0
+ accessories: 18
+ accessories[0]: _nameless.2af.48fe.3ac8
+ accessories[1]: _nameless.2af.0277.31e8
+ accessories[2]: _nameless.2ae.e60e.8d28
+ accessories[3]: _nameless.2ae.e60e.a0a8
+ accessories[4]: _nameless.2ae.e60e.9f28
+ accessories[5]: _nameless.2ad.e3d6.cbb8
+ accessories[6]: _nameless.2ad.e3d6.def8
+ accessories[7]: _nameless.2ad.e3d6.d018
+ accessories[8]: _nameless.2ad.e3d6.db08
+ accessories[9]: _nameless.2ad.e3d6.d248
+ accessories[10]: _nameless.2ad.e3d6.d638
+ accessories[11]: _nameless.2ad.e3d6.cf38
+ accessories[12]: _nameless.2ad.e3d6.de88
+ accessories[13]: _nameless.2ae.e60e.a3a8
+ accessories[14]: _nameless.2ae.e60e.8de8
+ accessories[15]: _nameless.2ae.e60e.9e68
+ accessories[16]: _nameless.2af.48fe.3048
+ accessories[17]: _nameless.2af.48fe.2ce8
+ odometer: 0
+ odometer_float_part: &3605a069
+ integrity_odometer: 0
+ integrity_odometer_float_part: &3605a069
+ trip_fuel_l: 0
+ trip_fuel: 0
+ trip_recuperation_kwh: 0
+ trip_recuperation: 0
+ trip_distance_km: 0
+ trip_distance: 0
+ trip_time_min: 0
+ trip_time: 0
+ license_plate: "HH<offset hshift=4 vshift=-5><img src=/material/ui/lp/germany/b.mat color=FFFFFFFF><offset hshift=4 vshift=5>PW 315|germany"
+ chassis_wear: 0
+ chassis_wear_unfixable: 0
+ wheels_wear: 2
+ wheels_wear[0]: 0
+ wheels_wear[1]: 0
+ wheels_wear_unfixable: 2
+ wheels_wear_unfixable[0]: 0
+ wheels_wear_unfixable[1]: 0
+ sliding_axle_offset: 0
+}
+
+vehicle_accessory : _nameless.2af.48fe.3ac8 {
+ data_path: "/def/vehicle/trailer_owned/schmitz.scs/data.sii"
+ refund: 0
+}
+
+vehicle_paint_job_accessory : _nameless.2af.0277.31e8 {
+ mask_r_color: (1, 0, 0)
+ mask_g_color: (0, 1, 0)
+ mask_b_color: (0, 0, 1)
+ flake_color: (0, 1, 0)
+ flip_color: (1, 0, 0)
+ base_color: (&3ea7d289, 0, 0)
+ data_path: "/def/vehicle/trailer_owned/schmitz.scs/paint_job/color_custom.sii"
+ refund: 5200
+}
+
+vehicle_addon_accessory : _nameless.2ae.e60e.8d28 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/schmitz.scs/accessory/r_bumper/simple_ca.sii"
+ refund: 440
+}
+
+vehicle_addon_accessory : _nameless.2ae.e60e.a0a8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/schmitz.scs/accessory/markers/simple_8.sii"
+ refund: 440
+}
+
+vehicle_addon_accessory : _nameless.2ae.e60e.9f28 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/schmitz.scs/accessory/rear_body/bumper_rubber_ca.sii"
+ refund: 500
+}
+
+vehicle_wheel_accessory : _nameless.2ad.e3d6.cbb8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.2ad.e3d6.def8 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.2ad.e3d6.d018 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_120_01_matt_gray.sii"
+ refund: 1275
+}
+
+vehicle_wheel_accessory : _nameless.2ad.e3d6.db08 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_120_01_matt_gray.sii"
+ refund: 1275
+}
+
+vehicle_wheel_accessory : _nameless.2ad.e3d6.d248 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/schmitz_plastic.sii"
+ refund: 720
+}
+
+vehicle_wheel_accessory : _nameless.2ad.e3d6.d638 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/schmitz.sii"
+ refund: 1020
+}
+
+vehicle_wheel_accessory : _nameless.2ad.e3d6.cf38 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/schmitz.sii"
+ refund: 1020
+}
+
+vehicle_wheel_accessory : _nameless.2ad.e3d6.de88 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/schmitz_plastic.sii"
+ refund: 720
+}
+
+vehicle_addon_accessory : _nameless.2ae.e60e.a3a8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/schmitz.scs/accessory/r_fender/plastic_2_2_8.sii"
+ refund: 240
+}
+
+vehicle_addon_accessory : _nameless.2ae.e60e.8de8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/schmitz.scs/accessory/chs_r_r/box_paint_ca.sii"
+ refund: 1400
+}
+
+vehicle_addon_accessory : _nameless.2ae.e60e.9e68 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/schmitz.scs/accessory/chs_r_l/box_paint_ca.sii"
+ refund: 1400
+}
+
+vehicle_accessory : _nameless.2af.48fe.3048 {
+ data_path: "/def/vehicle/trailer_owned/schmitz.scs/chassis/ch_2_ca.sii"
+ refund: 12000
+}
+
+vehicle_accessory : _nameless.2af.48fe.2ce8 {
+ data_path: "/def/vehicle/trailer_owned/schmitz.scs/body/curtain_8_paint.sii"
+ refund: 3000
+}
+

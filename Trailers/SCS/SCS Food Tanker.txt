@@ -1,0 +1,253 @@
+trailer : _nameless.1c7.7a59.3b38 {
+ trailer_definition: _nameless.1c7.757f.c218
+ oversize: false
+ cargo_mass: 0
+ cargo_damage: 0
+ virtual_rear_wheels_offset: 0
+ slave_trailer: null
+ is_private: false
+ trailer_body_wear: 0
+ trailer_body_wear_unfixable: 0
+ accessories: 26
+ accessories[0]: _nameless.1c7.578f.a948
+ accessories[1]: _nameless.1c6.1b1d.3268
+ accessories[2]: _nameless.1c6.1b1d.2f68
+ accessories[3]: _nameless.1c6.1b1d.2428
+ accessories[4]: _nameless.1c6.1b1d.3868
+ accessories[5]: _nameless.1c6.1b1d.39e8
+ accessories[6]: _nameless.1c6.dcdd.b128
+ accessories[7]: _nameless.1c6.dcdd.ce08
+ accessories[8]: _nameless.1c6.dcdd.d038
+ accessories[9]: _nameless.1c6.dcdd.d118
+ accessories[10]: _nameless.1c6.dcdd.d508
+ accessories[11]: _nameless.1c6.dcdd.dff8
+ accessories[12]: _nameless.1c6.dcdd.e298
+ accessories[13]: _nameless.1c6.dcdd.d188
+ accessories[14]: _nameless.1c7.578f.b968
+ accessories[15]: _nameless.1c7.578f.b668
+ accessories[16]: _nameless.1c6.1b1d.3628
+ accessories[17]: _nameless.1c6.dcdd.e458
+ accessories[18]: _nameless.1c6.dcdd.d5e8
+ accessories[19]: _nameless.1c6.dcdd.d818
+ accessories[20]: _nameless.1c6.dcdd.d658
+ accessories[21]: _nameless.1c6.f1c0.38b8
+ accessories[22]: _nameless.1c6.1b1d.3028
+ accessories[23]: _nameless.1c6.1b1d.4168
+ accessories[24]: _nameless.1c6.1b1d.25a8
+ accessories[25]: _nameless.1c6.1b1d.2d28
+ odometer: 0
+ odometer_float_part: &3575482b
+ integrity_odometer: 0
+ integrity_odometer_float_part: &3575482b
+ trip_fuel_l: 0
+ trip_fuel: 0
+ trip_recuperation_kwh: 0
+ trip_recuperation: 0
+ trip_distance_km: 0
+ trip_distance: 0
+ trip_time_min: 0
+ trip_time: 0
+ license_plate: "KTL 578|sweden"
+ chassis_wear: 0
+ chassis_wear_unfixable: 0
+ wheels_wear: 3
+ wheels_wear[0]: 0
+ wheels_wear[1]: 0
+ wheels_wear[2]: 0
+ wheels_wear_unfixable: 3
+ wheels_wear_unfixable[0]: 0
+ wheels_wear_unfixable[1]: 0
+ wheels_wear_unfixable[2]: 0
+ sliding_axle_offset: 0
+}
+
+vehicle_accessory : _nameless.1c7.578f.a948 {
+ data_path: "/def/vehicle/trailer_owned/scs.foodtank/data.sii"
+ refund: 0
+}
+
+vehicle_addon_accessory : _nameless.1c6.1b1d.3268 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.foodtank/accessory/r_bumper/euro_3.sii"
+ refund: 440
+}
+
+vehicle_addon_accessory : _nameless.1c6.1b1d.2f68 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.foodtank/accessory/f_body/paint.sii"
+ refund: 900
+}
+
+vehicle_addon_accessory : _nameless.1c6.1b1d.2428 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.foodtank/accessory/rear_body/paint.sii"
+ refund: 900
+}
+
+vehicle_addon_accessory : _nameless.1c6.1b1d.3868 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.foodtank/accessory/chs_f_l/cage.sii"
+ refund: 600
+}
+
+vehicle_addon_accessory : _nameless.1c6.1b1d.39e8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.foodtank/accessory/chs_f_r/cage.sii"
+ refund: 600
+}
+
+vehicle_wheel_accessory : _nameless.1c6.dcdd.b128 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_65_r22_e.sii"
+ refund: 1800
+}
+
+vehicle_wheel_accessory : _nameless.1c6.dcdd.ce08 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c6.dcdd.d038 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.1c6.dcdd.d118 {
+ offset: 2
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+
+vehicle_wheel_accessory : _nameless.1c6.dcdd.d508 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_65_r22_e.sii"
+ refund: 1800
+}
+
+vehicle_wheel_accessory : _nameless.1c6.dcdd.dff8 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c6.dcdd.e298 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.1c6.dcdd.d188 {
+ offset: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+
+vehicle_accessory : _nameless.1c7.578f.b968 {
+ data_path: "/def/vehicle/trailer_owned/scs.foodtank/chassis/ch_3.sii"
+ refund: 20000
+}
+
+vehicle_accessory : _nameless.1c7.578f.b668 {
+ data_path: "/def/vehicle/trailer_owned/scs.foodtank/body/tank_10_paint.sii"
+ refund: 30000
+}
+
+vehicle_addon_accessory : _nameless.1c6.1b1d.3628 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.foodtank/accessory/markers/simple.sii"
+ refund: 440
+}
+
+vehicle_wheel_accessory : _nameless.1c6.dcdd.e458 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_tire/385_55_r22_t.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c6.dcdd.d5e8 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_disc/disc_0_01_matt_gray.sii"
+ refund: 1200
+}
+
+vehicle_wheel_accessory : _nameless.1c6.dcdd.d818 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_hub/hub_0_01.sii"
+ refund: 360
+}
+
+vehicle_wheel_accessory : _nameless.1c6.dcdd.d658 {
+ offset: 4
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_wheel/r_nuts/nuts_steel_0_01.sii"
+ refund: 450
+}
+
+vehicle_paint_job_accessory : _nameless.1c6.f1c0.38b8 {
+ mask_r_color: (&3f2df6cb, &3bf73c0c, &3bf77f28)
+ mask_g_color: (&3ea7d289, 0, 0)
+ mask_b_color: (&3d079d4e, &3d079d4e, &3d079d4e)
+ flake_color: (0, 1, 0)
+ flip_color: (1, 0, 0)
+ base_color: (&3eb3f9a5, &3eb3f9a5, &3eb3f9a5)
+ data_path: "/def/vehicle/trailer_owned/scs.foodtank/paint_job/color_cust.sii"
+ refund: 5200
+}
+
+vehicle_addon_accessory : _nameless.1c6.1b1d.3028 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.foodtank/accessory/l_body/hose.sii"
+ refund: 400
+}
+
+vehicle_addon_accessory : _nameless.1c6.1b1d.4168 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.foodtank/accessory/chs_r_l/plastic_box.sii"
+ refund: 400
+}
+
+vehicle_addon_accessory : _nameless.1c6.1b1d.25a8 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.foodtank/accessory/chs_r_r/plastic_box.sii"
+ refund: 400
+}
+
+vehicle_addon_accessory : _nameless.1c6.1b1d.2d28 {
+ slot_name: 0
+ slot_hookup: 0
+ paint_color: (1, 1, 1)
+ data_path: "/def/vehicle/trailer_owned/scs.foodtank/accessory/r_body/hose.sii"
+ refund: 400
+}
+

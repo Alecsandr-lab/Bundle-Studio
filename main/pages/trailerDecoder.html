@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="script-src 'self' data: gap: https: 'unsafe-inline';" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-straight/css/uicons-regular-straight.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-brands/css/uicons-brands.css'>
+    <script src="../js/saves.js"></script>
+    <script src="../js/buttons.js"></script>
+    <script src="../js/trailerDecoder.js"></script>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/almHybrid.css">
+    <title>Bundle Studio | Полная расшифровка 3 прицепов</title>
+</head>
+<body>
+<div class="topbar" id="titlebar">
+    <div class="titleContainer">
+        <img src="../../src/icon.png">
+        <span class="Title">Bundle Studio — Расшифровка 3 прицепов</span>
+    </div>
+    <div class="windowActions">
+        <a class="Minimize" title="Свернуть" onclick="MinimizeApp()"><i class="fi fi-rs-window-minimize"></i></a>
+        <a class="Maximize" title="Развернуть" onclick="MaximizeApp()"><i class="fi fi-rs-window-restore"></i></a>
+        <a class="close" title="Закрыть" onclick="CloseApp()"><i class="fi fi-rs-cross"></i></a>
+    </div>
+</div>
+
+<div class="sidebar">
+    <hr class="hr-text" data-content="Главное меню">
+    <a class="pageLink" href="./home.html"><i class="fi fi-rs-house-chimney"></i> Главная (Home)</a>
+
+    <hr class="hr-text" data-content="Прицепы и Моды">
+    <a class="pageLink activeLink" href="./trailerDecoder.html"><i class="fi fi-rs-trailer"></i> 3 Прицепа <span class="hybrid-badge">DECODER</span></a>
+    <a class="pageLink" href="./trailerBuilder.html"><i class="fi fi-rs-settings-sliders"></i> Конструктор сцепок</a>
+    <a class="pageLink" href="./customCargo.html"><i class="fi fi-rs-box-open-full"></i> Свои грузы <span class="alm-badge">CARGO</span></a>
+    <a class="pageLink" href="./almHub.html"><i class="fi fi-rs-sparkles"></i> Project: ALM <span class="alm-badge">HUB</span></a>
+
+    <hr class="hr-text" data-content="Сохранение">
+    <a class="pageLink" href="./tools.html"><i class="fi fi-rs-tools"></i> Save Tool</a>
+
+    <hr class="hr-text" data-content="Система">
+    <a class="pageLink" href="./settings.html"><i class="fi fi-rs-settings"></i> Настройки</a>
+
+    <div class="sidebar-truck-footer">
+        <div class="sidebar-truck-footer-title"><i class="fi fi-rs-truck-side"></i> Bundle Studio</div>
+        <div class="sidebar-truck-footer-sub">ETS2 & ATS Modding Suite<br>Полная поддержка 3 прицепов</div>
+    </div>
+</div>
+
+<div class="main">
+    <div class="hybrid-page-wrap">
+        <!-- Save / File / Preset Source Selector -->
+        <div class="hybrid-card">
+            <div class="hybrid-header-row">
+                <div>
+                    <div class="hybrid-title"><i class="fi fi-rs-file"></i> Источник данных: Сохранение ETS2/ATS, свой файл или симулятор 3 прицепов</div>
+                    <div class="hybrid-subtitle">Выберите профиль и сохранение, откройте любой game.sii / .txt или мгновенно соберите и расшифруйте тройную сцепку из пресетов</div>
+                </div>
+                <div class="hybrid-toolbar">
+                    <button class="h-btn h-btn-amber" onclick="uploadCustomTxtFiles()" type="button"><i class="fi fi-rs-upload"></i> + Залить свои .TXT прицепы</button>
+                    <button class="h-btn" onclick="toggleCustomLibraryPanel()" type="button"><i class="fi fi-rs-box-open"></i> Мои .TXT (<span id="customTxtCountBadge">0</span>)</button>
+                    <button class="h-btn" id="selectFileBtn" type="button"><i class="fi fi-rs-folder-open"></i> Открыть .sii / .txt</button>
+                    <button class="h-btn" onclick="openRawPasteModal()" type="button"><i class="fi fi-rs-code-simple"></i> Вставить код</button>
+                    <button class="h-btn" onclick="togglePresetSimulator()" type="button"><i class="fi fi-rs-dice"></i> Собрать 3 из базы</button>
+                </div>
+            </div>
+
+            <div class="hybrid-toolbar" style="margin-top:8px;">
+                <select id="profileSelect" class="h-select" style="min-width:200px;">
+                    <option value="">Выберите профиль...</option>
+                </select>
+                <select id="saveSelect" class="h-select" style="min-width:200px;">
+                    <option value="">Выберите сохранение...</option>
+                </select>
+                <button class="h-btn" onclick="refreshSaves(); setTimeout(loadAndDecodeSave, 400);" title="Обновить список"><i class="fi fi-rs-refresh"></i></button>
+
+                <select id="ownedChainSelect" class="h-select" style="flex:1; min-width:260px;" onchange="onChainSelectionChange()">
+                    <option value="">Сцепки в сохранении (загрузите сохранение)...</option>
+                </select>
+                <button class="h-btn h-btn-primary" onclick="loadAndDecodeSave()"><i class="fi fi-rs-search-alt"></i> Расшифровать</button>
+            </div>
+
+            <!-- Custom .TXT Trailers Library & Drag-and-Drop Panel -->
+            <div id="customTxtLibraryPanel" style="display:none; margin-top:14px; padding-top:14px; border-top:1px solid var(--border-subtle);">
+                <div class="hybrid-header-row" style="margin-bottom:8px;">
+                    <div>
+                        <div class="hybrid-title" style="font-size:15px;"><i class="fi fi-rs-file-code"></i> Библиотека своих .TXT прицепов</div>
+                        <div class="hybrid-subtitle">Перетащите сюда любые <code>.txt</code> файлы прицепов (Drag & Drop) или нажмите «Залить .TXT». Все загруженные прицепы также доступны в Конструкторе сцепок и при добавлении Звена №2 / №3!</div>
+                    </div>
+                    <div class="hybrid-toolbar">
+                        <button class="h-btn h-btn-amber h-btn-sm" onclick="uploadCustomTxtFiles()"><i class="fi fi-rs-upload"></i> Выбрать .TXT файлы</button>
+                        <button class="h-btn h-btn-sm" onclick="openRawPasteModal(true)"><i class="fi fi-rs-plus"></i> Создать из текста</button>
+                    </div>
+                </div>
+
+                <div id="txtDropZone" style="border:2px dashed rgba(245,158,11,0.45); border-radius:11px; padding:14px; text-align:center; background:rgba(245,158,11,0.05); margin-bottom:10px; cursor:pointer;" onclick="uploadCustomTxtFiles()">
+                    <span style="font-size:13px; font-weight:700; color:#fbbf24;"><i class="fi fi-rs-cloud-upload"></i> Перетащите .TXT файлы прицепов сюда или нажмите для выбора на ПК</span>
+                </div>
+
+                <div id="customTxtListGrid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:8px;"></div>
+            </div>
+
+            <!-- Preset 3-Trailer Instant Simulator (works even without game installed!) -->
+            <div id="presetSimBar" style="display:none; margin-top:12px; padding-top:12px; border-top:1px solid rgba(255,255,255,0.1);">
+                <div class="hybrid-subtitle" style="margin-bottom:8px; font-weight:700; color:#E78A4E;">
+                    Конструктор-симулятор сцепки из 3 прицепов (Triple / Double HTC с Dolly) — полная расшифровка всех 3 звеньев:
+                </div>
+                <div class="hybrid-toolbar">
+                    <select id="simSlot1" class="h-select" style="flex:1; min-width:180px;"></select>
+                    <select id="simSlot2" class="h-select" style="flex:1; min-width:180px;"></select>
+                    <select id="simSlot3" class="h-select" style="flex:1; min-width:180px;"></select>
+                    <input type="color" id="simColor" value="#E78A4E" title="Цвет покраски" style="width:38px; height:34px; border:none; background:none; cursor:pointer;">
+                    <button class="h-btn" onclick="fillPresetExample('htc')">Пример HTC (Dolly)</button>
+                    <button class="h-btn" onclick="fillPresetExample('triple')">Пример B-Triple (3 фургона)</button>
+                    <button class="h-btn h-btn-primary" onclick="runPresetThreeTrailerDecode()">Расшифровать 3 прицепа</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Global Chain Overview & Actions -->
+        <div class="hybrid-card" id="chainOverviewCard" style="display:none;">
+            <div class="hybrid-header-row">
+                <div>
+                    <div class="hybrid-title" id="chainMainTitle">Сцепка прицепов</div>
+                    <div class="hybrid-subtitle" id="chainSubInfo"></div>
+                </div>
+                <div class="hybrid-toolbar">
+                    <button class="h-btn" id="btnSetAssigned" onclick="setAsActiveTrailer()" title="Сделать прицеп активным у игрока (Project: ALM)">
+                        <i class="fi fi-rs-check-circle"></i> Сделать активным
+                    </button>
+                    <button class="h-btn" onclick="repairAllUnits()" title="Починить все 3 прицепа (0% износа)">
+                        <i class="fi fi-rs-wrench-alt"></i> Починить все звенья
+                    </button>
+                    <a class="h-btn h-btn-amber" href="./customCargo.html" title="Погрузить свой или стандартный груз на 1-3 прицепа">
+                        <i class="fi fi-rs-box-open-full"></i> Погрузить свой груз
+                    </a>
+                    <label class="h-btn" style="cursor:pointer;">
+                        <i class="fi fi-rs-palette"></i> Покрасить все 3:
+                        <input type="color" id="paintAllPicker" value="#E78A4E" onchange="repaintTarget('all', this.value)" style="width:22px;height:20px;border:none;background:none;padding:0;cursor:pointer;">
+                    </label>
+                    <button class="h-btn" onclick="exportDecoded('copy_report')"><i class="fi fi-rs-copy"></i> Копировать отчёт</button>
+                    <button class="h-btn" onclick="exportDecoded('save_report')"><i class="fi fi-rs-disk"></i> Сохранить .MD</button>
+                    <button class="h-btn h-btn-primary" onclick="exportDecoded('copy_sii')"><i class="fi fi-rs-file-code"></i> SII-код сцепки</button>
+                </div>
+            </div>
+
+            <!-- Visual Chain Diagram: Truck -> Trailer 1 -> Trailer 2 -> Trailer 3 -->
+            <div class="chain-flow" id="chainFlowDiagram"></div>
+
+            <!-- KPIs & trailer_def passport -->
+            <div class="kpi-grid" id="chainKpiGrid"></div>
+            <div id="trailerDefSection" style="margin-top:10px;"></div>
+        </div>
+
+        <!-- View Mode Tabs -->
+        <div class="h-tabs" id="viewTabsBar" style="display:none;">
+            <button class="h-tab active" onclick="setUnitFilter('all', this)">Все 3 прицепа рядом (Полный обзор)</button>
+            <button class="h-tab" onclick="setUnitFilter(1, this)">Прицеп №1 (Ведущий)</button>
+            <button class="h-tab" onclick="setUnitFilter(2, this)">Прицеп №2 (Средний / Dolly)</button>
+            <button class="h-tab" onclick="setUnitFilter(3, this)">Прицеп №3 (Задний)</button>
+            <button class="h-tab" onclick="setUnitFilter('markdown', this)">Текстовая расшифровка (Отчёт)</button>
+        </div>
+
+        <!-- 3-Trailer Decoded Cards Container -->
+        <div id="unitsGridContainer" class="three-grid"></div>
+
+        <!-- Full Markdown Text Report View -->
+        <div id="markdownReportBox" class="hybrid-card" style="display:none;">
+            <div class="hybrid-header-row">
+                <div class="hybrid-title">Полный текстовый паспорт-расшифровка всех звеньев</div>
+                <button class="h-btn h-btn-primary" onclick="exportDecoded('copy_report')">Скопировать весь текст</button>
+            </div>
+            <textarea id="markdownTextarea" class="h-textarea" rows="26" readonly></textarea>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Edit / Add Part on Trailer #1, #2, or #3 -->
+<div class="h-modal-backdrop" id="partEditorModal">
+    <div class="h-modal">
+        <div class="hybrid-header-row">
+            <div class="hybrid-title" id="partModalTitle">Редактор детали прицепа</div>
+            <button class="h-btn h-btn-sm" onclick="closePartModal()">✕ Закрыть</button>
+        </div>
+        <div class="hybrid-subtitle" id="partModalSubtitle" style="margin-bottom:8px;"></div>
+        <textarea id="partSiiTextarea" class="h-textarea" rows="14"></textarea>
+        <div class="hybrid-toolbar" style="margin-top:12px; justify-content:space-between;">
+            <button class="h-btn h-btn-danger" id="btnDeletePart" onclick="deleteCurrentModalPart()">Удалить деталь</button>
+            <div style="display:flex; gap:8px;">
+                <button class="h-btn" onclick="closePartModal()">Отмена</button>
+                <button class="h-btn h-btn-primary" onclick="saveCurrentModalPart()">Сохранить изменения в SII</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Attach / Swap Unit #2 or Unit #3 -->
+<div class="h-modal-backdrop" id="slotAttachModal">
+    <div class="h-modal" style="max-width:520px;">
+        <div class="hybrid-header-row">
+            <div class="hybrid-title" id="slotModalTitle">Изменить звено сцепки</div>
+            <button class="h-btn h-btn-sm" onclick="closeSlotModal()">✕</button>
+        </div>
+        <p class="hybrid-subtitle">Выберите модель прицепа или подкатной тележки Dolly из встроенной базы (100+ моделей) для установки в это звено:</p>
+        <div style="display:flex; flex-direction:column; gap:10px; margin:12px 0;">
+            <select id="slotModalPresetSelect" class="h-select"></select>
+            <div style="display:flex; align-items:center; gap:10px;">
+                <span class="hybrid-subtitle">Цвет покраски звена:</span>
+                <input type="color" id="slotModalColor" value="#E78A4E">
+            </div>
+        </div>
+        <div class="hybrid-toolbar" style="justify-content:space-between; margin-top:14px;">
+            <button class="h-btn h-btn-danger" onclick="detachCurrentSlot()">Отцепить звено</button>
+            <div style="display:flex; gap:8px;">
+                <button class="h-btn" onclick="closeSlotModal()">Отмена</button>
+                <button class="h-btn h-btn-primary" onclick="applySlotPreset()">Применить к сохранению</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal: Paste Raw SII Code -->
+<div class="h-modal-backdrop" id="rawPasteModal">
+    <div class="h-modal">
+        <div class="hybrid-header-row">
+            <div class="hybrid-title">Вставить SII / TXT код прицепов для расшифровки</div>
+            <button class="h-btn h-btn-sm" onclick="closeRawPasteModal()">✕</button>
+        </div>
+        <p class="hybrid-subtitle">Вставьте код одного, двух или трёх прицепов (можно сразу сохранить в библиотеку своих <code>.txt</code> прицепов):</p>
+        <div class="hybrid-toolbar" style="margin-bottom:8px;">
+            <input id="rawPasteCustomName" class="h-input" style="flex:1;" placeholder="Название прицепа (если хотите сохранить в Мои .TXT, например: Мой Schmitz Full)...">
+        </div>
+        <textarea id="rawPasteTextarea" class="h-textarea" rows="13" placeholder="trailer : _nameless.xxx { ... }"></textarea>
+        <div class="hybrid-toolbar" style="justify-content:space-between; margin-top:12px;">
+            <button class="h-btn h-btn-amber" onclick="savePastedAsCustomTxt()"><i class="fi fi-rs-disk"></i> Сохранить в Мои .TXT и расшифровать</button>
+            <div style="display:flex; gap:8px;">
+                <button class="h-btn" onclick="closeRawPasteModal()">Отмена</button>
+                <button class="h-btn h-btn-primary" onclick="decodeFromPastedRaw()">Просто расшифровать</button>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

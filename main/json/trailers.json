@@ -1,0 +1,1221 @@
+{
+  "SCS Car Transporter": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS Car Transporter.png",
+    "offsetX": -95,
+    "offsetY": 0,
+    "permitted": [2, 3, 4],
+    "wheelSize": 10,
+    "wheels": [
+        { "x": 144, "y": 75 },
+        { "x": 128, "y": 75 }
+    ],
+    "Detection": "low"
+  },
+  "SCS Van Transporter": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS Van Transporter.png",
+    "offsetX": -95,
+    "offsetY": 0,
+    "permitted": [2, 3, 4],
+    "wheelSize": 10,
+    "wheels": [
+        { "x": 144, "y": 75 },
+        { "x": 128, "y": 75 },
+        { "x": 112, "y": 75 }
+    ],
+    "Detection": "low"
+  },
+  "SCS Truck Transporter": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS Truck Transporter.png",
+    "offsetX": -95,
+    "offsetY": 0,
+    "permitted": [2, 3, 4],
+    "wheelSize": 10,
+    "wheels": [
+        { "x": 144, "y": 75 },
+        { "x": 128, "y": 75 },
+        { "x": 112, "y": 75 }
+    ],
+    "Detection": "low"
+  },
+  "SCS Glass Transporter": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS-Glass.png",
+    "offsetX": -105,
+    "offsetY": 0,
+    "permitted": [2, 3, 4],
+    "wheelSize": 12,
+    "wheels": [
+        { "x": 153, "y": 73 },
+        { "x": 134, "y": 73 },
+        { "x": 116, "y": 73 }
+    ],
+    "color": false
+  },
+  "SCS Panel Transporter": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS-Panel.png",
+    "offsetX": -95,
+    "offsetY": 0,
+    "permitted": [2, 3, 4],
+    "wheelSize": 10,
+    "wheels": [
+        { "x": 160, "y": 75 },
+        { "x": 145, "y": 75 }
+    ],
+    "color": false
+  },
+  "SCS 4 Axel Lowloader Extended": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS-4axLowloaderExtend.png",
+    "offsetX": -105,
+    "offsetY": 2,
+    "permitted": [2, 3, 4],
+    "wheelSize": 8,
+    "wheels": [
+        { "x": 184, "y": 70 },
+        { "x": 173, "y": 70 },
+        { "x": 163, "y": 70 },
+        { "x": 152, "y": 70 }
+    ]
+  },
+  "SCS 4 Axel Lowloader": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS-4axLowloader.png",
+    "offsetX": -105,
+    "offsetY": 2,
+    "permitted": [2, 3, 4],
+    "wheelSize": 8,
+    "wheels": [
+        { "x": 184, "y": 72 },
+        { "x": 172, "y": 72 },
+        { "x": 158, "y": 72 },
+        { "x": 145, "y": 72 }
+    ]
+  },
+  "SCS 2 Axel Lowloader Extended": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS-2axLowloaderExtend.png",
+    "offsetX": -115,
+    "offsetY": 2,
+    "permitted": [2, 3, 4],
+    "wheelSize": 8,
+    "wheels": [
+        { "x": 187, "y": 71 },
+        { "x": 174, "y": 71 }
+    ]
+  },
+  "SCS 2 Axel Lowloader": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS-2axLowloader.png",
+      "offsetX": -95,
+      "offsetY": 2,
+      "permitted": [2, 3, 4],
+      "wheelSize": 8,
+      "wheels": [
+          { "x": 170, "y": 75 },
+          { "x": 154, "y": 75 }
+      ]
+  },
+  "SCS 4 Axel Lowbed Extended": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS-4axLowbedExtend.png",
+    "offsetX": -85,
+    "offsetY": 0,
+    "permitted": [2, 3, 4],
+    "wheelSize": 8,
+    "wheels": [
+        { "x": 179, "y": 74 },
+        { "x": 164, "y": 74 },
+        { "x": 149, "y": 74 },
+        { "x": 134, "y": 74 }
+    ]
+  },
+  "SCS 4 Axel Lowbed": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS-4axLowbed.png",
+    "offsetX": -93,
+    "offsetY": 0,
+    "permitted": [2, 3, 4],
+    "wheelSize": 8,
+    "wheels": [
+        { "x": 159, "y": 75 },
+        { "x": 143.5, "y": 75 },
+        { "x": 128.5, "y": 75 },
+        { "x": 112.5, "y": 75 }
+    ]
+  },
+  "SCS 3 Axel Lowbed": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS-3axLowbed.png",
+    "offsetX": -93,
+    "offsetY": 0,
+    "permitted": [2, 3, 4],
+    "wheelSize": 8,
+    "wheels": [
+        { "x": 143.5, "y": 75 },
+        { "x": 128.5, "y": 75 },
+        { "x": 112.5, "y": 75 }
+    ]
+  },
+  "SCS 2+1 Axel Moving Floor": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/Single-2+1axMoovingFloor.png",
+    "offsetX": -93,
+    "offsetY": 0,
+    "permitted": [2, 3, 4],
+    "wheelSize": 12,
+    "wheels": [
+        { "x": 167, "y": 74 },
+        { "x": 140.5, "y": 74 },
+        { "x": 125, "y": 74 }
+    ]
+  },
+  "SCS 3 Axel Moving Floor": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/Single-3axMoovingFloor.png",
+    "offsetX": -93,
+    "offsetY": 0,
+    "permitted": [2, 3, 4],
+    "wheelSize": 12,
+    "wheels": [
+        { "x": 145.5, "y": 74 },
+        { "x": 130.5, "y": 74 },
+        { "x": 114.5, "y": 74 }
+    ]
+  },
+  "SCS 2 Axel Dryvan":{
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/Single-2axDryvan.png",
+    "offsetX": -70,
+    "offsetY": 0,
+    "permitted": [2, 3, 6],
+    "wheelSize": 12,
+    "wheels": [
+        { "x": 124, "y": 74 },
+        { "x": 103.5, "y": 74 }
+    ]
+  },
+  "SCS 3 Axel Dryvan":{
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/Single-3axDryvan.png",
+      "offsetX": -93,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 167, "y": 74 },
+          { "x": 140.5, "y": 74 },
+          { "x": 124.5, "y": 74 }
+      ]
+  },
+  "SCS 2 Axel Curtain": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/Single-2axCurtain.png",
+    "offsetX": -93,
+    "offsetY": 0,
+    "permitted": [2, 3, 4],
+    "wheelSize": 12,
+    "wheels": [
+        { "x": 140.5, "y": 74 },
+        { "x": 120, "y": 74 }
+    ]
+  },
+  "SCS 3 Axel Curtain": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/Single-3axCurtain.png",
+      "offsetX": -93,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+        "wheelSize": 12,
+        "wheels": [
+            { "x": 145.5, "y": 74 },
+            { "x": 130, "y": 74 },
+            { "x": 114.5, "y": 74 }
+        ]
+  },
+  "SCS Brick": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/Single-Brick.png",
+      "offsetX": -93,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+        "wheelSize": 12,
+        "wheels": [
+            { "x": 145.5, "y": 74 },
+            { "x": 130, "y": 74 },
+            { "x": 114.5, "y": 74 }
+        ]
+  },
+  "SCS Chemical": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/Single-Chemical.png",
+      "offsetX": -125,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 144.5, "y": 74 },
+          { "x": 129, "y": 74 },
+          { "x": 113.5, "y": 74 }
+      ]
+  },
+  "SCS Dumper": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/Single-Dumper.png",
+      "offsetX": -125,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 135.5, "y": 74 },
+          { "x": 120, "y": 74 },
+          { "x": 104.5, "y": 74 }
+      ]
+  },
+  "SCS Flatbed": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/Single-Flatbed.png",
+      "offsetX": -93,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+        "wheelSize": 12,
+        "wheels": [
+            { "x": 145.5, "y": 74 },
+            { "x": 130, "y": 74 },
+            { "x": 114.5, "y": 74 }
+        ]
+  },
+  "SCS Food Tanker": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/Single-FoodTank.png",
+      "offsetX": -125,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 144.5, "y": 74 },
+          { "x": 129, "y": 74 },
+          { "x": 113.5, "y": 74 }
+      ]
+  },
+  "SCS Fuel Tanker": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/Single-FuelTank.png",
+      "offsetX": -110,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 136.5, "y": 74 },
+          { "x": 121, "y": 74 },
+          { "x": 104.5, "y": 74 }
+      ]
+  },
+  "SCS Gas Tanker": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/Single-Gas.png",
+      "offsetX": -100,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 136.5, "y": 74 },
+          { "x": 121, "y": 74 },
+          { "x": 104.5, "y": 74 }
+      ]
+  },
+  "SCS Silo": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/Single-Silo.png",
+      "offsetX": -120,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 142.5, "y": 75 },
+          { "x": 129, "y": 75 },
+          { "x": 114.5, "y": 75 }
+      ]
+  },
+  "SCS Log": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/Single-Log.png",
+      "offsetX": -93,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 145.5, "y": 74 },
+          { "x": 130, "y": 74 },
+          { "x": 114.5, "y": 74 }
+      ]
+  },
+  "SCS Livestock Low": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/LiveStock-Low.png",
+      "offsetX": -105,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 170.5, "y": 76 },
+          { "x": 155, "y": 76 },
+          { "x": 139.5, "y": 76 }
+      ]
+  },
+  "SCS Livestock": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/Livestock.png",
+    "offsetX": -105,
+    "offsetY": 0,
+    "permitted": [2, 3, 4],
+    "wheelSize": 12,
+    "wheels": [
+        { "x": 159.5, "y": 76 },
+        { "x": 143, "y": 76 },
+        { "x": 126, "y": 76 }
+    ]
+  },
+  "SCS Container": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS Container.png",
+    "offsetX": -117,
+    "offsetY": 0,
+    "nextOffsetX": -5,
+    "permitted": [1, 2, 5],
+    "wheelSize": 12,
+    "wheels": [
+          { "x": 162.5, "y": 74 },
+          { "x": 146.5, "y": 74 },
+          { "x": 131, "y": 74 }
+      ]
+  },
+  "SCS Box Hook": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS-BoxHook.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [1, 2, 5],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 145.5, "y": 74 },
+          { "x": 130, "y": 74 },
+          { "x": 114.5, "y": 74 }
+      ]
+  },
+  "SCS Dryvan Hook": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS-DryvanHook.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [1, 2, 5],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 145.5, "y": 74 },
+          { "x": 130, "y": 74 },
+          { "x": 114.5, "y": 74 }
+      ]
+  },
+  "SCS Flatbed Hook": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS Flatbed Hook.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [1, 2, 5],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 145.5, "y": 74 },
+          { "x": 130, "y": 74 },
+          { "x": 114.5, "y": 74 }
+      ]
+  },
+  "SCS Brick Hook": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS Brick Hook.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [1, 2, 5],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 145.5, "y": 74 },
+          { "x": 130, "y": 74 },
+          { "x": 114.5, "y": 74 }
+      ]
+  },
+  "SCS Log Hook": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS Log Hook.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [1, 2, 5],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 145.5, "y": 74 },
+          { "x": 130, "y": 74 },
+          { "x": 114.5, "y": 74 }
+      ]
+  },
+  "SCS Container Hook": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS Container Hook.png",
+    "offsetX": -95,
+    "offsetY": 0,
+    "nextOffsetX": -5,
+    "permitted": [1, 2, 5],
+    "wheelSize": 12,
+    "wheels": [
+        { "x": 136.5, "y": 74 },
+        { "x": 120.5, "y": 74 },
+        { "x": 104.5, "y": 74 }
+    ]
+  },
+  "SCS Front Log": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/B-Double-Log1.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [1, 2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 136.5, "y": 74 },
+          { "x": 121, "y": 74 },
+          { "x": 106.5, "y": 74 }
+      ]
+  },
+  "SCS Front Flatbed": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/B-Double-FlatBed2.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [1, 2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 136.5, "y": 74 },
+          { "x": 121, "y": 74 },
+          { "x": 106.5, "y": 74 }
+      ]
+  },
+  "SCS Front Brick": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/B-Double-FlatBed1.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [1, 2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 136.5, "y": 74 },
+          { "x": 121, "y": 74 },
+          { "x": 106.5, "y": 74 }
+      ]
+  },
+  "SCS Front Dumper": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/B-Double-Dump.png",
+      "offsetX": -85,
+      "offsetY": 0,
+      "permitted": [1, 2, 3, 4, 15],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 136.5, "y": 74 },
+          { "x": 121, "y": 74 },
+          { "x": 106.5, "y": 74 }
+      ]
+  },
+  "SCS Front Box": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/B-Double-Box.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [1, 2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 136.5, "y": 74 },
+          { "x": 121, "y": 74 },
+          { "x": 106.5, "y": 74 }
+      ]
+  },
+  "SCS Front Container": {
+     "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS Front Containerr.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [1, 2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 131, "y": 74 },
+          { "x": 115, "y": 74 },
+          { "x": 100, "y": 74 }
+      ]
+  },
+  "SCS Dolly": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS Dolly Long.png",
+      "offsetX": -88,
+      "offsetY": 0,
+      "nextOffsetX": -31,
+      "permitted": [2, 3, 10, 20],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 111, "y": 74 },
+          { "x": 96.5, "y": 74 }
+      ]
+  },
+  "SCS Rear Log":{
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS Rear Log.png",
+    "offsetX": -70,
+    "offsetY": 0,
+    "permitted": [2, 3, 6],
+    "wheelSize": 12,
+    "wheels": [
+        { "x": 124, "y": 74 },
+        { "x": 103.5, "y": 74 }
+    ]
+  },
+  "SCS Rear Brick":{
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS Rear Brick.png",
+    "offsetX": -70,
+    "offsetY": 0,
+    "permitted": [2, 3, 6],
+    "wheelSize": 12,
+    "wheels": [
+        { "x": 124, "y": 74 },
+        { "x": 103.5, "y": 74 }
+    ]
+  },
+  "SCS Rear Flatbed":{
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS Rear Flatbed.png",
+    "offsetX": -70,
+    "offsetY": 0,
+    "permitted": [2, 3, 6],
+    "wheelSize": 12,
+    "wheels": [
+        { "x": 124, "y": 74 },
+        { "x": 103.5, "y": 74 }
+    ]
+  },
+  "SCS Rear Container": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SCSTrailers/SCS Rear Container.png",
+    "offsetX": -80,
+    "offsetY": 0,
+    "permitted": [2, 3, 6],
+    "wheelSize": 12,
+    "wheels": [
+        { "x": 135, "y": 74 },
+        { "x": 114, "y": 74 }
+    ]   
+  },
+  "Krone Profiliner Back": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KroneTrailers/Krone-Profiliner_Double-Back.png",
+      "offsetX": -65,
+      "offsetY": 0,
+      "permitted": [2, 3, 6],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 109, "y": 74 },
+          { "x": 87.5, "y": 74 }
+      ]
+  },
+  "Krone Profiliner Double": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KroneTrailers/Krone-Profiliner-Double.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [1, 2, 5],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 141.5, "y": 74 },
+          { "x": 126, "y": 74 },
+          { "x": 110.5, "y": 74 }
+      ]
+  },
+  "Krone Profiliner Hard Deck": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KroneTrailers/Krone-Profiliner_hd.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 143.5, "y": 74 },
+          { "x": 128, "y": 74 },
+          { "x": 112.5, "y": 74 }
+      ]
+  },
+  "Krone Profiliner Builder": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KroneTrailers/Krone-Profiliner_bd.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 139.5, "y": 74 },
+          { "x": 125, "y": 74 },
+          { "x": 110.5, "y": 74 }
+      ]
+  },
+  "Krone Profiliner": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KroneTrailers/Krone-Profiliner.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 139.5, "y": 74 },
+          { "x": 125, "y": 74 },
+          { "x": 110.5, "y": 74 }
+      ]
+  },
+  "Krone E-Dryliner": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KroneTrailers/Krone-E.Dryliner.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 141.5, "y": 74 },
+          { "x": 127, "y": 74 },
+          { "x": 113, "y": 74 }
+      ],
+      "color": false
+  },
+  "Krone E-Coolliner": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KroneTrailers/Krone-E.Coolliner.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 136.5, "y": 74 },
+          { "x": 123, "y": 74 },
+          { "x": 109, "y": 74 }
+      ],
+      "color": false
+  },
+  "Krone Dryliner": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KroneTrailers/Krone-Dryliner.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 139.5, "y": 74 },
+          { "x": 125, "y": 74 },
+          { "x": 110.5, "y": 74 }
+      ]
+  },
+  "Krone Coolliner": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KroneTrailers/Krone-Coolliner.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 136.5, "y": 74 },
+          { "x": 123, "y": 74 },
+          { "x": 109, "y": 74 }
+      ]
+  },
+  "Krone Container Carrier 40ft": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KroneTrailers/Krone-BoxLiner-40ft.png",
+      "offsetX": -105,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 153, "y": 74 },
+          { "x": 137.5, "y": 74 },
+          { "x": 120.5, "y": 74 }
+      ]
+  },
+  "Krone Container Carrier 20ft": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KroneTrailers/Krone-BoxLiner-20ft.png",
+      "offsetX": -105,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 153, "y": 74 },
+          { "x": 137.5, "y": 74 },
+          { "x": 120.5, "y": 74 }
+      ]
+  },
+  "Krone Dolly": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KroneTrailers/Krone Dolly.png",
+    "offsetX": -95,
+    "offsetY": 0,
+    "nextOffsetX": -20,
+    "permitted": [2, 3, 10, 20],
+    "wheelSize": 12,
+    "wheels": [
+        { "x": 117.5, "y": 74 },
+        { "x": 101.5, "y": 74 }
+    ]
+  },
+
+  "Tirsan SRI": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/TirsanTrailers/Tirsan-SRI.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 142.5, "y": 74 },
+          { "x": 127, "y": 74 },
+          { "x": 111.5, "y": 74 }
+      ]
+  },
+  "Tirsan SPL": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/TirsanTrailers/Tirsan-SPL.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 142.5, "y": 74 },
+          { "x": 127, "y": 74 },
+          { "x": 111.5, "y": 74 }
+      ]
+  },
+  "Tirsan SKS": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/TirsanTrailers/Tirsan-SKS.png",
+      "offsetX": -130,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 136.5, "y": 74 },
+          { "x": 121, "y": 74 },
+          { "x": 105.5, "y": 74 }
+      ]
+  },
+  "Tirsan SHG": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/TirsanTrailers/Tirsan-SHG.png",
+      "offsetX": -115,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 158.5, "y": 74 },
+          { "x": 142, "y": 74 },
+          { "x": 125.5, "y": 74 }
+      ]
+  },
+  "Tirsan SHF": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/TirsanTrailers/Tirsan-SHF.png",
+      "offsetX": -130,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 129.5, "y": 74 },
+          { "x": 114, "y": 74 },
+          { "x": 98.5, "y": 74 }
+      ]
+  },
+  "Tirsan SCS": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/TirsanTrailers/Tirsan-SCS.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 142.5, "y": 74 },
+          { "x": 127, "y": 74 },
+          { "x": 111.5, "y": 74 }
+      ]
+  },
+
+  "Kogel Container Carrier 20ft": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KogelTrailers/port tank trailer/container.png",
+      "offsetX": -150,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 157.5, "y": 74 },
+          { "x": 141, "y": 74 },
+          { "x": 125.5, "y": 74 }
+      ]
+  },
+  "Kogel Container Carrier 40ft": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KogelTrailers/port trailer/port single trailer .png",
+      "offsetX": -110,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 157.5, "y": 74 },
+          { "x": 141, "y": 74 },
+          { "x": 125.5, "y": 74 }
+      ]
+  },
+  "Kogel Triplex Container Carrier": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KogelTrailers/port triplex single/Kogel triplex single.png",
+      "offsetX": -130,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 157.5, "y": 74 },
+          { "x": 141, "y": 74 },
+          { "x": 125.5, "y": 74 }
+      ]
+  },
+  "Kogel Curtain": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KogelTrailers/curtain/Kogel curtain.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 141, "y": 75 },
+          { "x": 127, "y": 75 },
+          { "x": 112, "y": 75 }
+      ]
+  },
+  "Kogel Dumper": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KogelTrailers/dumper/Kogel dumper single.png",
+      "offsetX": -140,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 145, "y": 75 },
+          { "x": 130.5, "y": 75 },
+          { "x": 114.5, "y": 75 }
+      ]
+  },
+  "Kogel Box Fridge": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KogelTrailers/fridge/Kogel fridge box 13m (single).png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 141, "y": 75 },
+          { "x": 127, "y": 75 },
+          { "x": 112, "y": 75 }
+      ]
+  },
+  "Kogel Fridge": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KogelTrailers/fridge/Kogel fridge 15m (single).png",
+      "offsetX": -85,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 134, "y": 75 },
+          { "x": 119, "y": 75 },
+          { "x": 104, "y": 75 }
+      ]
+  },
+
+  "Schwarzmuller Food Tanker": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SchwarzmullerTrailers/cistern food/cisternfood single.png",
+      "offsetX": -113,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 145.5, "y": 74 },
+          { "x": 130, "y": 74 },
+          { "x": 114.5, "y": 74 }
+      ]
+  },
+  "Schwarzmuller Log": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SchwarzmullerTrailers/log trailer/log trailer single.png",
+      "offsetX": -92,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 135, "y": 75 },
+          { "x": 120, "y": 75 },
+          { "x": 105, "y": 75 }
+      ]
+  },
+  "Schwarzmuller Lowbed": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SchwarzmullerTrailers/low bed/Lowbed.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 10,
+      "wheels": [
+          { "x": 146.5, "y": 78 },
+          { "x": 131, "y": 78 },
+          { "x": 115.5, "y": 78 }
+      ]
+  },
+  "Schwarzmuller Reefer": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SchwarzmullerTrailers/reefer single/refer.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 141, "y": 74 },
+          { "x": 125.5, "y": 74 },
+          { "x": 111, "y": 74 }
+      ]
+  },
+  "Schwarzmuller Curtain": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SchwarzmullerTrailers/schw_curtain/curtain single.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 140.5, "y": 74 },
+          { "x": 125, "y": 74 },
+          { "x": 109, "y": 74 }
+      ]
+  },
+
+  "Schmitz SBO Box": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SchmitzTrailers/schmitz_sbo/schmitz_sbo single.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 145.5, "y": 74 },
+          { "x": 130, "y": 74 },
+          { "x": 114, "y": 74 }
+      ]
+  },
+  "Schmitz SCS Curtain": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SchmitzTrailers/schmitz_scs/scs schmitz single curtain.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [1, 2, 5, 10],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 145.5, "y": 74 },
+          { "x": 130, "y": 74 },
+          { "x": 114, "y": 74 }
+      ]
+  },
+  "Schmitz SKI Dumper": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SchmitzTrailers/schmitz_ski/dummper single trailer ski.png",
+      "offsetX": -135,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 140.5, "y": 74 },
+          { "x": 125, "y": 74 },
+          { "x": 109.5, "y": 74 }
+      ]
+  },
+  "Schmitz SKO Box": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SchmitzTrailers/schmitz_sko/box trailer sko single.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 145.5, "y": 74 },
+          { "x": 130, "y": 74 },
+          { "x": 114, "y": 74 }
+      ]
+  },
+  "Schmitz ZCS Curtain": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SchmitzTrailers/schmitz_zcs/zcs curtain.png",
+      "offsetX": -75,
+      "offsetY": 0,
+      "permitted": [2, 3, 6, 10],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 120.5, "y": 74 },
+          { "x": 106, "y": 74 }
+      ]
+  },
+  "Schmitz ZKO Fridge": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SchmitzTrailers/schmitz_zko/fridge smal trailer.png",
+      "offsetX": -75,
+      "offsetY": 0,
+      "permitted": [2, 3, 6, 10],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 120.5, "y": 74 },
+          { "x": 106, "y": 74 }
+      ]
+  },
+  "Schmitz Dolly": {
+    "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/SchmitzTrailers/Schmitz Dolly.png",
+    "offsetX": -93,
+    "offsetY": 0,
+    "nextOffsetX": -26,
+    "permitted": [2, 3, 10, 20],
+    "wheelSize": 12,
+    "wheels": [
+        { "x": 118, "y": 74 },
+        { "x": 102, "y": 74 }
+    ]
+  },
+
+  "Weilton Container Carrier": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/WeiltonTrailers/container trailer/container trailer.png",
+      "offsetX": -100,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 145.5, "y": 74 },
+          { "x": 130, "y": 74 },
+          { "x": 114, "y": 74 }
+      ]
+  },
+  "Weilton Curtain": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/WeiltonTrailers/curtain/curtain with dropsides.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 145.5, "y": 74 },
+          { "x": 130, "y": 74 },
+          { "x": 114, "y": 74 }
+      ]
+  },
+  "Weilton Brick": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/WeiltonTrailers/dropside trailer/dropside trailer single.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 145.5, "y": 74 },
+          { "x": 130, "y": 74 },
+          { "x": 114, "y": 74 }
+      ]
+  },
+  "Weilton Box": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/WeiltonTrailers/drym/dry transport trailer ( box ) .png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 145.5, "y": 74 },
+          { "x": 130, "y": 74 },
+          { "x": 114, "y": 74 }
+      ]
+  },
+  "Weilton Dumper": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/WeiltonTrailers/dummper trailer/dummper trailer.png",
+      "offsetX": -125,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 158, "y": 74 },
+          { "x": 142, "y": 74 },
+          { "x": 126, "y": 74 }
+      ]
+  },
+  "Weilton Dumper Long": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/WeiltonTrailers/long dummper trailer/long dummper.png",
+      "offsetX": -105,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 159, "y": 74 },
+          { "x": 143.5, "y": 74 },
+          { "x": 127.5, "y": 74 }
+      ]
+  },
+  "Weilton Dumper Small": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/WeiltonTrailers/small dummper/short dummper trailer.png",
+      "offsetX": -135,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 141, "y": 74 },
+          { "x": 125.5, "y": 74 },
+          { "x": 109.5, "y": 74 }
+      ]
+  },
+
+  "Feldbinder Silo": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/FeldbinderTrailers/feldbinder_eut/s.png",
+      "offsetX": -135,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 157.5, "y": 74 },
+          { "x": 142, "y": 74 },
+          { "x": 126, "y": 74 }
+      ]
+  },
+  "Feldbinder Tipping Silo": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/FeldbinderTrailers/feldbinder_kip/feldbinder_kip single.png",
+      "offsetX": -120,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 157.5, "y": 74 },
+          { "x": 142.5, "y": 74 },
+          { "x": 126.5, "y": 74 }
+      ]
+  },
+  "Feldbinder Chemical": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/FeldbinderTrailers/feldbinder_tsaadr/tsaadr feldbinder single trailer.png",
+      "offsetX": -120,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 136.5, "y": 74 },
+          { "x": 120.5, "y": 74 },
+          { "x": 104.5, "y": 74 }
+      ]
+  },
+  "Feldbinder Food Tanker": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/FeldbinderTrailers/feldbinder_tsalm/feldbinder tslam single.png",
+      "offsetX": -110,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 140.5, "y": 74 },
+          { "x": 125, "y": 74 },
+          { "x": 109, "y": 74 }
+      ]
+  },
+
+  "Kassbohrer Box": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KassbohrerTrailers/kassbohere_sbt/single box stb.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 144, "y": 74 },
+          { "x": 128, "y": 74 },
+          { "x": 112.5, "y": 74 }
+      ]
+  },
+  "Kassbohrer Curtain": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KassbohrerTrailers/kassbohrer_scs/trailer-curtain-single-scs.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 144, "y": 74 },
+          { "x": 128, "y": 74 },
+          { "x": 112.5, "y": 74 }
+      ]
+  },
+  "Kassbohrer Container Carrier": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KassbohrerTrailers/kassbohrer_shg/port trailer shg single.png",
+      "offsetX": -105,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 152, "y": 74 },
+          { "x": 136, "y": 74 },
+          { "x": 119.5, "y": 74 }
+      ]
+  },
+  "Kassbohrer Lowbed": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KassbohrerTrailers/kassbohrer_sla/sla  lowbed trailer.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+        "wheelSize": 10,
+        "wheels": [
+            { "x": 145, "y": 76 },
+            { "x": 130, "y": 76 },
+            { "x": 114, "y": 76 }
+        ]
+  },
+  "Kassbohrer Lowloader": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KassbohrerTrailers/kassbohrer_sll/lowloader extended.png",
+      "offsetX": -85,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 8,
+      "wheels": [
+          { "x": 167.5, "y": 72 },
+          { "x": 155.5, "y": 72 },
+          { "x": 142.5, "y": 72 }
+      ]
+  },
+  "Kassbohrer STC": {
+      "imgSrc": "http://nightstruckstyling.com/TrailerBuilderImages/KassbohrerTrailers/kassbohrer_stc/kassbohrer_stc.png",
+      "offsetX": -95,
+      "offsetY": 0,
+      "permitted": [2, 3, 4],
+      "wheelSize": 12,
+      "wheels": [
+          { "x": 144, "y": 74 },
+          { "x": 128, "y": 74 },
+          { "x": 112.5, "y": 74 }
+      ]
+  }
+}

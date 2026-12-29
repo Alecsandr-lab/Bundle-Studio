@@ -1,0 +1,854 @@
+{
+  "daf.xf": [
+    {
+      "name": "Allison 4500 (6 Gear)",
+      "path": "/def/vehicle/truck/daf.xf/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4500 R (6 Gear)",
+      "path": "/def/vehicle/truck/daf.xf/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "ZF 12AS2330TD (12 Gear)",
+      "path": "/def/vehicle/truck/daf.xf/transmission/12_speed.sii"
+    },
+    {
+      "name": "ZF 12AS2530TO (12 Gear)",
+      "path": "/def/vehicle/truck/daf.xf/transmission/12_speed_over.sii"
+    },
+    {
+      "name": "ZF 12AS2331TD R (12 Gear)",
+      "path": "/def/vehicle/truck/daf.xf/transmission/12_speed_ret.sii"
+    },
+    {
+      "name": "ZF 12AS2531TO R (12 Gear)",
+      "path": "/def/vehicle/truck/daf.xf/transmission/12_speed_ret_over.sii"
+    },
+    {
+      "name": "ZF 16AS2630TO (16 Gear)",
+      "path": "/def/vehicle/truck/daf.xf/transmission/zf_16as2630to.sii"
+    },
+    {
+      "name": "ZF 16AS2631TO R (16 Gear)",
+      "path": "/def/vehicle/truck/daf.xf/transmission/zf_16as2631to.sii"
+    }
+  ],
+  "daf.xf_euro6": [
+    {
+      "name": "Allison 4500 (6 Gear)",
+      "path": "/def/vehicle/truck/daf.xf_euro6/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4500 R (6 Gear)",
+      "path": "/def/vehicle/truck/daf.xf_euro6/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "ZF 12AS2330TD (12 Gear)",
+      "path": "/def/vehicle/truck/daf.xf_euro6/transmission/12_speed.sii"
+    },
+    {
+      "name": "ZF 12AS2530TO (12 Gear)",
+      "path": "/def/vehicle/truck/daf.xf_euro6/transmission/12_speed_over.sii"
+    },
+    {
+      "name": "ZF 12AS2331TD R (12 Gear)",
+      "path": "/def/vehicle/truck/daf.xf_euro6/transmission/12_speed_ret.sii"
+    },
+    {
+      "name": "ZF 12AS2531TO R (12 Gear)",
+      "path": "/def/vehicle/truck/daf.xf_euro6/transmission/12_speed_ret_over.sii"
+    },
+    {
+      "name": "ZF 12TX2420TD (12 Gear)",
+      "path": "/def/vehicle/truck/daf.xf_euro6/transmission/zf_12tx2420td.sii"
+    },
+    {
+      "name": "ZF 12TX2421TD R (12 Gear)",
+      "path": "/def/vehicle/truck/daf.xf_euro6/transmission/zf_12tx2421td.sii"
+    },
+    {
+      "name": "ZF 12TX2610TO (12 Gear)",
+      "path": "/def/vehicle/truck/daf.xf_euro6/transmission/zf_12tx2610to.sii"
+    },
+    {
+      "name": "ZF 12TX2611TO R (12 Gear)",
+      "path": "/def/vehicle/truck/daf.xf_euro6/transmission/zf_12tx2611to.sii"
+    },
+    {
+      "name": "ZF 16AS2630TO (16 Gear)",
+      "path": "/def/vehicle/truck/daf.xf_euro6/transmission/zf_16as2630to.sii"
+    },
+    {
+      "name": "ZF 16AS2631TO R (16 Gear)",
+      "path": "/def/vehicle/truck/daf.xf_euro6/transmission/zf_16as2631to.sii"
+    },
+    {
+      "name": "ZF 16TX2640TO (16 Gear)",
+      "path": "/def/vehicle/truck/daf.xf_euro6/transmission/zf_16tx2640to.sii"
+    },
+    {
+      "name": "ZF 16TX2641TO R (16 Gear)",
+      "path": "/def/vehicle/truck/daf.xf_euro6/transmission/zf_16tx2641to.sii"
+    }
+  ],
+  "daf.xf_electric": [
+    {
+      "name": "Gearbox Electric",
+      "path": "/def/vehicle/truck/daf.xf_electric/transmission/hd2.sii"
+    }
+  ],
+  "daf.2021": [
+    {
+      "name": "ZF 12TX2420TD (12 Gear)",
+      "path": "/def/vehicle/truck/daf.2021/transmission/zf_12tx2420td.sii"
+    },
+    {
+      "name": "ZF 12TX2421TD R (12 Gear)",
+      "path": "/def/vehicle/truck/daf.2021/transmission/zf_12tx2421td.sii"
+    },
+    {
+      "name": "ZF 12TX2610TO (12 Gear)",
+      "path": "/def/vehicle/truck/daf.2021/transmission/zf_12tx2610to.sii"
+    },
+    {
+      "name": "ZF 12TX2611TO R (12 Gear)",
+      "path": "/def/vehicle/truck/daf.2021/transmission/zf_12tx2611to.sii"
+    },
+    {
+      "name": "ZF 16TX2640TO (16 Gear)",
+      "path": "/def/vehicle/truck/daf.2021/transmission/zf_16tx2640to.sii"
+    },
+    {
+      "name": "ZF 16TX2641TO R (16 Gear)",
+      "path": "/def/vehicle/truck/daf.2021/transmission/zf_16tx2641to.sii"
+    }
+  ],
+  "daf.xd": [
+    {
+      "name": "ZF 12TX2210TD (12 Gear)",
+      "path": "/def/vehicle/truck/daf.2021/transmission/zf_12tx2210td.sii"
+    },
+    {
+      "name": "ZF 12TX2211TD R (12 Gear)",
+      "path": "/def/vehicle/truck/daf.2021/transmission/zf_12tx2211td.sii"
+    },
+    {
+      "name": "ZF 12TX2610TO (12 Gear)",
+      "path": "/def/vehicle/truck/daf.2021/transmission/zf_12tx2610to.sii"
+    },
+    {
+      "name": "ZF 12TX2611TO R (12 Gear)",
+      "path": "/def/vehicle/truck/daf.2021/transmission/zf_12tx2611to.sii"
+    }
+  ],
+  "iveco.hiway": [
+    {
+      "name": "Allison 4500 (6 Gear)",
+      "path": "/def/vehicle/truck/iveco.hiway/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4500 R (6 Gear)",
+      "path": "/def/vehicle/truck/iveco.hiway/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "ZF 12AS2330TD (12 Gear)",
+      "path": "/def/vehicle/truck/iveco.hiway/transmission/12_speed.sii"
+    },
+    {
+      "name": "ZF 12AS2530TO (12 Gear)",
+      "path": "/def/vehicle/truck/iveco.hiway/transmission/12_speed_over.sii"
+    },
+    {
+      "name": "ZF 12AS2331TD R (12 Gear)",
+      "path": "/def/vehicle/truck/iveco.hiway/transmission/12_speed_r.sii"
+    },
+    {
+      "name": "ZF 12AS2531TO R (12 Gear)",
+      "path": "/def/vehicle/truck/iveco.hiway/transmission/12_speed_ret_over.sii"
+    },
+    {
+      "name": "ZF 16AS2630TO (16 Gear)",
+      "path": "/def/vehicle/truck/iveco.hiway/transmission/zf_16as2630to.sii"
+    },
+    {
+      "name": "ZF 16AS2631TO R (16 Gear)",
+      "path": "/def/vehicle/truck/iveco.hiway/transmission/zf_16as2631to.sii"
+    }
+  ],
+  "iveco.stralis": [
+    {
+      "name": "Allison 4500 (6 Gear)",
+      "path": "/def/vehicle/truck/iveco.stralis/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4500 R (6 Gear)",
+      "path": "/def/vehicle/truck/iveco.stralis/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "ZF 12AS2330TD (12 Gear)",
+      "path": "/def/vehicle/truck/iveco.stralis/transmission/12_speed.sii"
+    },
+    {
+      "name": "ZF 12AS2530TO (12 Gear)",
+      "path": "/def/vehicle/truck/iveco.stralis/transmission/12_speed_over.sii"
+    },
+    {
+      "name": "ZF 12AS2331TD R (12 Gear)",
+      "path": "/def/vehicle/truck/iveco.stralis/transmission/12_speed_ret.sii"
+    },
+    {
+      "name": "ZF 12AS2531TO R (12 Gear)",
+      "path": "/def/vehicle/truck/iveco.stralis/transmission/12_speed_ret_over.sii"
+    },
+    {
+      "name": "ZF 16AS2630TO (16 Gear)",
+      "path": "/def/vehicle/truck/iveco.stralis/transmission/zf_16as2630to.sii"
+    },
+    {
+      "name": "ZF 16AS2631TO R (16 Gear)",
+      "path": "/def/vehicle/truck/iveco.stralis/transmission/zf_16as2631to.sii"
+    }
+  ],
+  "iveco.sway": [
+    {
+      "name": "ZF 12TX2420TD (12 Gear)",
+      "path": "/def/vehicle/truck/iveco.sway/transmission/zf_12tx2420td.sii"
+    },
+    {
+      "name": "ZF 12TX2421TD R (12 Gear)",
+      "path": "/def/vehicle/truck/iveco.sway/transmission/zf_12tx2421td.sii"
+    },
+    {
+      "name": "ZF 12TX2860TD (12 Gear)",
+      "path": "/def/vehicle/truck/iveco.sway/transmission/zf_12tx2860td.sii"
+    },
+    {
+      "name": "ZF 12TX2861TD R (12 Gear)",
+      "path": "/def/vehicle/truck/iveco.sway/transmission/zf_12tx2861td.sii"
+    }
+  ],
+  "man.tgx": [
+    {
+      "name": "Allison 4500 (6 Gear)",
+      "path": "/def/vehicle/truck/man.tgx/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4500 R (6 Gear)",
+      "path": "/def/vehicle/truck/man.tgx/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "ZF 12AS2330TD (12 Gear)",
+      "path": "/def/vehicle/truck/man.tgx/transmission/12_speed.sii"
+    },
+    {
+      "name": "ZF 12AS3140TO (12 Gear)",
+      "path": "/def/vehicle/truck/man.tgx/transmission/12_speed_over.sii"
+    },
+    {
+      "name": "ZF 12AS2331TD R (12 Gear)",
+      "path": "/def/vehicle/truck/man.tgx/transmission/12_speed_ret.sii"
+    },
+    {
+      "name": "ZF 12AS3141TO R (12 Gear)",
+      "path": "/def/vehicle/truck/man.tgx/transmission/12_speed_ret_over.sii"
+    },
+    {
+      "name": "ZF 16AS2630TO (16 Gear)",
+      "path": "/def/vehicle/truck/man.tgx/transmission/zf_16as2630to.sii"
+    },
+    {
+      "name": "ZF 16AS2631TO R (16 Gear)",
+      "path": "/def/vehicle/truck/man.tgx/transmission/zf_16as2631to.sii"
+    }
+  ],
+  "man.tgx_euro6": [
+    {
+      "name": "Allison 4500 (6 Gear)",
+      "path": "/def/vehicle/truck/man.tgx_euro6/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4500 R (6 Gear)",
+      "path": "/def/vehicle/truck/man.tgx_euro6/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "TipMatic 12AS2330 DD (12 Gear)",
+      "path": "/def/vehicle/truck/man.tgx_euro6/transmission/zf_12as2330td.sii"
+    },
+    {
+      "name": "TipMatic 12AS2331 DD R (12 Gear)",
+      "path": "/def/vehicle/truck/man.tgx_euro6/transmission/zf_12as2331td.sii"
+    },
+    {
+      "name": "TipMatic 12AS3140 OD (12 Gear)",
+      "path": "/def/vehicle/truck/man.tgx_euro6/transmission/zf_12as3140to.sii"
+    },
+    {
+      "name": "TipMatic 12AS3141 OD R (12 Gear)",
+      "path": "/def/vehicle/truck/man.tgx_euro6/transmission/zf_12as3141to.sii"
+    },
+    {
+      "name": "ZF 16AS2630TO (16 Gear)",
+      "path": "/def/vehicle/truck/man.tgx_euro6/transmission/zf_16as2630to.sii"
+    },
+    {
+      "name": "ZF 16AS2631TO R (16 Gear)",
+      "path": "/def/vehicle/truck/man.tgx_euro6/transmission/zf_16as2631to.sii"
+    }
+  ],
+  "man.tgx_2020": [
+    {
+      "name": "Allison 4500 (6 Gear)",
+      "path": "/def/vehicle/truck/man.tgx_2020/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4500 R (6 Gear)",
+      "path": "/def/vehicle/truck/man.tgx_2020/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "TipMatic 12AS2330 DD (12 Gear)",
+      "path": "/def/vehicle/truck/man.tgx_2020/transmission/zf_12as2330td.sii"
+    },
+    {
+      "name": "TipMatic 12AS2331 DD R (12 Gear)",
+      "path": "/def/vehicle/truck/man.tgx_2020/transmission/zf_12as2331td.sii"
+    },
+    {
+      "name": "TipMatic 12AS3140 OD (12 Gear)",
+      "path": "/def/vehicle/truck/man.tgx_2020/transmission/zf_12as3140to.sii"
+    },
+    {
+      "name": "TipMatic 12AS3141 OD R (12 Gear)",
+      "path": "/def/vehicle/truck/man.tgx_2020/transmission/zf_12as3141to.sii"
+    },
+    {
+      "name": "ZF 16AS2630TO (16 Gear)",
+      "path": "/def/vehicle/truck/man.tgx_2020/transmission/zf_16as2630to.sii"
+    },
+    {
+      "name": "ZF 16AS2631TO R (16 Gear)",
+      "path": "/def/vehicle/truck/man.tgx_2020/transmission/zf_16as2631to.sii"
+    }
+  ],
+  "mercedes.actros": [
+    {
+      "name": "Allison 4500 (6 Gear)",
+      "path": "/def/vehicle/truck/mercedes.actros/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4500 R (6 Gear)",
+      "path": "/def/vehicle/truck/mercedes.actros/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "PowerShift G281-12 (12 Gear)",
+      "path": "/def/vehicle/truck/mercedes.actros/transmission/12_speed.sii"
+    },
+    {
+      "name": "PowerShift G330-12 (12 Gear)",
+      "path": "/def/vehicle/truck/mercedes.actros/transmission/12_speed_over.sii"
+    },
+    {
+      "name": "PowerShift G281-12 R (12 Gear)",
+      "path": "/def/vehicle/truck/mercedes.actros/transmission/12_speed_ret.sii"
+    },
+    {
+      "name": "PowerShift G330-12 R (12 Gear)",
+      "path": "/def/vehicle/truck/mercedes.actros/transmission/12_speed_ret_over.sii"
+    },
+    {
+      "name": "PowerShift G280-16 (16 Gear)",
+      "path": "/def/vehicle/truck/mercedes.actros/transmission/g280_16.sii"
+    },
+    {
+      "name": "PowerShift G280-16 R (16 Gear)",
+      "path": "/def/vehicle/truck/mercedes.actros/transmission/g280_16_r.sii"
+    }
+  ],
+  "mercedes.actros2014": [
+    {
+      "name": "Allison 4500 (6 Gear)",
+      "path": "/def/vehicle/truck/mercedes.actros2014/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4500 R (6 Gear)",
+      "path": "/def/vehicle/truck/mercedes.actros2014/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "PowerShift G281-12 (12 Gear)",
+      "path": "/def/vehicle/truck/mercedes.actros2014/transmission/12_speed.sii"
+    },
+    {
+      "name": "PowerShift G330-12 (12 Gear)",
+      "path": "/def/vehicle/truck/mercedes.actros2014/transmission/12_speed_over.sii"
+    },
+    {
+      "name": "PowerShift G281-12 R (12 Gear)",
+      "path": "/def/vehicle/truck/mercedes.actros2014/transmission/12_speed_ret.sii"
+    },
+    {
+      "name": "PowerShift G330-12 R (12 Gear)",
+      "path": "/def/vehicle/truck/mercedes.actros2014/transmission/12_speed_ret_over.sii"
+    },
+    {
+      "name": "PowerShift G280-16 (16 Gear)",
+      "path": "/def/vehicle/truck/mercedes.actros2014/transmission/g280_16.sii"
+    },
+    {
+      "name": "PowerShift G280-16 R (16 Gear)",
+      "path": "/def/vehicle/truck/mercedes.actros2014/transmission/g280_16_r.sii"
+    }
+  ],
+  "renault.magnum": [
+    {
+      "name": "Allison 4500 (6 Gear)",
+      "path": "/def/vehicle/truck/renault.magnum/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4500 R (6 Gear)",
+      "path": "/def/vehicle/truck/renault.magnum/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "Optidriver AT2412D (12 Gear)",
+      "path": "/def/vehicle/truck/renault.magnum/transmission/12_speed.sii"
+    },
+    {
+      "name": "Optidriver ATO2612D (12 Gear)",
+      "path": "/def/vehicle/truck/renault.magnum/transmission/12_speed_over.sii"
+    },
+    {
+      "name": "Optidriver AT2412D R (12 Gear)",
+      "path": "/def/vehicle/truck/renault.magnum/transmission/12_speed_ret.sii"
+    },
+    {
+      "name": "Optidriver ATO2612D R (12 Gear)",
+      "path": "/def/vehicle/truck/renault.magnum/transmission/12_speed_ret_over.sii"
+    },
+    {
+      "name": "ZF 16AS2630TO (16 Gear)",
+      "path": "/def/vehicle/truck/renault.magnum/transmission/zf_16as2630to.sii"
+    },
+    {
+      "name": "ZF 16AS2631TO R (16 Gear)",
+      "path": "/def/vehicle/truck/renault.magnum/transmission/zf_16as2631to.sii"
+    }
+  ],
+  "renault.premium": [
+    {
+      "name": "Allison 4500 (6 Gear)",
+      "path": "/def/vehicle/truck/renault.premium/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4500 R (6 Gear)",
+      "path": "/def/vehicle/truck/renault.premium/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "Optidriver AT2412D (12 Gear)",
+      "path": "/def/vehicle/truck/renault.premium/transmission/12_speed.sii"
+    },
+    {
+      "name": "Optidriver ATO2612D (12 Gear)",
+      "path": "/def/vehicle/truck/renault.premium/transmission/12_speed_over.sii"
+    },
+    {
+      "name": "Optidriver AT2412D R (12 Gear)",
+      "path": "/def/vehicle/truck/renault.premium/transmission/12_speed_ret.sii"
+    },
+    {
+      "name": "Optidriver ATO2612D R (12 Gear)",
+      "path": "/def/vehicle/truck/renault.premium/transmission/12_speed_ret_over.sii"
+    },
+    {
+      "name": "ZF 16AS2630TO (16 Gear)",
+      "path": "/def/vehicle/truck/renault.premium/transmission/zf_16as2630to.sii"
+    },
+    {
+      "name": "ZF 16AS2631TO R (16 Gear)",
+      "path": "/def/vehicle/truck/renault.premium/transmission/zf_16as2631to.sii"
+    }
+  ],
+  "renault.t": [
+    {
+      "name": "Allison 4500 (6 Gear)",
+      "path": "/def/vehicle/truck/renault.t/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4500 R (6 Gear)",
+      "path": "/def/vehicle/truck/renault.t/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "Optidriver AT2612F (12 Gear)",
+      "path": "/def/vehicle/truck/renault.t/transmission/at2612f.sii"
+    },
+    {
+      "name": "Optidriver AT2612F R (12 Gear)",
+      "path": "/def/vehicle/truck/renault.t/transmission/at2612fr.sii"
+    },
+    {
+      "name": "Optidriver ATO2612F (12 Gear)",
+      "path": "/def/vehicle/truck/renault.t/transmission/ato2612f.sii"
+    },
+    {
+      "name": "Optidriver ATO2612F R (12 Gear)",
+      "path": "/def/vehicle/truck/renault.t/transmission/ato2612fr.sii"
+    },
+    {
+      "name": "Optidriver Xtended ATO2614F (12+2 Gear)",
+      "path": "/def/vehicle/truck/renault.t/transmission/ato2614f.sii"
+    },
+    {
+      "name": "Optidriver Xtended ATO2614F R (12+2 Gear)",
+      "path": "/def/vehicle/truck/renault.t/transmission/ato2614fr.sii"
+    }
+  ],
+  "renault.etech_t": [
+    {
+      "name": "Optidriver AT2412F (12 Gear)",
+      "path": "/def/vehicle/truck/renault.etech_t/transmission/at2412f.sii"
+    }
+  ],
+  "scania.r": [
+    {
+      "name": "Scania GA867 (6 Gear)",
+      "path": "/def/vehicle/truck/scania.r/transmission/allison.sii"
+    },
+    {
+      "name": "Scania GA867 R (6 Gear)",
+      "path": "/def/vehicle/truck/scania.r/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "Opticruise GRS 905 (12 Gear)",
+      "path": "/def/vehicle/truck/scania.r/transmission/12_speed.sii"
+    },
+    {
+      "name": "Opticruise GRSO 905 (12 Gear)",
+      "path": "/def/vehicle/truck/scania.r/transmission/12_speed_over.sii"
+    },
+    {
+      "name": "Opticruise GRS 905R (12 Gear)",
+      "path": "/def/vehicle/truck/scania.r/transmission/12_speed_ret.sii"
+    },
+    {
+      "name": "Opticruise GRSO 905R (12 Gear)",
+      "path": "/def/vehicle/truck/scania.r/transmission/12_speed_ret_over.sii"
+    },
+    {
+      "name": "Opticruise GRSO 925 (12+2 Gear)",
+      "path": "/def/vehicle/truck/scania.r/transmission/grso925.sii"
+    },
+    {
+      "name": "Opticruise GRSO 925R (12+2 Gear)",
+      "path": "/def/vehicle/truck/scania.r/transmission/grso925_r.sii"
+    }
+  ],
+  "scania.r_2016": [
+    {
+      "name": "Scania GA867",
+      "path": "/def/vehicle/truck/scania.r_2016/transmission/allison.sii"
+    },
+    {
+      "name": "Scania GA867 R",
+      "path": "/def/vehicle/truck/scania.r_2016/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "Opticruise G25CM",
+      "path": "/def/vehicle/truck/scania.r_2016/transmission/g25cm.sii"
+    },
+    {
+      "name": "Opticruise G25CMR",
+      "path": "/def/vehicle/truck/scania.r_2016/transmission/g25cm_r.sii"
+    },
+    {
+      "name": "Opticruise G33CM",
+      "path": "/def/vehicle/truck/scania.r_2016/transmission/g33cm.sii"
+    },
+    {
+      "name": "Opticruise G33CMR",
+      "path": "/def/vehicle/truck/scania.r_2016/transmission/g33cm_r.sii"
+    },
+    {
+      "name": "Opticruise G38CM",
+      "path": "/def/vehicle/truck/scania.r_2016/transmission/g38cm.sii"
+    },
+    {
+      "name": "Opticruise G38CMR",
+      "path": "/def/vehicle/truck/scania.r_2016/transmission/g38cm_r.sii"
+    },
+    {
+      "name": "Opticruise GRS 905",
+      "path": "/def/vehicle/truck/scania.r_2016/transmission/grs905.sii"
+    },
+    {
+      "name": "Opticruise GRS 905R",
+      "path": "/def/vehicle/truck/scania.r_2016/transmission/grs905_r.sii"
+    },
+    {
+      "name": "Opticruise GRSO 905",
+      "path": "/def/vehicle/truck/scania.r_2016/transmission/grso905.sii"
+    },
+    {
+      "name": "Opticruise GRSO 905R",
+      "path": "/def/vehicle/truck/scania.r_2016/transmission/grso905_r.sii"
+    },
+    {
+      "name": "Opticruise GRSO 925",
+      "path": "/def/vehicle/truck/scania.r_2016/transmission/grso925.sii"
+    },
+    {
+      "name": "Opticruise GRSO 925R",
+      "path": "/def/vehicle/truck/scania.r_2016/transmission/grso925_r.sii"
+    }
+  ],
+  "scania.s_2016": [
+    {
+      "name": "Scania GA867",
+      "path": "/def/vehicle/truck/scania.s_2016/transmission/allison.sii"
+    },
+    {
+      "name": "Scania GA867 R",
+      "path": "/def/vehicle/truck/scania.s_2016/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "Opticruise G25CM",
+      "path": "/def/vehicle/truck/scania.s_2016/transmission/g25cm.sii"
+    },
+    {
+      "name": "Opticruise G25CMR",
+      "path": "/def/vehicle/truck/scania.s_2016/transmission/g25cm_r.sii"
+    },
+    {
+      "name": "Opticruise G33CM",
+      "path": "/def/vehicle/truck/scania.s_2016/transmission/g33cm.sii"
+    },
+    {
+      "name": "Opticruise G33CMR",
+      "path": "/def/vehicle/truck/scania.s_2016/transmission/g33cm_r.sii"
+    },
+    {
+      "name": "Opticruise G38CM",
+      "path": "/def/vehicle/truck/scania.s_2016/transmission/g38cm.sii"
+    },
+    {
+      "name": "Opticruise G38CMR",
+      "path": "/def/vehicle/truck/scania.s_2016/transmission/g38cm_r.sii"
+    },
+    {
+      "name": "Opticruise GRS 905",
+      "path": "/def/vehicle/truck/scania.s_2016/transmission/grs905.sii"
+    },
+    {
+      "name": "Opticruise GRS 905R",
+      "path": "/def/vehicle/truck/scania.s_2016/transmission/grs905_r.sii"
+    },
+    {
+      "name": "Opticruise GRSO 905",
+      "path": "/def/vehicle/truck/scania.s_2016/transmission/grso905.sii"
+    },
+    {
+      "name": "Opticruise GRSO 905R",
+      "path": "/def/vehicle/truck/scania.s_2016/transmission/grso905_r.sii"
+    },
+    {
+      "name": "Opticruise GRSO 925",
+      "path": "/def/vehicle/truck/scania.s_2016/transmission/grso925.sii"
+    },
+    {
+      "name": "Opticruise GRSO 925R",
+      "path": "/def/vehicle/truck/scania.s_2016/transmission/grso925_r.sii"
+    }
+  ],
+  "scania.s_2024e": [
+    {
+      "name": "EM C3-6 (6 Gear)",
+      "path": "/def/vehicle/truck/scania.s_2024e/transmission/6_speed.sii"
+    }
+  ],
+  "scania.streamline": [
+    {
+      "name": "Scania GA867 (6 Gear)",
+      "path": "/def/vehicle/truck/scania.streamline/transmission/allison.sii"
+    },
+    {
+      "name": "Scania GA867 R (6 Gear)",
+      "path": "/def/vehicle/truck/scania.streamline/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "Opticruise GRS 905 (12 Gear)",
+      "path": "/def/vehicle/truck/scania.streamline/transmission/12_speed.sii"
+    },
+    {
+      "name": "Opticruise GRSO 905 (12 Gear)",
+      "path": "/def/vehicle/truck/scania.streamline/transmission/12_speed_over.sii"
+    },
+    {
+      "name": "Opticruise GRS 905R (12 Gear)",
+      "path": "/def/vehicle/truck/scania.streamline/transmission/12_speed_ret.sii"
+    },
+    {
+      "name": "Opticruise GRSO 905R (12 Gear)",
+      "path": "/def/vehicle/truck/scania.streamline/transmission/12_speed_ret_over.sii"
+    },
+    {
+      "name": "Opticruise GRSO 925 (12+2 Gear)",
+      "path": "/def/vehicle/truck/scania.streamline/transmission/grso925.sii"
+    },
+    {
+      "name": "Opticruise GRSO 925R (12+2 Gear)",
+      "path": "/def/vehicle/truck/scania.streamline/transmission/grso925_r.sii"
+    }
+  ],
+  "volvo.fh_2021": [
+    {
+      "name": "Allison 4500 (6 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh_2021/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4500 R (6 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh_2021/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "I-Shift AT2612F (12 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh_2021/transmission/at2612f.sii"
+    },
+    {
+      "name": "I-Shift AT2612F R (12 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh_2021/transmission/at2612f_r.sii"
+    },
+    {
+      "name": "I-Shift ATO3512F (12 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh_2021/transmission/ato3512f.sii"
+    },
+    {
+      "name": "I-Shift ATO3512F R (12 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh_2021/transmission/ato3512f_r.sii"
+    },
+    {
+      "name": "I-Shift ATO3512F + ASO-ULC (12+2 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh_2021/transmission/ato3512f_aso.sii"
+    },
+    {
+      "name": "I-Shift ATO3512F R + ASO-ULC (12+2 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh_2021/transmission/ato3512f_r_aso.sii"
+    }
+  ],
+  "volvo.fh_2024": [
+    {
+      "name": "Allison 4500 (6 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh_2024/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4500 R (6 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh_2024/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "I-Shift AT2812G (12 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh_2024/transmission/at2812g.sii"
+    },
+    {
+      "name": "I-Shift AT2812G R (12 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh_2024/transmission/at2812g_r.sii"
+    },
+    {
+      "name": "I-Shift ATO3812G (12 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh_2024/transmission/ato3812g.sii"
+    },
+    {
+      "name": "I-Shift ATO3812G R (12 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh_2024/transmission/ato3812g_r.sii"
+    },
+    {
+      "name": "I-Shift ATO3812G + ASO-ULC (12+2 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh_2024/transmission/ato3812g_aso.sii"
+    },
+    {
+      "name": "I-Shift ATO3812G R + ASO-ULC (12+2 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh_2024/transmission/ato3812g_r_aso.sii"
+    }
+  ],
+  "volvo.fh16": [
+    {
+      "name": "Allison 4500 (6 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh16/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4500 R (6 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh16/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "I-Shift AT2812D (12 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh16/transmission/12_speed.sii"
+    },
+    {
+      "name": "I-Shift ATO3512D (12 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh16/transmission/12_speed_over.sii"
+    },
+    {
+      "name": "I-Shift AT2812D R (12 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh16/transmission/12_speed_ret.sii"
+    },
+    {
+      "name": "I-Shift ATO3512D R (12 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh16/transmission/12_speed_ret_over.sii"
+    },
+    {
+      "name": "I-Shift ATO3512F + ASO-ULC (12+2 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh16/transmission/ato3512f_aso.sii"
+    },
+    {
+      "name": "I-Shift ATO3512F R + ASO-ULC (12+2 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh16/transmission/ato3512f_r_aso.sii"
+    }
+  ],
+  "volvo.fh16_2012": [
+    {
+      "name": "Allison 4500 (6 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh16_2012/transmission/allison.sii"
+    },
+    {
+      "name": "Allison 4500 R (6 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh16_2012/transmission/allison_retarder.sii"
+    },
+    {
+      "name": "I-Shift AT2812D (12 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh16_2012/transmission/12_speed.sii"
+    },
+    {
+      "name": "I-Shift ATO3512D (12 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh16_2012/transmission/12_speed_over.sii"
+    },
+    {
+      "name": "I-Shift AT2812D R (12 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh16_2012/transmission/12_speed_ret.sii"
+    },
+    {
+      "name": "I-Shift ATO3512D R (12 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh16_2012/transmission/12_speed_ret_over.sii"
+    },
+    {
+      "name": "I-Shift ATO3512F + ASO-ULC (12 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh16_2012/transmission/ato3512f_aso.sii"
+    },
+    {
+      "name": "I-Shift ATO3512F R + ASO-ULC (12 Gear)",
+      "path": "/def/vehicle/truck/volvo.fh16_2012/transmission/ato3512f_r_aso.sii"
+    }
+  ],
+  "skoda.superb": [
+    {
+      "name": "Manual 6-speed",
+      "path": "/def/vehicle/truck/skoda.superb/transmission/6_speed.sii"
+    }
+  ],
+  "t16shd": [
+    {
+      "name": "MB GO 230-6 R",
+      "path": "/def/vehicle/truck/t16shd/transmission/g230_6_r.sii"
+    },
+    {
+      "name": "MB GO 250-8 PowerShift R",
+      "path": "/def/vehicle/truck/t16shd/transmission/g250_8_r.sii"
+    },
+    {
+      "name": "MB GO 281-12 PowerShift R",
+      "path": "/def/vehicle/truck/t16shd/transmission/g281_12_r.sii"
+    }
+  ]
+}

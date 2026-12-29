@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="script-src 'self' data: gap: https: 'unsafe-inline';" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-straight/css/uicons-regular-straight.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-brands/css/uicons-brands.css'>
+    <script src="../js/saves.js"></script>
+    <script src="../js/buttons.js"></script>
+    <script src="../js/customCargo.js"></script>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/almHybrid.css">
+    <title>Bundle Studio | Свои грузы</title>
+</head>
+<body>
+<div class="topbar" id="titlebar">
+    <div class="titleContainer">
+        <img src="../../src/icon.png" alt="Logo">
+        <span class="Title">Bundle Studio — Свои грузы и Погрузка на 1–3 прицепа</span>
+    </div>
+    <div class="windowActions">
+        <a class="Minimize" title="Свернуть" onclick="MinimizeApp()"><i class="fi fi-rs-window-minimize"></i></a>
+        <a class="Maximize" title="Развернуть" onclick="MaximizeApp()"><i class="fi fi-rs-window-restore"></i></a>
+        <a class="close" title="Закрыть" onclick="CloseApp()"><i class="fi fi-rs-cross"></i></a>
+    </div>
+</div>
+
+<div class="sidebar">
+    <hr class="hr-text" data-content="Главное меню">
+    <a class="pageLink" href="./home.html"><i class="fi fi-rs-house-chimney"></i> Главная (Home)</a>
+
+    <hr class="hr-text" data-content="Прицепы и Моды">
+    <a class="pageLink" href="./trailerDecoder.html"><i class="fi fi-rs-trailer"></i> 3 Прицепа <span class="hybrid-badge">DECODER</span></a>
+    <a class="pageLink" href="./trailerBuilder.html"><i class="fi fi-rs-settings-sliders"></i> Конструктор сцепок</a>
+    <a class="pageLink activeLink" href="./customCargo.html"><i class="fi fi-rs-box-open-full"></i> Свои грузы <span class="alm-badge">CARGO</span></a>
+    <a class="pageLink" href="./almHub.html"><i class="fi fi-rs-sparkles"></i> Project: ALM <span class="alm-badge">HUB</span></a>
+
+    <hr class="hr-text" data-content="Сохранение">
+    <a class="pageLink" href="./tools.html"><i class="fi fi-rs-tools"></i> Save Tool</a>
+
+    <hr class="hr-text" data-content="Система">
+    <a class="pageLink" href="./settings.html"><i class="fi fi-rs-settings"></i> Настройки</a>
+
+    <div class="sidebar-truck-footer">
+        <div class="sidebar-truck-footer-title"><i class="fi fi-rs-truck-side"></i> Bundle Studio</div>
+        <div class="sidebar-truck-footer-sub">ETS2 & ATS Modding Suite<br>Свои прицепы и свои грузы</div>
+    </div>
+</div>
+
+<div class="main">
+    <div class="hybrid-page-wrap">
+        <!-- 1. Save & Trailer Chain Target -->
+        <div class="hybrid-card">
+            <div class="hybrid-header-row">
+                <div>
+                    <div class="hybrid-title"><i class="fi fi-rs-folder-open"></i> Выбор сохранения и целевой сцепки прицепов</div>
+                    <div class="hybrid-subtitle">Выберите профиль и сцепку, на которую нужно погрузить свой груз (на 1, 2 или сразу все 3 прицепа)</div>
+                </div>
+                <button class="h-btn" id="selectFileBtn" type="button"><i class="fi fi-rs-file"></i> Свой game.sii</button>
+            </div>
+            <div class="hybrid-toolbar">
+                <select id="profileSelect" class="h-select" style="min-width:190px;"><option value="">Выберите профиль...</option></select>
+                <select id="saveSelect" class="h-select" style="min-width:190px;"><option value="">Выберите сохранение...</option></select>
+                <button class="h-btn" onclick="refreshSaves(); setTimeout(refreshCargoChains, 400);"><i class="fi fi-rs-refresh"></i></button>
+                <select id="cargoTargetChainSelect" class="h-select" style="flex:1; min-width:240px;">
+                    <option value="">Активная сцепка игрока...</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="three-grid" style="grid-template-columns: repeat(auto-fit, minmax(390px, 1fr));">
+            <!-- 2. Создание / Загрузка СВОЕГО груза -->
+            <div class="hybrid-card">
+                <div class="hybrid-header-row">
+                    <div class="hybrid-title"><i class="fi fi-rs-plus"></i> Добавить свой груз в библиотеку</div>
+                    <button class="h-btn h-btn-primary h-btn-sm" onclick="importCargoTxtFiles()"><i class="fi fi-rs-upload"></i> Залить .TXT / .SII</button>
+                </div>
+
+                <div id="cargoDropZone" onclick="importCargoTxtFiles()" style="border:2px dashed rgba(231,138,78,0.45); border-radius:11px; padding:11px; text-align:center; background:rgba(231,138,78,0.06); margin-bottom:12px; cursor:pointer;">
+                    <span style="font-size:12.5px; font-weight:700; color:#E78A4E;"><i class="fi fi-rs-cloud-upload"></i> Перетащите .TXT файл груза (или прицепа с грузом) сюда</span>
+                </div>
+
+                <div class="h-tabs" style="margin-bottom:10px;">
+                    <button class="h-tab active" onclick="switchCargoAddMode('form', this)">Конструктор по полям</button>
+                    <button class="h-tab" onclick="switchCargoAddMode('raw', this)">Вставить SII-код груза</button>
+                </div>
+
+                <div id="cargoAddFormPane">
+                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:8px;">
+                        <input id="newCargoName" class="h-input" placeholder="Название (напр. Моя Яхта / Трубы)">
+                        <input id="newCargoMass" type="number" class="h-input" placeholder="Вес в кг (0 = невесомый)" value="0">
+                    </div>
+                    <input id="newCargoPath" class="h-input" style="width:100%; margin-bottom:8px; font-family:'Cascadia Code',Consolas,monospace; font-size:12px;" placeholder="/def/vehicle/cargo/yacht/accessory_yacht.sii">
+
+                    <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:8px; margin-bottom:8px;">
+                        <div>
+                            <div class="hybrid-subtitle" style="font-size:11px; margin-bottom:3px;">Погрузка (loading):</div>
+                            <select id="newCargoLoading" class="h-select" style="width:100%;">
+                                <option value="area">area (Платформа)</option>
+                                <option value="custom">custom (Спецгруз)</option>
+                                <option value="cylinders">cylinders (Трубы/Брёвна)</option>
+                                <option value="area_cont_20ft">area_cont_20ft</option>
+                                <option value="area_cont_40ft">area_cont_40ft</option>
+                                <option value="bulk">bulk (Насыпной)</option>
+                                <option value="auxiliary_only">auxiliary_only</option>
+                            </select>
+                        </div>
+                        <div>
+                            <div class="hybrid-subtitle" style="font-size:11px; margin-bottom:3px;">Крепление (lashing):</div>
+                            <select id="newCargoLashing" class="h-select" style="width:100%;">
+                                <option value="none">none (Без ремней)</option>
+                                <option value="top_over">top_over (Перекидное)</option>
+                                <option value="direct">direct (Прямое)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <div class="hybrid-subtitle" style="font-size:11px; margin-bottom:3px;">Тип ремней (gear):</div>
+                            <select id="newCargoGear" class="h-select" style="width:100%;">
+                                <option value="none">none</option>
+                                <option value="strap">strap (Ремни)</option>
+                                <option value="chain">chain (Цепи)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px;">
+                        <input id="newCargoCount" type="number" class="h-input" placeholder="Кол-во моделей (1-20)" value="1">
+                        <input id="newCargoDims" class="h-input" placeholder="Габариты (x, y, z)" value="(&3c23d70a, &3c23d70a, &3c23d70a)">
+                    </div>
+
+                    <button class="h-btn h-btn-primary" style="width:100%; justify-content:center;" onclick="saveNewCustomCargoFromForm()">
+                        <i class="fi fi-rs-disk"></i> Сохранить в «Мои грузы»
+                    </button>
+                </div>
+
+                <div id="cargoAddRawPane" style="display:none;">
+                    <input id="rawCargoName" class="h-input" style="width:100%; margin-bottom:8px;" placeholder="Название для сохранения (напр. Кастомный трактор)...">
+                    <textarea id="rawCargoSiiBox" class="h-textarea" rows="8" placeholder="vehicle_cargo_accessory : _nameless.xxx {&#10; cargo_data: cargo.mondeos&#10; ...&#10; data_path: &quot;/def/vehicle/cargo/...&quot;&#10;}"></textarea>
+                    <button class="h-btn h-btn-primary" style="width:100%; justify-content:center; margin-top:8px;" onclick="saveNewCustomCargoFromRaw()">
+                        <i class="fi fi-rs-disk"></i> Извлечь и сохранить в «Мои грузы»
+                    </button>
+                </div>
+            </div>
+
+            <!-- 3. Погрузка выбранного груза на 1–3 прицепа -->
+            <div class="hybrid-card">
+                <div class="hybrid-title" style="margin-bottom:8px;"><i class="fi fi-rs-truck-loading"></i> Погрузка на сцепку (1, 2 или все 3 прицепа)</div>
+                <div class="hybrid-subtitle" style="margin-bottom:12px;">
+                    Выберите свой груз или любой из 300+ визуальных грузов SCS ниже, укажите звено и нажмите «Погрузить»:
+                </div>
+
+                <div class="unit-section" style="margin-bottom:10px;">
+                    <div class="unit-section-title">
+                        <span>Выбранный груз</span>
+                        <span id="selectedCargoBadge" class="alm-badge">Не выбран</span>
+                    </div>
+                    <div id="selectedCargoTitle" style="font-size:14.5px; font-weight:800; margin-bottom:3px;">Выберите груз из списка ниже</div>
+                    <div id="selectedCargoPath" class="part-path">—</div>
+                </div>
+
+                <div style="display:grid; grid-template-columns:1.3fr 0.8fr 0.8fr; gap:8px; margin-bottom:12px;">
+                    <div>
+                        <div class="hybrid-subtitle" style="font-size:11px; margin-bottom:3px;">Куда погрузить:</div>
+                        <select id="applyCargoTargetSlot" class="h-select" style="width:100%;">
+                            <option value="all">На ВСЕ прицепы сцепки (1–3)</option>
+                            <option value="1">Только Прицеп №1 (Ведущий)</option>
+                            <option value="2">Только Прицеп №2 (Средний)</option>
+                            <option value="3">Только Прицеп №3 (Задний)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <div class="hybrid-subtitle" style="font-size:11px; margin-bottom:3px;">Кол-во единиц:</div>
+                        <input id="applyCargoUnits" type="number" class="h-input" style="width:100%;" value="1" min="1" max="50">
+                    </div>
+                    <div>
+                        <div class="hybrid-subtitle" style="font-size:11px; margin-bottom:3px;">Масса в игре (кг):</div>
+                        <input id="applyCargoMass" type="number" class="h-input" style="width:100%;" value="0" min="0">
+                    </div>
+                </div>
+
+                <div class="hybrid-toolbar">
+                    <button class="h-btn h-btn-primary" style="flex:1; justify-content:center;" onclick="applySelectedCargoNow()">
+                        <i class="fi fi-rs-box-open-full"></i> Погрузить на прицеп(ы)
+                    </button>
+                    <button class="h-btn h-btn-danger" onclick="removeCargoNow()">
+                        <i class="fi fi-rs-trash"></i> Снять груз
+                    </button>
+                </div>
+
+                <textarea id="cargoSiiPreview" class="h-textarea" rows="6" readonly style="margin-top:10px; font-size:11px;" placeholder="Предпросмотр генерируемого блока vehicle_cargo_accessory..."></textarea>
+            </div>
+        </div>
+
+        <!-- 4. Библиотека Мои грузы + База SCS -->
+        <div class="hybrid-card">
+            <div class="hybrid-header-row">
+                <div class="h-tabs" id="cargoCatalogTabs" style="margin-bottom:0;">
+                    <button class="h-tab active" onclick="setCargoFilterTab('custom', this)">★ Мои грузы (<span id="customCargoCount">0</span>)</button>
+                    <button class="h-tab" onclick="setCargoFilterTab('all', this)">Все грузы: Мои + База SCS (<span id="allCargoCount">0</span>)</button>
+                </div>
+                <input id="cargoSearchInput" class="h-input" style="min-width:260px;" placeholder="Поиск груза по названию или data_path..." oninput="renderCargoCatalogList()">
+            </div>
+
+            <div id="cargoCatalogGrid" style="max-height:410px; overflow-y:auto; margin-top:10px;"></div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

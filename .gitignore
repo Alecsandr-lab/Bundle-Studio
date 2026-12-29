@@ -1,0 +1,9 @@
+node_modules/
+dist/
+out/
+*.log
+*.bak
+*.alm_bak
+alm_backups/
+.DS_Store
+Thumbs.db

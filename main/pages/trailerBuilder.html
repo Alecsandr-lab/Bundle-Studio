@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<meta http-equiv="Content-Security-Policy" content="script-src 'self' data: gap: https: 'unsafe-inline';" />
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-straight/css/uicons-regular-straight.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-brands/css/uicons-brands.css'>
+    <script src="../js/saves.js"></script>
+    <script src="../js/buttons.js"></script>
+    <script src="../js/trailerBuilder.js"></script>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/TrailerBuilder.css">
+    <link rel="stylesheet" href="../css/almHybrid.css">
+    <title>Bundle Studio | Конструктор сцепок</title>
+</head>
+<div class="topbar" id="titlebar">
+    <div class="titleContainer">
+        <img src="../../src/icon.png">
+        <span class="Title">Bundle Studio — Конструктор сцепок</span>
+    </div>
+    <div class="windowActions">
+        <a class="Minimize" title="Minimize" alt="Minimize" onclick="MinimizeApp()"><i class="fi fi-rs-window-minimize"></i></a>
+        <a class="Maximize" title="Maximize" alt="Maximize" onclick="MaximizeApp()"><i class="fi fi-rs-window-restore"></i></a>
+        <a class="close" alt="Close" title="Close" onclick="CloseApp()"><i class="fi fi-rs-cross"></i></a>
+    </div>
+</div>
+<div class="sidebar">
+    <hr class="hr-text" data-content="Главное меню">
+    <a class="pageLink" href="./home.html"><i class="fi fi-rs-house-chimney"></i> Главная (Home)</a>
+
+    <hr class="hr-text" data-content="Прицепы и Моды">
+    <a class="pageLink" href="./trailerDecoder.html"><i class="fi fi-rs-trailer"></i> 3 Прицепа <span class="hybrid-badge">DECODER</span></a>
+    <a class="pageLink activeLink" href="./trailerBuilder.html"><i class="fi fi-rs-settings-sliders"></i> Конструктор сцепок</a>
+    <a class="pageLink" href="./customCargo.html"><i class="fi fi-rs-box-open-full"></i> Свои грузы <span class="alm-badge">CARGO</span></a>
+    <a class="pageLink" href="./almHub.html"><i class="fi fi-rs-sparkles"></i> Project: ALM <span class="alm-badge">HUB</span></a>
+
+    <hr class="hr-text" data-content="Сохранение">
+    <a class="pageLink" href="./tools.html"><i class="fi fi-rs-tools"></i> Save Tool</a>
+
+    <hr class="hr-text" data-content="Система">
+    <a class="pageLink" href="./settings.html"><i class="fi fi-rs-settings"></i> Настройки</a>
+
+    <div class="sidebar-truck-footer">
+        <div class="sidebar-truck-footer-title"><i class="fi fi-rs-truck-side"></i> Bundle Studio</div>
+        <div class="sidebar-truck-footer-sub">ETS2 & ATS Modding Suite<br>Полная поддержка 3 прицепов</div>
+    </div>
+</div>
+<div class="main">
+    <div class="top-section">
+        <div class="title">
+            <i class="fi fi-rs-file"></i> File
+        </div>
+        <!-- <button id="selectFileBtn" type="button">Choose file</button> <input type="text" id="selectedFile" readonly placeholder="No file chosen"> -->
+          
+       <div class="saveSelectContainer">
+          <div class="saveSelect">
+              <span>Profile</span>
+              <select id="profileSelect" onchange="loadProfile()">
+                  <option value="" disabled selected>Select Profile</option>
+              </select>
+          </div>
+
+          <div class="saveSelect">
+              <span>Save</span>
+              <select id="saveSelect" onchange="loadSave()">
+                  <option value="" disabled selected>Select Save</option>
+              </select>
+          </div>
+
+          <div class="refresh">
+              <button id="refreshSaves" onclick="refreshSaves()"><i class="fi fi-rs-refresh"></i></button>
+          </div>
+
+       </div>
+
+    </div>
+
+    <div class="lower-section">
+        <div class="title">
+            <i class="fi fi-rs-trailer"></i> Trailer Builder
+        </div>
+        <div class="trailer-builder-layout">
+            <div class="trailer-builder-panel">
+                <div class="panel-heading">Select Trailer Type:</div>
+                <div class="trailer-type-group" role="radiogroup" aria-label="Trailer type">
+                    <label class="trailer-type-option active">
+                        <input type="radio" id="Double" name="trailerType" value="double" checked>
+                        <span>B-Double Trailer</span>
+                    </label>
+
+                    <label class="trailer-type-option">
+                        <input type="radio" name="trailerType" value="double-htc">
+                        <span>Double HTC Trailer</span>
+                         <!-- <span>Coming Soon</span> -->
+                    </label>
+
+                    <label class="trailer-type-option">
+                        <input type="radio" id="Triple" name="trailerType" value="triple">
+                        <span>Triple Trailer</span>
+                    </label>
+
+                    <label class="trailer-type-option">
+                        <input type="radio" id="FreeTriple" name="trailerType" value="free-triple">
+                        <span>Free 3-Trailer (Любые 3)</span>
+                    </label>
+
+                    <div class="trailer-preview-control-row">
+                        <label class="trailer-preview-control-label" for="trailerPreviewColor">Trailer Colour</label>
+                        <input id="trailerPreviewColor" class="trailer-preview-color-input" type="color" value="#E78A4E">
+                    </div>
+                </div>
+            </div>
+
+            <div class="trailer-preview-panel">
+                <div class="trailer-preview-box" id="trailerPreviewRow">
+                </div>
+
+                <div class="trailer-selection-row">
+                    <div class="trailer-dropdowns" id="trailerDropdowns">
+                        <select id="trailerSlot1" class="trailer-dropdown-select">
+                            <option value="" selected disabled>Select option</option>
+                        </select>
+
+                        <select id="trailerSlot2" class="trailer-dropdown-select">
+                            <option value="" selected disabled>Select option</option>
+                        </select>
+
+                        <select id="trailerSlot3" class="trailer-dropdown-select">
+                            <option value="" selected disabled>Select option</option>
+                        </select>
+                    </div>
+                    <button id="randomizeTrailerBtn" class="trailer-randomize-button" type="button" title="Randomize trailer" aria-label="Randomize trailer">
+                        <i class="fi fi-rs-dice"></i>
+                    </button>
+                </div>
+
+                <div class="trailer-actions" style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
+                    <button id="generateTrailerBtn" type="button" onclick="GenerateTrailer()">Generate and import trailer</button>
+                    <button class="h-btn h-btn-amber" id="uploadCustomTxtInBuilderBtn" type="button"><i class="fi fi-rs-upload"></i> + Залить свой .TXT прицеп</button>
+                    <button class="h-btn" type="button" onclick="window.location.href='./customCargo.html'"><i class="fi fi-rs-box-open-full"></i> Свои грузы</button>
+                    <button class="h-btn" type="button" onclick="window.location.href='./trailerDecoder.html'">Открыть полную расшифровку 3 прицепов ➔</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</html>
+

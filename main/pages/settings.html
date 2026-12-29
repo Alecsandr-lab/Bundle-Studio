@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<meta http-equiv="Content-Security-Policy" content="script-src 'self' data: gap: https: 'unsafe-inline';" />
+<html lang="en">
+    <span class="WIP">Work In Progress</span>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-straight/css/uicons-regular-straight.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-brands/css/uicons-brands.css'>
+    <script src="../js/buttons.js"></script>
+    <script src="../js/settings.js"></script>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/settings.css">
+    <link rel="stylesheet" href="../css/almHybrid.css">
+    <title>Bundle Studio | Настройки</title>
+</head>
+<div class="topbar" id="titlebar">
+    <div class="titleContainer">
+        <img src="../../src/icon.png">
+        <span class="Title">Bundle Studio — Настройки</span>
+    </div>
+    <div class="windowActions">
+       <a class="Minimize" title="Minimize" alt="Minimize" onclick="MinimizeApp()"><i class="fi fi-rs-window-minimize"></i></a>
+       <a class="Maximize" title="Maximize" alt="Maximize" onclick="MaximizeApp()"><i class="fi fi-rs-window-restore"></i></a>
+       <a class="close" alt="Close" title="Close" onclick="CloseApp()"><i class="fi fi-rs-cross"></i></a>
+    </div>
+</div>
+<div class="sidebar">
+    <hr class="hr-text" data-content="Главное меню">
+    <a class="pageLink" href="./home.html"><i class="fi fi-rs-house-chimney"></i> Главная (Home)</a>
+
+    <hr class="hr-text" data-content="Прицепы и Моды">
+    <a class="pageLink" href="./trailerDecoder.html"><i class="fi fi-rs-trailer"></i> 3 Прицепа <span class="hybrid-badge">DECODER</span></a>
+    <a class="pageLink" href="./trailerBuilder.html"><i class="fi fi-rs-settings-sliders"></i> Конструктор сцепок</a>
+    <a class="pageLink" href="./customCargo.html"><i class="fi fi-rs-box-open-full"></i> Свои грузы <span class="alm-badge">CARGO</span></a>
+    <a class="pageLink" href="./almHub.html"><i class="fi fi-rs-sparkles"></i> Project: ALM <span class="alm-badge">HUB</span></a>
+
+    <hr class="hr-text" data-content="Сохранение">
+    <a class="pageLink" href="./tools.html"><i class="fi fi-rs-tools"></i> Save Tool</a>
+
+    <hr class="hr-text" data-content="Система">
+    <a class="pageLink activeLink" href="./settings.html"><i class="fi fi-rs-settings"></i> Настройки</a>
+
+    <div class="sidebar-truck-footer">
+        <div class="sidebar-truck-footer-title"><i class="fi fi-rs-truck-side"></i> Bundle Studio</div>
+        <div class="sidebar-truck-footer-sub">ETS2 & ATS Modding Suite<br>Полная поддержка 3 прицепов</div>
+    </div>
+</div>
+<div class="main">
+    
+
+    <div class="settings-container">
+        <div class="setting-side">
+             <div class="title">
+              <i class="fi fi-rs-octagon-exclamation"></i> Important
+             </div>
+             <button class="delete" onclick="Uninstall()">Uninstall App</button>
+             <button class="setting-Button" onclick="external('https://www.nightstruckstyling.com/privacy')">Privacy Policy</button>
+             <button class="setting-Button" onclick="external('https://www.nightstruckstyling.com/terms')">Terms of Service</button>
+
+             <div class="credits">
+                <b>Bundle Studio v1.0.0</b>
+                <hr>
+                <span>ETS2 & ATS 3-Trailer Decoder, Local Mods & Save Suite</span>
+             </div>
+        </div>
+
+        <div class="setting-side">
+            <div class="title">
+               <i class="fi fi-rs-customize-edit"></i> Preferences
+            </div>
+<!-- 
+            <div class="christmas-button">
+                <button class="cb" onclick="ToggleSnow()">Toggle Snow Effect</button>
+            </div> -->
+
+             <div class="toggle-container">
+                <div class="left-section">
+                    <h1 class="toggle-title">Toggle Discord RPC</h1>
+                    <span class="toggle-description">This will enable Discord Activity for the app.</span>
+                </div>
+                <div class="right-section">
+                    <label class="switch">
+                        <input type="checkbox" id="rpcToggle" onchange="ToggleRPC()">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+             </div>
+<!-- 
+            <div class="toggle-container">
+                <div class="left-section">
+                    <h1 class="toggle-title">Toggle Manual File Paths</h1>
+                     <div class="toggle-description">Ability to manually select a log_spawning file</div>
+                </div>
+                <div class="right-section">
+                    <label class="switch">
+                        <input type="checkbox" id="manualFilePathToggle" onchange="TMFP()">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+            </div> -->
+
+            <div class="toggle-container">
+                <div class="left-section">
+                    <h1 class="toggle-title">Toggle Quick Teleport</h1>
+                     <div class="toggle-description">Quicker method of teleporting via ALT+F12</div>
+                </div>
+                <div class="right-section">
+                    <label class="switch">
+                        <input type="checkbox" id="quickTeleportToggle" onchange="TQTP()">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+            </div>
+
+             <div class="toggle-container">
+                <div class="left-section">
+                    <h1 class="toggle-title">Toggle Notifications</h1>
+                     <div class="toggle-description">Toggle between toast and dialog notifications.</div>
+                </div>
+                <div class="right-section">
+                    <label class="switch">
+                        <input type="checkbox" id="notificationToggle" onchange="ToggleNotifications()">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="button-container">
+                 <div class="left-section">
+                    <h1 class="toggle-title">Game Profile Paths</h1>
+                     <div class="toggle-description">Ability to set custom profile paths</div>
+                </div>
+                <div class="right-section">
+                     <button class="setting-Button open-path-modal" id="openProfilePathModal">Set Profile Paths</button>
+                </div>
+            </div>
+
+
+    <div class="theme-selection">
+    <hr class="hr-text" data-content="Theme Selection">
+   <div class="theme-buttons">
+    <button data-theme="dark" class="theme-btn dark-theme" title="Dark"><span>Dark</span></button>
+    <button data-theme="light" class="theme-btn light-theme" title="Light"><span>Light</span></button>
+    <button data-theme="midnight" class="theme-btn midnight-theme" title="Midnight"><span>Midnight</span></button>
+    <button data-theme="purple" class="theme-btn purple-theme" title="Purple"><span>Purple</span></button>
+    <button data-theme="forest" class="theme-btn forest-theme" title="Forest"><span>Forest</span></button>
+    <button data-theme="frost" class="theme-btn frost-theme" title="Frost"><span>Frost</span></button>
+    <button data-theme="lava" class="theme-btn lava-theme" title="Lava"><span>Lava</span></button>
+    <button data-theme="custom" class="theme-btn custom-theme" title="Custom"><span>Custom</span></button>
+</div>
+
+<div id="colorModal" class="color-modal">
+
+    <div class="color-modal-content">
+
+        <h3>Custom Theme Color</h3>
+
+        <div class="color-main-layout">
+
+            <div class="left-panel">
+
+                <div class="color-wheel-wrapper">
+                    <div id="colorWheel" class="color-wheel">
+                        <div id="wheelCursor" class="wheel-cursor"></div>
+                    </div>
+                    <div id="colorPreview" class="color-preview"></div>
+                </div>
+
+                <input type="color" id="customColorPicker" hidden>
+
+                <div class="color-controls">
+                    <div class="manual-input-row">
+                        <input 
+                            type="text" 
+                            id="manualHexInput" 
+                            placeholder="#3498db" 
+                            maxlength="7"
+                            autocomplete="off"
+                        >
+                        <button id="applyHexBtn">Apply</button>
+                        <button id="saveColorBtn">Save</button>
+                        <button id="loadColorBtn">Load</button>
+                    </div>
+                </div>
+
+                <button id="closeColorModal">Close</button>
+
+            </div>
+
+            <div class="brightness-container">
+                <input 
+                    type="range" 
+                    id="brightnessSlider" 
+                    min="0" 
+                    max="100" 
+                    value="50"
+                    orient="vertical"
+                >
+            </div>
+
+            <div class="preset-container">
+                <span class="preset-title">Presets</span>
+
+                <div class="preset-slot" data-slot="0"></div>
+                <div class="preset-slot" data-slot="1"></div>
+                <div class="preset-slot" data-slot="2"></div>
+                <div class="preset-slot" data-slot="3"></div>
+                <div class="preset-slot" data-slot="4"></div>
+                <div class="preset-slot" data-slot="5"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div id="profilePathModal" class="profile-path-modal">
+    <div class="profile-path-modal-content">
+        <div class="profile-path-modal-header">
+            <h3>Game Profile Paths</h3>
+            <button id="closeProfilePathModal" class="profile-path-close">Close</button>
+        </div>
+
+        <div class="profile-path-switcher">
+            <button type="button" class="profile-path-tab active" data-profile-game="ets2" id="ets2ProfileTab">ETS2</button>
+            <button type="button" class="profile-path-tab" data-profile-game="ats" id="atsProfileTab">ATS</button>
+        </div>
+
+        <div class="profile-path-body">
+            <div class="path-setting-header">
+                <h1 class="toggle-title" id="profilePathTitle">ETS2 Profile Path</h1>
+                <div class="toggle-description" id="profilePathDescription">Set a custom path for Euro Truck Simulator 2 profiles.</div>
+            </div>
+
+            <input type="text" id="profilePathInput" class="path-input" placeholder="Default: Documents\\Euro Truck Simulator 2\\profiles">
+
+            <div class="path-button-row">
+                <button class="setting-Button path-button" id="profilePathBrowse">Browse</button>
+                <button class="setting-Button path-button" id="profilePathSave">Save</button>
+                <button class="setting-Button path-button" id="profilePathReset">Reset to Default</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+        </div>
+    </div>
+
+</div>
+</html>
+
+<style>
+    .christmas-button {
+        margin-top: 10px;
+        margin-bottom: -10px;
+}
+
+.cb{
+    width: calc(100% - 20px);
+    padding: 10px;
+    background: linear-gradient(135deg,#165b33 10%, #c41e3a 40%, #0066ff 100%);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+</style>

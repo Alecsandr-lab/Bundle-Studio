@@ -1,0 +1,15 @@
+trailer_def : _nameless.246.d3f6.4ca8 {
+ trailer: ""
+ gross_trailer_weight_limit: 45000
+ chassis_mass: 10790
+ body_mass: 0
+ axles: 3
+ volume: 137
+ body_type: curtainside
+ chain_type: single
+ country_validity: 0
+ mass_ratio: 1
+ mass_ratio[0]: &3f2b851f
+ length: &41b5999a
+ source_name: "trailer_def.scs.box.double_3_1.curtain"
+}

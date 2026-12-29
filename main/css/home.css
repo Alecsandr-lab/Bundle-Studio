@@ -1,0 +1,360 @@
+/* ============================================================================
+   Bundle Studio — Hero Truck Home Dashboard (#141617 / #D4BE98 / #E78A4E)
+   ============================================================================ */
+
+.home-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 24px;
+}
+
+.truck-hero {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  min-height: 305px;
+  border: 1px solid rgba(231, 138, 78, 0.35);
+  box-shadow:
+    0 18px 45px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(212, 190, 152, 0.14);
+  display: flex;
+  align-items: stretch;
+  background-color: #141617;
+}
+
+.truck-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('../../src/hero-truck.jpg');
+  background-size: cover;
+  background-position: 68% 46%;
+  filter: sepia(0.18) contrast(1.04);
+  transform: scale(1.01);
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.truck-hero:hover .truck-hero-bg {
+  transform: scale(1.035);
+}
+
+.truck-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(95deg,
+      rgba(20, 22, 23, 0.97) 0%,
+      rgba(20, 22, 23, 0.88) 40%,
+      rgba(20, 22, 23, 0.36) 70%,
+      rgba(20, 22, 23, 0.58) 100%),
+    linear-gradient(0deg, rgba(20, 22, 23, 0.9) 0%, transparent 45%);
+}
+
+.truck-hero-led-strip {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #E78A4E, #D4BE98 55%, #E78A4E);
+  box-shadow: 0 0 16px rgba(231, 138, 78, 0.72);
+  border-radius: 999px;
+}
+
+.truck-hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 26px 28px;
+  max-width: 620px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.hero-kicker-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: rgba(231, 138, 78, 0.18);
+  border: 1px solid rgba(231, 138, 78, 0.48);
+  color: #E78A4E;
+  backdrop-filter: blur(8px);
+}
+
+.hero-pill.blue {
+  background: rgba(212, 190, 152, 0.14);
+  border-color: rgba(212, 190, 152, 0.38);
+  color: #D4BE98;
+}
+
+.hero-headline {
+  margin: 8px 0 6px 0;
+  font-size: 29px;
+  line-height: 1.15;
+  font-weight: 800;
+  color: #D4BE98;
+  letter-spacing: -0.02em;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.7);
+}
+
+.hero-headline span {
+  background: linear-gradient(90deg, #E78A4E, #D4BE98);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-desc {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: rgba(212, 190, 152, 0.85);
+  max-width: 530px;
+}
+
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.hero-btn-main {
+  padding: 10px 18px;
+  font-size: 13.5px;
+  border-radius: 11px;
+}
+
+.home-save-bar {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 14px 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  box-shadow: var(--card-shadow);
+}
+
+.home-save-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.home-telemetry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.telemetry-tile {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 13px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  box-shadow: var(--card-shadow);
+  transition: transform 0.16s ease, border-color 0.16s ease;
+}
+
+.telemetry-tile:hover {
+  transform: translateY(-2px);
+  border-color: rgba(231, 138, 78, 0.45);
+}
+
+.telemetry-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 11px;
+  background: rgba(231, 138, 78, 0.15);
+  border: 1px solid rgba(231, 138, 78, 0.36);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  color: #E78A4E;
+  flex-shrink: 0;
+}
+
+.telemetry-icon.amber {
+  background: rgba(212, 190, 152, 0.14);
+  border-color: rgba(212, 190, 152, 0.35);
+  color: #D4BE98;
+}
+
+.telemetry-meta-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+}
+
+.telemetry-meta-value {
+  font-size: 15.5px;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-top: 2px;
+}
+
+/* Bento Grid Quick Launchpad */
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 14px;
+}
+
+.bento-card {
+  grid-column: span 4;
+  background: linear-gradient(165deg, var(--bg-secondary), rgba(20, 22, 23, 0.92));
+  border: 1px solid var(--border-subtle);
+  border-radius: 15px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  text-decoration: none;
+  color: var(--text-primary);
+  box-shadow: var(--card-shadow);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.bento-card.wide {
+  grid-column: span 6;
+}
+
+.bento-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #E78A4E, transparent);
+  opacity: 0.8;
+}
+
+.bento-card.amber-accent::before {
+  background: linear-gradient(90deg, #D4BE98, transparent);
+}
+
+.bento-card:hover {
+  transform: translateY(-3px);
+  border-color: #E78A4E;
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.5);
+}
+
+.bento-card.amber-accent:hover {
+  border-color: #D4BE98;
+}
+
+.bento-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.bento-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #E78A4E;
+}
+
+.bento-card.amber-accent .bento-icon {
+  color: #D4BE98;
+}
+
+.bento-title {
+  font-size: 16px;
+  font-weight: 800;
+  margin: 8px 0 4px 0;
+  color: var(--text-primary);
+}
+
+.bento-desc {
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.bento-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 700;
+  color: #E78A4E;
+  padding-top: 8px;
+  border-top: 1px solid rgba(212, 190, 152, 0.1);
+}
+
+.bento-card.amber-accent .bento-footer {
+  color: #D4BE98;
+}
+
+.mini-roadtrain {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 8px;
+}
+
+.mini-rt-unit {
+  padding: 4px 9px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  background: var(--bg-primary);
+  border: 1px solid rgba(231, 138, 78, 0.36);
+  color: var(--text-primary);
+}
+
+.mini-rt-unit.dolly {
+  border-color: rgba(212, 190, 152, 0.45);
+  color: #D4BE98;
+}
+
+@media only screen and (max-width: 1020px) {
+  .bento-card, .bento-card.wide {
+    grid-column: span 6;
+  }
+}
+
+@media only screen and (max-width: 760px) {
+  .bento-card, .bento-card.wide {
+    grid-column: span 12;
+  }
+}

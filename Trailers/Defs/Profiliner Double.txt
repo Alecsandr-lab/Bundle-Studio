@@ -1,0 +1,15 @@
+trailer_def : _nameless.248.01cf.17c8 {
+ trailer: ""
+ gross_trailer_weight_limit: 55000
+ chassis_mass: 11090
+ body_mass: 0
+ axles: 3
+ volume: 137
+ body_type: curtainside
+ chain_type: single
+ country_validity: 0
+ mass_ratio: 1
+ mass_ratio[0]: &3f2b851f
+ length: &41b5999a
+ source_name: "trailer_def.krone.profiliner.double_3_2.curtain"
+}

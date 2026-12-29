@@ -1,0 +1,878 @@
+{
+  "daf.xf": [
+    {
+      "name": "PACCAR MX265",
+      "path": "/def/vehicle/truck/daf.xf/engine/mx265.sii"
+    },
+    {
+      "name": "PACCAR MX300",
+      "path": "/def/vehicle/truck/daf.xf/engine/mx300.sii"
+    },
+    {
+      "name": "PACCAR MX340",
+      "path": "/def/vehicle/truck/daf.xf/engine/mx340.sii"
+    },
+    {
+      "name": "PACCAR MX375",
+      "path": "/def/vehicle/truck/daf.xf/engine/mx375.sii"
+    }
+  ],
+  "daf.xf_euro6": [
+    {
+      "name": "MX-11 270 Euro 6, 2017",
+      "path": "/def/vehicle/truck/daf.xf_euro6/engine/mx11_270.sii"
+    },
+    {
+      "name": "MX-11 320 Euro 6",
+      "path": "/def/vehicle/truck/daf.xf_euro6/engine/mx11_320.sii"
+    },
+    {
+      "name": "MX-11 330 Euro 6, 2017",
+      "path": "/def/vehicle/truck/daf.xf_euro6/engine/mx11_330.sii"
+    },
+    {
+      "name": "MX-13 303 Euro 6",
+      "path": "/def/vehicle/truck/daf.xf_euro6/engine/mx13_303.sii"
+    },
+    {
+      "name": "MX-11 330 Euro 6, 2017",
+      "path": "/def/vehicle/truck/daf.xf_euro6/engine/mx11_330.sii"
+    },
+    {
+      "name": "MX-13 340 Euro 6",
+      "path": "/def/vehicle/truck/daf.xf_euro6/engine/mx13_340.sii"
+    },
+    {
+      "name": "MX-13 355 Euro 6, 2017",
+      "path": "/def/vehicle/truck/daf.xf_euro6/engine/mx13_355.sii"
+    },
+    {
+      "name": "MX-13 375 Euro 6",
+      "path": "/def/vehicle/truck/daf.xf_euro6/engine/mx13_375.sii"
+    },
+    {
+      "name": "MX-13 390 Euro 6, 2017",
+      "path": "/def/vehicle/truck/daf.xf_euro6/engine/mx13_390.sii"
+    }
+  ],
+  "daf.xf_electric": [
+    {
+      "name": "PACCAR EX-D2 310",
+      "path": "/def/vehicle/truck/daf.xf_electric/engine/ex_d2_310.sii"
+    }
+  ],
+  "daf.2021": [
+    {
+      "name": "MX-11 270",
+      "path": "/def/vehicle/truck/daf.2021/engine/mx11_270.sii"
+    },
+    {
+      "name": "MX-11 300",
+      "path": "/def/vehicle/truck/daf.2021/engine/mx11_300.sii"
+    },
+    {
+      "name": "MX-11 330",
+      "path": "/def/vehicle/truck/daf.2021/engine/mx11_330.sii"
+    },
+    {
+      "name": "MX-13 315",
+      "path": "/def/vehicle/truck/daf.2021/engine/mx13_315.sii"
+    },
+    {
+      "name": "MX-13 355",
+      "path": "/def/vehicle/truck/daf.2021/engine/mx13_355.sii"
+    },
+    {
+      "name": "MX-13 390",
+      "path": "/def/vehicle/truck/daf.2021/engine/mx13_390.sii"
+    }
+  ],
+  "daf.xd": [
+    {
+      "name": "MX-11 220",
+      "path": "/def/vehicle/truck/daf.xd/engine/mx11_220.sii"
+    },
+    {
+      "name": "MX-11 251",
+      "path": "/def/vehicle/truck/daf.xd/engine/mx11_251.sii"
+    },
+    {
+      "name": "MX-11 270",
+      "path": "/def/vehicle/truck/daf.xd/engine/mx11_270.sii"
+    },
+    {
+      "name": "MX-13 300",
+      "path": "/def/vehicle/truck/daf.xd/engine/mx13_300.sii"
+    },
+    {
+      "name": "MX-13 330",
+      "path": "/def/vehicle/truck/daf.xd/engine/mx13_330.sii"
+    }
+  ],
+  "iveco.hiway": [
+    {
+      "name": "Cursor 11 420",
+      "path": "/def/vehicle/truck/iveco.hiway/engine/cursor11_420hp.sii"
+    },
+    {
+      "name": "Cursor 11 460",
+      "path": "/def/vehicle/truck/iveco.hiway/engine/cursor11_460hp.sii"
+    },
+    {
+      "name": "Cursor 13 500",
+      "path": "/def/vehicle/truck/iveco.hiway/engine/cursor13_500hp.sii"
+    },
+    {
+      "name": "Cursor 13 560",
+      "path": "/def/vehicle/truck/iveco.hiway/engine/cursor13_560hp.sii"
+    },
+    {
+      "name": "Cursor 9 310",
+      "path": "/def/vehicle/truck/iveco.hiway/engine/cursor9_310hp.sii"
+    },
+    {
+      "name": "Cursor 9 330",
+      "path": "/def/vehicle/truck/iveco.hiway/engine/cursor9_330hp.sii"
+    },
+    {
+      "name": "Cursor 9 360",
+      "path": "/def/vehicle/truck/iveco.hiway/engine/cursor9_360hp.sii"
+    },
+    {
+      "name": "Cursor 9 400",
+      "path": "/def/vehicle/truck/iveco.hiway/engine/cursor9_400hp.sii"
+    }
+  ],
+  "iveco.stralis": [
+    {
+      "name": "Cursor 10 420",
+      "path": "/def/vehicle/truck/iveco.stralis/engine/cursor10_420hp.sii"
+    },
+    {
+      "name": "Cursor 10 450",
+      "path": "/def/vehicle/truck/iveco.stralis/engine/cursor10_450hp.sii"
+    },
+    {
+      "name": "Cursor 13 500",
+      "path": "/def/vehicle/truck/iveco.stralis/engine/cursor13_500hp.sii"
+    },
+    {
+      "name": "Cursor 13 560",
+      "path": "/def/vehicle/truck/iveco.stralis/engine/cursor13_560hp.sii"
+    },
+    {
+      "name": "Cursor 8 310",
+      "path": "/def/vehicle/truck/iveco.stralis/engine/cursor8_310hp.sii"
+    },
+    {
+      "name": "Cursor 8 330",
+      "path": "/def/vehicle/truck/iveco.stralis/engine/cursor8_330hp.sii"
+    },
+    {
+      "name": "Cursor 8 360",
+      "path": "/def/vehicle/truck/iveco.stralis/engine/cursor8_360hp.sii"
+    }
+  ],
+  "iveco.sway": [
+    {
+      "name": "XCursor13 460",
+      "path": "/def/vehicle/truck/iveco.sway/engine/xc13_460hp.sii"
+    },
+    {
+      "name": "XCursor13 500",
+      "path": "/def/vehicle/truck/iveco.sway/engine/xc13_500hp.sii"
+    },
+    {
+      "name": "XCursor13 580",
+      "path": "/def/vehicle/truck/iveco.sway/engine/xc13_580hp.sii"
+    }
+  ],
+  "man.tgx": [
+    {
+      "name": "D2066 235",
+      "path": "/def/vehicle/truck/man.tgx/engine/d2066_235.sii"
+    },
+    {
+      "name": "D2066 265",
+      "path": "/def/vehicle/truck/man.tgx/engine/d2066_265.sii"
+    },
+    {
+      "name": "D2066 294",
+      "path": "/def/vehicle/truck/man.tgx/engine/d2066_294.sii"
+    },
+    {
+      "name": "D2676 324",
+      "path": "/def/vehicle/truck/man.tgx/engine/d2676_324.sii"
+    },
+    {
+      "name": "D2676 353",
+      "path": "/def/vehicle/truck/man.tgx/engine/d2676_353.sii"
+    },
+    {
+      "name": "D2676 397",
+      "path": "/def/vehicle/truck/man.tgx/engine/d2676_397.sii"
+    },
+    {
+      "name": "D2868 500",
+      "path": "/def/vehicle/truck/man.tgx/engine/d2868_500.sii"
+    }
+  ],
+  "man.tgx_euro6": [
+    {
+      "name": "D1556 LF09 243 Euro 6d",
+      "path": "/def/vehicle/truck/man.tgx_euro6/engine/d1556_243.sii"
+    },
+    {
+      "name": "D1556 LF08 265 Euro 6d",
+      "path": "/def/vehicle/truck/man.tgx_euro6/engine/d1556_265.sii"
+    },
+    {
+      "name": "D1556 LF07 294 Euro 6d",
+      "path": "/def/vehicle/truck/man.tgx_euro6/engine/d1556_294.sii"
+    },
+    {
+      "name": "D2066 LF67 265 Euro 6",
+      "path": "/def/vehicle/truck/man.tgx_euro6/engine/d2066_265.sii"
+    },
+    {
+      "name": "D2066 LF61 294 Euro 6",
+      "path": "/def/vehicle/truck/man.tgx_euro6/engine/d2066_294.sii"
+    },
+    {
+      "name": "D2676 LF53 309 Euro 6c",
+      "path": "/def/vehicle/truck/man.tgx_euro6/engine/d2676_309.sii"
+    },
+    {
+      "name": "D2676 LF26 324 Euro 6",
+      "path": "/def/vehicle/truck/man.tgx_euro6/engine/d2676_324.sii"
+    },
+    {
+      "name": "D2676 LF52 338 Euro 6c",
+      "path": "/def/vehicle/truck/man.tgx_euro6/engine/d2676_338.sii"
+    },
+    {
+      "name": "D2676 LF25 353 Euro 6",
+      "path": "/def/vehicle/truck/man.tgx_euro6/engine/d2676_353.sii"
+    },
+    {
+      "name": "D2676 LF51 368 Euro 6c",
+      "path": "/def/vehicle/truck/man.tgx_euro6/engine/d2676_368.sii"
+    },
+    {
+      "name": "D3876 LF02 382 Euro 6",
+      "path": "/def/vehicle/truck/man.tgx_euro6/engine/d3876_382.sii"
+    },
+    {
+      "name": "D3876 LF08 397 Euro 6d",
+      "path": "/def/vehicle/truck/man.tgx_euro6/engine/d3876_397.sii"
+    },
+    {
+      "name": "D3876 LF01 412 Euro 6",
+      "path": "/def/vehicle/truck/man.tgx_euro6/engine/d3876_412.sii"
+    },
+    {
+      "name": "D3876 LF07 427 Euro 6d",
+      "path": "/def/vehicle/truck/man.tgx_euro6/engine/d3876_427.sii"
+    },
+    {
+      "name": "D3876 LF03 471 Euro 6",
+      "path": "/def/vehicle/truck/man.tgx_euro6/engine/d3876_471.sii"
+    },
+    {
+      "name": "D3876 LF09 471 Euro 6d",
+      "path": "/def/vehicle/truck/man.tgx_euro6/engine/d3876_471a.sii"
+    }
+  ],
+  "man.tgx_2020": [
+    {
+      "name": "D1556 LF09 243 Euro 6d",
+      "path": "/def/vehicle/truck/man.tgx_2020/engine/d1556_243.sii"
+    },
+    {
+      "name": "D1556 LF08 265 Euro 6d",
+      "path": "/def/vehicle/truck/man.tgx_2020/engine/d1556_265.sii"
+    },
+    {
+      "name": "D1556 LF07 294 Euro 6d",
+      "path": "/def/vehicle/truck/man.tgx_2020/engine/d1556_294.sii"
+    },
+    {
+      "name": "D2676 LF80 316 Euro 6d",
+      "path": "/def/vehicle/truck/man.tgx_2020/engine/d2676_316.sii"
+    },
+    {
+      "name": "D2676 LF79 346 Euro 6d",
+      "path": "/def/vehicle/truck/man.tgx_2020/engine/d2676_346.sii"
+    },
+    {
+      "name": "D2676 LF78 375 Euro 6d",
+      "path": "/def/vehicle/truck/man.tgx_2020/engine/d2676_375.sii"
+    },
+    {
+      "name": "D3876 LF12 397 Euro 6d",
+      "path": "/def/vehicle/truck/man.tgx_2020/engine/d3876_397.sii"
+    },
+    {
+      "name": "D3876 LF11 427 Euro 6d",
+      "path": "/def/vehicle/truck/man.tgx_2020/engine/d3876_427.sii"
+    },
+    {
+      "name": "D3876 LF10 471 Euro 6d",
+      "path": "/def/vehicle/truck/man.tgx_2020/engine/d3876_471.sii"
+    }
+  ],
+  "mercedes.actros": [
+    {
+      "name": "OM 541 V6 BlueTec5 235",
+      "path": "/def/vehicle/truck/mercedes.actros/engine/1832ls.sii"
+    },
+    {
+      "name": "OM 541 V6 BlueTec5 265",
+      "path": "/def/vehicle/truck/mercedes.actros/engine/1836ls.sii"
+    },
+    {
+      "name": "OM 541 V6 BlueTec5 300",
+      "path": "/def/vehicle/truck/mercedes.actros/engine/1841ls.sii"
+    },
+    {
+      "name": "OM 541 V6 BlueTec5 320",
+      "path": "/def/vehicle/truck/mercedes.actros/engine/1844ls.sii"
+    },
+    {
+      "name": "OM 541 V6 BlueTec5 335",
+      "path": "/def/vehicle/truck/mercedes.actros/engine/1846ls.sii"
+    },
+    {
+      "name": "OM 541 V6 BlueTec5 350",
+      "path": "/def/vehicle/truck/mercedes.actros/engine/1848ls.sii"
+    },
+    {
+      "name": "OM 542 V8 BlueTec5 375",
+      "path": "/def/vehicle/truck/mercedes.actros/engine/1851ls.sii"
+    },
+    {
+      "name": "OM 542 V8 BlueTec5 405",
+      "path": "/def/vehicle/truck/mercedes.actros/engine/1855ls.sii"
+    },
+    {
+      "name": "OM 542 V8 BlueTec5 440",
+      "path": "/def/vehicle/truck/mercedes.actros/engine/1860ls.sii"
+    }
+  ],
+  "mercedes.actros2014": [
+    {
+      "name": "OM 471 Euro VI 310",
+      "path": "/def/vehicle/truck/mercedes.actros2014/engine/engine_1842.sii"
+    },
+    {
+      "name": "OM 471 Euro VI 330",
+      "path": "/def/vehicle/truck/mercedes.actros2014/engine/engine_1845.sii"
+    },
+    {
+      "name": "OM 471 Euro VI 350",
+      "path": "/def/vehicle/truck/mercedes.actros2014/engine/engine_1848.sii"
+    },
+    {
+      "name": "OM 471 Euro VI 375",
+      "path": "/def/vehicle/truck/mercedes.actros2014/engine/engine_1851.sii"
+    },
+    {
+      "name": "OM 473 Euro VI 380",
+      "path": "/def/vehicle/truck/mercedes.actros2014/engine/engine_1852.sii"
+    },
+    {
+      "name": "OM 473 Euro VI 425",
+      "path": "/def/vehicle/truck/mercedes.actros2014/engine/engine_1858.sii"
+    },
+    {
+      "name": "OM 473 Euro VI 460",
+      "path": "/def/vehicle/truck/mercedes.actros2014/engine/engine_1863.sii"
+    }
+  ],
+  "renault.magnum": [
+    {
+      "name": "440DXi Euro5",
+      "path": "/def/vehicle/truck/renault.magnum/engine/dxi13_440.sii"
+    },
+    {
+      "name": "480DXi Euro5",
+      "path": "/def/vehicle/truck/renault.magnum/engine/dxi13_480.sii"
+    },
+    {
+      "name": "520DXi Euro5",
+      "path": "/def/vehicle/truck/renault.magnum/engine/dxi13_520.sii"
+    }
+  ],
+  "renault.premium": [
+    {
+      "name": "380DXi Euro5",
+      "path": "/def/vehicle/truck/renault.premium/engine/dxi11_380.sii"
+    },
+    {
+      "name": "430DXi Euro5",
+      "path": "/def/vehicle/truck/renault.premium/engine/dxi11_430.sii"
+    },
+    {
+      "name": "460DXi Euro5",
+      "path": "/def/vehicle/truck/renault.premium/engine/dxi11_460.sii"
+    }
+  ],
+  "renault.t": [
+    {
+      "name": "DTI 11 380 Euro 6",
+      "path": "/def/vehicle/truck/renault.t/engine/dti11_380.sii"
+    },
+    {
+      "name": "DTI 11 430 Euro 6",
+      "path": "/def/vehicle/truck/renault.t/engine/dti11_430.sii"
+    },
+    {
+      "name": "DTI 11 460 Euro 6",
+      "path": "/def/vehicle/truck/renault.t/engine/dti11_460.sii"
+    },
+    {
+      "name": "DTI 13 440 Euro 6",
+      "path": "/def/vehicle/truck/renault.t/engine/dti13_440.sii"
+    },
+    {
+      "name": "DTI 13 480 Euro 6",
+      "path": "/def/vehicle/truck/renault.t/engine/dti13_480.sii"
+    },
+    {
+      "name": "DTI 13 520 Euro 6",
+      "path": "/def/vehicle/truck/renault.t/engine/dti13_520.sii"
+    }
+  ],
+  "renault.etech_t": [
+    {
+      "name": "330 KW",
+      "path": "/def/vehicle/truck/renault.etech_t/engine/330kw.sii"
+    },
+    {
+      "name": "490 KW",
+      "path": "/def/vehicle/truck/renault.etech_t/engine/490kw.sii"
+    }
+  ],
+  "scania.r": [
+    {
+      "name": "DC12 18 380 Euro 5",
+      "path": "/def/vehicle/truck/scania.r/engine/dc12_380.sii"
+    },
+    {
+      "name": "DC12 15 420 Euro 5",
+      "path": "/def/vehicle/truck/scania.r/engine/dc12_420.sii"
+    },
+    {
+      "name": "DC13 06 360 Euro 5",
+      "path": "/def/vehicle/truck/scania.r/engine/dc13_360.sii"
+    },
+    {
+      "name": "DC13 05 400 Euro 5",
+      "path": "/def/vehicle/truck/scania.r/engine/dc13_400.sii"
+    },
+    {
+      "name": "DC13 10 440 Euro 5",
+      "path": "/def/vehicle/truck/scania.r/engine/dc13_440.sii"
+    },
+    {
+      "name": "DC13 109 440 Euro 6",
+      "path": "/def/vehicle/truck/scania.r/engine/dc13_440_2.sii"
+    },
+    {
+      "name": "DC13 07 480 Euro 5",
+      "path": "/def/vehicle/truck/scania.r/engine/dc13_480.sii"
+    },
+    {
+      "name": "DC13 110 480 Euro 6",
+      "path": "/def/vehicle/truck/scania.r/engine/dc13_480_2.sii"
+    },
+    {
+      "name": "DC16 19 500 Euro 5 V8",
+      "path": "/def/vehicle/truck/scania.r/engine/dc16_500.sii"
+    },
+    {
+      "name": "DC16 18 560 Euro 5 V8",
+      "path": "/def/vehicle/truck/scania.r/engine/dc16_560.sii"
+    },
+    {
+      "name": "DC16 17 620 Euro 5 V8",
+      "path": "/def/vehicle/truck/scania.r/engine/dc16_620.sii"
+    },
+    {
+      "name": "DC16 21 730 Euro 5 EEV V8",
+      "path": "/def/vehicle/truck/scania.r/engine/dc16_730.sii"
+    }
+  ],
+  "scania.r_2016": [
+    {
+      "name": "DC13 149 370 Euro 6",
+      "path": "/def/vehicle/truck/scania.r_2016/engine/dc13_370.sii"
+    },
+    {
+      "name": "DC13 141 410 Euro 6",
+      "path": "/def/vehicle/truck/scania.r_2016/engine/dc13_410.sii"
+    },
+    {
+      "name": "DC13 176 420 Euro 6 SUPER",
+      "path": "/def/vehicle/truck/scania.r_2016/engine/dc13_420s.sii"
+    },
+    {
+      "name": "DC13 148 450 Euro 6",
+      "path": "/def/vehicle/truck/scania.r_2016/engine/dc13_450.sii"
+    },
+    {
+      "name": "DC13 175 460 Euro 6 SUPER",
+      "path": "/def/vehicle/truck/scania.r_2016/engine/dc13_460s.sii"
+    },
+    {
+      "name": "DC13 155 500 Euro 6",
+      "path": "/def/vehicle/truck/scania.r_2016/engine/dc13_500.sii"
+    },
+    {
+      "name": "DC13 174 500 Euro 6 SUPER",
+      "path": "/def/vehicle/truck/scania.r_2016/engine/dc13_500s.sii"
+    },
+    {
+      "name": "DC13 173 560 Euro 6 SUPER",
+      "path": "/def/vehicle/truck/scania.r_2016/engine/dc13_560s.sii"
+    },
+    {
+      "name": "DC16 116 520 Euro 6 V8",
+      "path": "/def/vehicle/truck/scania.r_2016/engine/dc16_520.sii"
+    },
+    {
+      "name": "DC16 117 580 Euro 6 V8",
+      "path": "/def/vehicle/truck/scania.r_2016/engine/dc16_580.sii"
+    },
+    {
+      "name": "DC16 121 590 Euro 6 V8",
+      "path": "/def/vehicle/truck/scania.r_2016/engine/dc16_590.sii"
+    },
+    {
+      "name": "DC16 118 650 Euro 6 V8",
+      "path": "/def/vehicle/truck/scania.r_2016/engine/dc16_650.sii"
+    },
+    {
+      "name": "DC16 122 660 Euro 6 V8",
+      "path": "/def/vehicle/truck/scania.r_2016/engine/dc16_660.sii"
+    },
+    {
+      "name": "DC16 107 730 Euro 6 V8",
+      "path": "/def/vehicle/truck/scania.r_2016/engine/dc16_730.sii"
+    },
+    {
+      "name": "DC16 123 770 Euro 6 V8",
+      "path": "/def/vehicle/truck/scania.r_2016/engine/dc16_770.sii"
+    }
+  ],
+  "scania.s_2016": [
+    {
+      "name": "DC13 149 370 Euro 6",
+      "path": "/def/vehicle/truck/scania.s_2016/engine/dc13_370.sii"
+    },
+    {
+      "name": "DC13 141 410 Euro 6",
+      "path": "/def/vehicle/truck/scania.s_2016/engine/dc13_410.sii"
+    },
+    {
+      "name": "DC13 176 420 Euro 6 SUPER",
+      "path": "/def/vehicle/truck/scania.s_2016/engine/dc13_420s.sii"
+    },
+    {
+      "name": "DC13 148 450 Euro 6",
+      "path": "/def/vehicle/truck/scania.s_2016/engine/dc13_450.sii"
+    },
+    {
+      "name": "DC13 175 460 Euro 6 SUPER",
+      "path": "/def/vehicle/truck/scania.s_2016/engine/dc13_460s.sii"
+    },
+    {
+      "name": "DC13 155 500 Euro 6",
+      "path": "/def/vehicle/truck/scania.s_2016/engine/dc13_500.sii"
+    },
+    {
+      "name": "DC13 174 500 Euro 6 SUPER",
+      "path": "/def/vehicle/truck/scania.s_2016/engine/dc13_500s.sii"
+    },
+    {
+      "name": "DC13 173 560 Euro 6 SUPER",
+      "path": "/def/vehicle/truck/scania.s_2016/engine/dc13_560s.sii"
+    },
+    {
+      "name": "DC16 116 520 Euro 6 V8",
+      "path": "/def/vehicle/truck/scania.s_2016/engine/dc16_520.sii"
+    },
+    {
+      "name": "DC16 117 580 Euro 6 V8",
+      "path": "/def/vehicle/truck/scania.s_2016/engine/dc16_580.sii"
+    },
+    {
+      "name": "DC16 121 590 Euro 6 V8",
+      "path": "/def/vehicle/truck/scania.s_2016/engine/dc16_590.sii"
+    },
+    {
+      "name": "DC16 118 650 Euro 6 V8",
+      "path": "/def/vehicle/truck/scania.s_2016/engine/dc16_650.sii"
+    },
+    {
+      "name": "DC16 122 660 Euro 6 V8",
+      "path": "/def/vehicle/truck/scania.s_2016/engine/dc16_660.sii"
+    },
+    {
+      "name": "DC16 107 730 Euro 6 V8",
+      "path": "/def/vehicle/truck/scania.s_2016/engine/dc16_730.sii"
+    },
+    {
+      "name": "DC16 123 770 Euro 6 V8",
+      "path": "/def/vehicle/truck/scania.s_2016/engine/dc16_770.sii"
+    }
+  ],
+  "scania.s_2024e": [
+    {
+      "name": "EM C3-6, 400kw",
+      "path": "/def/vehicle/truck/scania.s_2024e/engine/400kw.sii"
+    },
+    {
+      "name": "EM C3-6, 450kw",
+      "path": "/def/vehicle/truck/scania.s_2024e/engine/450kw.sii"
+    }
+  ],
+  "scania.streamline": [
+    {
+      "name": "DC12 18 380 Euro 5",
+      "path": "/def/vehicle/truck/scania.streamline/engine/dc12_380.sii"
+    },
+    {
+      "name": "DC12 15 420 Euro 5",
+      "path": "/def/vehicle/truck/scania.streamline/engine/dc12_420.sii"
+    },
+    {
+      "name": "DC13 114 360 Euro 5",
+      "path": "/def/vehicle/truck/scania.streamline/engine/dc13_360.sii"
+    },
+    {
+      "name": "DC13 116 370 Euro 6",
+      "path": "/def/vehicle/truck/scania.streamline/engine/dc13_370.sii"
+    },
+    {
+      "name": "DC13 113 400 Euro 5",
+      "path": "/def/vehicle/truck/scania.streamline/engine/dc13_400.sii"
+    },
+    {
+      "name": "DC13 115 410 Euro 6",
+      "path": "/def/vehicle/truck/scania.streamline/engine/dc13_410.sii"
+    },
+    {
+      "name": "DC13 112 440 Euro 5",
+      "path": "/def/vehicle/truck/scania.streamline/engine/dc13_440.sii"
+    },
+    {
+      "name": "DC13 109 440 Euro 6",
+      "path": "/def/vehicle/truck/scania.streamline/engine/dc13_440_2.sii"
+    },
+    {
+      "name": "DC13 124 450 Euro 6",
+      "path": "/def/vehicle/truck/scania.streamline/engine/dc13_450.sii"
+    },
+    {
+      "name": "DC13 111 480 Euro 5",
+      "path": "/def/vehicle/truck/scania.streamline/engine/dc13_480.sii"
+    },
+    {
+      "name": "DC13 110 480 Euro 6",
+      "path": "/def/vehicle/truck/scania.streamline/engine/dc13_480_2.sii"
+    },
+    {
+      "name": "DC13 125 490 Euro 6",
+      "path": "/def/vehicle/truck/scania.streamline/engine/dc13_490.sii"
+    },
+    {
+      "name": "DC16 19 500 Euro 5 V8",
+      "path": "/def/vehicle/truck/scania.streamline/engine/dc16_500.sii"
+    },
+    {
+      "name": "DC16 101 520 Euro 6 V8",
+      "path": "/def/vehicle/truck/scania.streamline/engine/dc16_520.sii"
+    },
+    {
+      "name": "DC16 18 560 Euro 5 V8",
+      "path": "/def/vehicle/truck/scania.streamline/engine/dc16_560.sii"
+    },
+    {
+      "name": "DC16 102 580 Euro 6 V8",
+      "path": "/def/vehicle/truck/scania.streamline/engine/dc16_580.sii"
+    },
+    {
+      "name": "DC16 17 620 Euro 5 V8",
+      "path": "/def/vehicle/truck/scania.streamline/engine/dc16_620.sii"
+    },
+    {
+      "name": "DC16 21 730 Euro 5 EEV V8",
+      "path": "/def/vehicle/truck/scania.streamline/engine/dc16_730.sii"
+    },
+    {
+      "name": "DC16 103 730 Euro 6 V8",
+      "path": "/def/vehicle/truck/scania.streamline/engine/dc16_730_2.sii"
+    }
+  ],
+  "volvo.fh_2021": [
+    {
+      "name": "D13K420 Euro 6D",
+      "path": "/def/vehicle/truck/volvo.fh_2021/engine/d13k420.sii"
+    },
+    {
+      "name": "D13K460 Euro 6D",
+      "path": "/def/vehicle/truck/volvo.fh_2021/engine/d13k460.sii"
+    },
+    {
+      "name": "D13K500 Euro 6D",
+      "path": "/def/vehicle/truck/volvo.fh_2021/engine/d13k500.sii"
+    },
+    {
+      "name": "D13K540 Euro 6D",
+      "path": "/def/vehicle/truck/volvo.fh_2021/engine/d13k540.sii"
+    },
+    {
+      "name": "D16K550 Euro 6D",
+      "path": "/def/vehicle/truck/volvo.fh_2021/engine/d16k550.sii"
+    },
+    {
+      "name": "D16K650 Euro 6D",
+      "path": "/def/vehicle/truck/volvo.fh_2021/engine/d16k650.sii"
+    },
+    {
+      "name": "D16K750 Euro 6D",
+      "path": "/def/vehicle/truck/volvo.fh_2021/engine/d16k750.sii"
+    }
+  ],
+  "volvo.fh_2024": [
+    {
+      "name": "D13S420A Euro 6E",
+      "path": "/def/vehicle/truck/volvo.fh_2024/engine/d13k420.sii"
+    },
+    {
+      "name": "D13S460A Euro 6E",
+      "path": "/def/vehicle/truck/volvo.fh_2024/engine/d13k460.sii"
+    },
+    {
+      "name": "D13S500A Euro 6E",
+      "path": "/def/vehicle/truck/volvo.fh_2024/engine/d13k500.sii"
+    },
+    {
+      "name": "D13S540A Euro 6E",
+      "path": "/def/vehicle/truck/volvo.fh_2024/engine/d13k540.sii"
+    },
+    {
+      "name": "D13T420A-TC Euro 6E",
+      "path": "/def/vehicle/truck/volvo.fh_2024/engine/d13t420a.sii"
+    },
+    {
+      "name": "D13T460A-TC Euro 6E",
+      "path": "/def/vehicle/truck/volvo.fh_2024/engine/d13t460a.sii"
+    },
+    {
+      "name": "D13T500A-TC Euro 6E",
+      "path": "/def/vehicle/truck/volvo.fh_2024/engine/d13t500a.sii"
+    },
+    {
+      "name": "D17A600 Euro 6E",
+      "path": "/def/vehicle/truck/volvo.fh_2024/engine/d17a600.sii"
+    },
+    {
+      "name": "D17A700 Euro 6E",
+      "path": "/def/vehicle/truck/volvo.fh_2024/engine/d17a700.sii"
+    },
+    {
+      "name": "D17A780 Euro 6E",
+      "path": "/def/vehicle/truck/volvo.fh_2024/engine/d17a780.sii"
+    }
+  ],
+  "volvo.fh16": [
+    {
+      "name": "D13C420 Euro 5 EEV",
+      "path": "/def/vehicle/truck/volvo.fh16/engine/d13c420.sii"
+    },
+    {
+      "name": "D13C460 Euro 5 EEV",
+      "path": "/def/vehicle/truck/volvo.fh16/engine/d13c460.sii"
+    },
+    {
+      "name": "D13C500 Euro 5 EEV",
+      "path": "/def/vehicle/truck/volvo.fh16/engine/d13c500.sii"
+    },
+    {
+      "name": "D13C540 Euro 5 EEV",
+      "path": "/def/vehicle/truck/volvo.fh16/engine/d13c540.sii"
+    },
+    {
+      "name": "D16G540 Euro 5 EEV",
+      "path": "/def/vehicle/truck/volvo.fh16/engine/d16g540.sii"
+    },
+    {
+      "name": "D16G600 Euro 5 EEV",
+      "path": "/def/vehicle/truck/volvo.fh16/engine/d16g600.sii"
+    },
+    {
+      "name": "D16G700 Euro 5 EEV",
+      "path": "/def/vehicle/truck/volvo.fh16/engine/d16g700.sii"
+    },
+    {
+      "name": "D16G750 Euro 5 EEV",
+      "path": "/def/vehicle/truck/volvo.fh16/engine/d16g750.sii"
+    }
+  ],
+  "volvo.fh16_2012": [
+    {
+      "name": "D13C420 Euro 5 EEV",
+      "path": "/def/vehicle/truck/volvo.fh16_2012/engine/d13c420.sii"
+    },
+    {
+      "name": "D13C460 Euro 5 EEV",
+      "path": "/def/vehicle/truck/volvo.fh16_2012/engine/d13c460.sii"
+    },
+    {
+      "name": "D13C500 Euro 5 EEV",
+      "path": "/def/vehicle/truck/volvo.fh16_2012/engine/d13c500.sii"
+    },
+    {
+      "name": "D13C540 Euro 5 EEV",
+      "path": "/def/vehicle/truck/volvo.fh16_2012/engine/d13c540.sii"
+    },
+    {
+      "name": "D13K460 Euro 6",
+      "path": "/def/vehicle/truck/volvo.fh16_2012/engine/d13k460.sii"
+    },
+    {
+      "name": "D16G540 Euro 5 EEV",
+      "path": "/def/vehicle/truck/volvo.fh16_2012/engine/d16g540.sii"
+    },
+    {
+      "name": "D16G600 Euro 5 EEV",
+      "path": "/def/vehicle/truck/volvo.fh16_2012/engine/d16g600.sii"
+    },
+    {
+      "name": "D16G700 Euro 5 EEV",
+      "path": "/def/vehicle/truck/volvo.fh16_2012/engine/d16g700.sii"
+    },
+    {
+      "name": "D16G750 Euro 5 EEV",
+      "path": "/def/vehicle/truck/volvo.fh16_2012/engine/d16g750.sii"
+    }
+  ],
+  "skoda.superb": [
+    {
+      "name": "1.8 TSI FMOD",
+      "path": "/def/vehicle/truck/skoda.superb/engine/18tsi.sii"
+    },
+    {
+      "name": "2.0 TDI FMOD",
+      "path": "/def/vehicle/truck/skoda.superb/engine/20tdi.sii"
+    }
+  ],
+  "t16shd": [
+    {
+      "name": "OM 470 FE Euro VI 335kW",
+      "path": "/def/vehicle/truck/t16shd/engine/om_470_fe1.sii"
+    }
+  ]
+}

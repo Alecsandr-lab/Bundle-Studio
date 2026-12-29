@@ -1,0 +1,15 @@
+trailer_def : _nameless.1dd.e2e5.7cc8 {
+ trailer: ""
+ gross_trailer_weight_limit: 63000
+ chassis_mass: 8500
+ body_mass: 0
+ axles: 6
+ volume: 120
+ body_type: container
+ chain_type: single
+ country_validity: 0
+ mass_ratio: 1
+ mass_ratio[0]: &3eae147b
+ length: &41b5999a
+ source_name: "trailer_def.scs.gooseneck.bdouble_3_3.container"
+}
