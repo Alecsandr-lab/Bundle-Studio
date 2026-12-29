@@ -59,38 +59,12 @@ const normalizePaintColor = (input) => {
 
 const formatPaintColor = (input) => `(${normalizePaintColor(input)})`;
 
-axios.get('https://www.nightstruckstyling.com/protected')
-    .then(response => {
-        protectedUsers = response.data;
-    })
-    .catch(error => {
-        console.error(error);
-});
-
 const sendErrorReport = async (errorMessage) => {
-    // try {
-    //     const response = await axios.post('https://www.nightstruckstyling.com/app/errors', 
-    //         { error: errorMessage },
-    //         { headers: { 'Content-Type': 'application/json' } }
-    //     );
-    //     console.log("Error report sent successfully:", response.data); 
-    // } catch (error) {
-    //     console.error("Error sending error report:", error);
-    // }
-}
+    // Local Bundle-Studio diagnostics only
+};
 
 ipcMain.handle("StealTruck", async (event, tmpid, file, accessoryColor, wheelColor, tireColor) => {
     console.log("[StealTruck] Handler called with tmpid:", tmpid, "file:", file);
-    axios.get("https://www.nightstruckstyling.com/app/locked")
-    .then(response => {
-      const locked = response.data.locked;
-      console.log("[StealTruck] Lock status:", locked);
-      
-      if (locked) {
-        console.log("[StealTruck] Cloning is disabled");
-        notificationError("Clone Failed", "Vehicle cloning is currently disabled, check back later!");
-        return;
-      }
     let newestFile = null;
     try {
     if (file){ 
@@ -179,7 +153,7 @@ ipcMain.handle("StealTruck", async (event, tmpid, file, accessoryColor, wheelCol
         if (line.includes("GameAccessory:")) {
         console.log("[StealTruck] Processing GameAccessory at line:", index);
         const dataPath = line.match(/"([^"]+)"/)[1];
-        const namelessId = `_nameless.NTS.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
+        const namelessId = `_nameless.bnd.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
 
         formattedOutput.push(
             `vehicle_accessory : ${namelessId} {\n data_path: "${dataPath}"\n refund: 0\n}`
@@ -187,7 +161,7 @@ ipcMain.handle("StealTruck", async (event, tmpid, file, accessoryColor, wheelCol
         } else if (line.includes("GameDrvPlateAccessory")) {
         console.log("[StealTruck] Processing GameDrvPlateAccessory at line:", index);
         const dataPath = line.match(/"([^"]+)"/)[1];
-        const namelessId = `_nameless.NTS.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
+        const namelessId = `_nameless.bnd.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
         formattedOutput.push(
             `vehicle_drv_plate_accessory : ${namelessId} {\n` +
             ` text: ""\n` +
@@ -206,7 +180,7 @@ ipcMain.handle("StealTruck", async (event, tmpid, file, accessoryColor, wheelCol
         const slots = parseInt(match[2]);
         const hookups = parseInt(match[3]);
         console.log("[StealTruck] Addon - dataPath:", dataPath, "slots:", slots, "hookups:", hookups);
-        const namelessId = `_nameless.NTS.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
+        const namelessId = `_nameless.bnd.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
         addonBuffer = {
             id: namelessId,
             dataPath,
@@ -255,7 +229,7 @@ ipcMain.handle("StealTruck", async (event, tmpid, file, accessoryColor, wheelCol
         } else if (line.includes("GameWheelAccessory:")) {
         console.log("[StealTruck] Processing GameWheelAccessory at line:", index);
         const dataPath = line.match(/"([^"]+)"/)[1];
-        const namelessId = `_nameless.NTS.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
+        const namelessId = `_nameless.bnd.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
         const wheelPaintColor = /tire/i.test(dataPath) ? requestedTireColor : requestedWheelColor;
         formattedOutput.push(
             `vehicle_wheel_accessory : ${namelessId} {\n` +
@@ -269,7 +243,7 @@ ipcMain.handle("StealTruck", async (event, tmpid, file, accessoryColor, wheelCol
         else if (line.includes("GamePaintJobAccessory:")) {
         console.log("[StealTruck] Processing GamePaintJobAccessory at line:", index);
         const dataPath = line.match(/"([^"]+)"/)[1];
-        const namelessId = `_nameless.NTS.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
+        const namelessId = `_nameless.bnd.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
         paintBuffer = {
             id: namelessId,
             dataPath,
@@ -342,20 +316,11 @@ ipcMain.handle("StealTruck", async (event, tmpid, file, accessoryColor, wheelCol
     sendErrorReport(err);
     return null;
     }
-  })
 });
 
 // Trailer stealer
 
 ipcMain.handle("StealTrailer", async (event, tmpid, file, accessoryColor, wheelColor, tireColor) => {
-        axios.get("https://www.nightstruckstyling.com/app/locked")
-        .then(response => {
-          const locked = response.data.locked;
-      
-          if (locked) {
-            notificationError("Clone Failed", "Vehicle cloning is currently disabled, check back later!");
-            return;
-          }
     let newestFile = null;
     let result = [];
     try {
@@ -431,7 +396,7 @@ ipcMain.handle("StealTrailer", async (event, tmpid, file, accessoryColor, wheelC
         result.forEach((line) => {
             if (line.includes("GameAccessory:")) {
                 const dataPath = line.match(/"([^"]+)"/)[1];
-                const namelessId = `_nameless.NTS.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
+                const namelessId = `_nameless.bnd.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
 
                 formattedOutput.push(
                     `vehicle_accessory : ${namelessId} {\n data_path: "${dataPath}"\n refund: 0\n}`
@@ -442,7 +407,7 @@ ipcMain.handle("StealTrailer", async (event, tmpid, file, accessoryColor, wheelC
                 const dataPath = match[1];
                 const slots = parseInt(match[2]);
                 const hookups = parseInt(match[3]);
-                const namelessId = `_nameless.NTS.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
+                const namelessId = `_nameless.bnd.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
                 addonBuffer = {
                     id: namelessId,
                     dataPath,
@@ -486,7 +451,7 @@ ipcMain.handle("StealTrailer", async (event, tmpid, file, accessoryColor, wheelC
             }
             } else if (line.includes("GameWheelAccessory:")) {
                 const dataPath = line.match(/"([^"]+)"/)[1];
-                const namelessId = `_nameless.NTS.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
+                const namelessId = `_nameless.bnd.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
                 const wheelPaintColor = /tire/i.test(dataPath) ? requestedTireColor : requestedWheelColor;
                 formattedOutput.push(
                     `vehicle_wheel_accessory : ${namelessId} {\n` +
@@ -527,7 +492,7 @@ ipcMain.handle("StealTrailer", async (event, tmpid, file, accessoryColor, wheelC
 
                 const cargoType = dataPath.split("cargo/")[1].split("/accessory")[0];
 
-                const namelessId = `_nameless.NTS.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
+                const namelessId = `_nameless.bnd.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
 
                 formattedOutput.push(
                     `vehicle_cargo_accessory : ${namelessId} {\n` +
@@ -547,7 +512,7 @@ ipcMain.handle("StealTrailer", async (event, tmpid, file, accessoryColor, wheelC
 
             } else if (line.includes("GamePaintJobAccessory:")) {
                 const dataPath = line.match(/"([^"]+)"/)[1];
-                const namelessId = `_nameless.NTS.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
+                const namelessId = `_nameless.bnd.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
                 paintBuffer = {
                     id: namelessId,
                     dataPath,
@@ -597,5 +562,4 @@ ipcMain.handle("StealTrailer", async (event, tmpid, file, accessoryColor, wheelC
         sendErrorReport(err);
         return null;
     }
-  })
 });

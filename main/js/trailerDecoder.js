@@ -473,7 +473,7 @@ async function promptUnitPlate(unitId, currentText) {
   const file = window.selectedFilePath;
   const rootId = currentDecodedState?.selectedChain?.rootId;
   if (!file || currentRawOverride) return;
-  const next = prompt('Введите новый текст госномера (например: ALM 777|russia или NTS 001|uk):', `${currentText}|uk`);
+  const next = prompt('Введите новый текст госномера (например: BUNDLE 777|russia или BND 001|uk):', `${currentText}|uk`);
   if (!next) return;
   const res = await window.electronAPI.ALM_UpdateTrailerChainPlate(file, rootId, unitId, next);
   if (res?.success) loadAndDecodeSave(rootId);

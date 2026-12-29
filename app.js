@@ -10,7 +10,7 @@ require('./routes/saveEdits/cloner');
 require('./routes/saveEdits/VehicleManager');
 require('./routes/saveEdits/TrailerBuilder');
 
-// Hybrid NTS x Project: ALM modules + Full 3-Trailer Decoder + Truck Registration
+// Bundle-Studio modules: Full 3-Trailer Decoder, Custom Trailers & Cargoes, Truck Registration & Project: ALM
 require('./routes/saveEdits/CustomTrailers');
 require('./routes/saveEdits/CustomCargoes');
 require('./routes/saveEdits/ThreeTrailerDecoder');

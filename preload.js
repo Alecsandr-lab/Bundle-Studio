@@ -17,7 +17,7 @@ contextBridge.exposeInMainWorld('electronAPI', {
 
   RetrieveSaves: () => ipcRenderer.invoke('RetrieveSaves'),
 
-  // Full 3-Trailer Decoder & Editor (NTS x ALM Hybrid)
+  // Full 3-Trailer Decoder & Editor (Bundle-Studio)
   ALM_DecodeThreeTrailers: (file, targetRootId, rawTextOverride) =>
     ipcRenderer.invoke('ALM:DecodeThreeTrailers', file, targetRootId, rawTextOverride),
   ALM_PreviewPresetThreeTrailers: (slotNames, hexColor) =>

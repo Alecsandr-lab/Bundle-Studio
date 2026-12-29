@@ -27,7 +27,7 @@ async function constructTruckData(data, plate, odometer) {
     });
     if (!filteredAccessories.some(accessory => steeringWheelDataPath.test(accessory))) {
         const steeringWheelData = `
-vehicle_addon_accessory : _nameless.nts.a75d.2b41 {
+vehicle_addon_accessory : _nameless.bnd.a75d.2b41 {
  slot_name: 0
  slot_hookup: 0
  data_path: "/def/vehicle/truck/scania.s_2016/accessory/steering_w/v8.sii"
@@ -99,7 +99,7 @@ async function constructMutltiTrailerData(data) {
     while ((match = trailerRegex.exec(data)) !== null) {
         const trailerName = match[1];
         const trailerBlock = match[0];
-        const namelessId = `_nameless.NTS.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
+        const namelessId = `_nameless.bnd.${Math.random().toString(16).slice(6, 10)}.${Math.random().toString(16).slice(6, 10)}`;
         trailerBlocks.push({ name: trailerName, block: trailerBlock, namelessId: namelessId, });
     }
 
@@ -132,7 +132,7 @@ slave_trailer: ${namelessIdOfNextTrailer}
 is_private: false
 trailer_body_wear: 0
 ${accessoriesString}
-license_plate: "<color value=FF000000><margin left=-15><img src=/material/ui/white.mat xscale=stretch yscale=stretch><ret><margin left=0><align hstyle=center vstyle=center><font xscale=1 yscale=1><color value=FFff0400>NTS</align></font></margin>|uk"
+license_plate: "<color value=FF000000><margin left=-15><img src=/material/ui/white.mat xscale=stretch yscale=stretch><ret><margin left=0><align hstyle=center vstyle=center><font xscale=1 yscale=1><color value=FFE78A4E>BUNDLE</align></font></margin>|uk"
 }
 ${block}
 `.trim();

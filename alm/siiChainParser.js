@@ -239,7 +239,7 @@ function indexSiiUnits(siiText) {
 }
 
 // ============================================================================
-// Databases Loader (Project-ALM + NTS)
+// Databases Loader (Bundle-Studio)
 // ============================================================================
 
 let cachedDatabases = null;

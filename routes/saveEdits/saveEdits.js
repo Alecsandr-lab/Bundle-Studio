@@ -392,14 +392,6 @@ ipcMain.handle("EditDecryptSave", (event, file, callback) => {
 });
 
 ipcMain.handle("EditTPCATS", (event, file, callback) => {
-    axios.get("https://www.nightstruckstyling.com/app/locked")
-    .then(response => {
-      const locked = response.data.locked;
-  
-      if (locked) {
-        notificationError("Edit Failed", "TPC is currently disabled, check back later!");
-        return;
-      }
     const documentsPath = app.getPath('documents');
     const ATSCams = path.join(documentsPath, "American Truck Simulator", "cams.txt");
     fs.readFile(ATSCams, "utf8", function (err, data) {
@@ -462,22 +454,9 @@ ipcMain.handle("EditTPCATS", (event, file, callback) => {
             });
         });
     });
-   })
-   .catch(error => {
-     console.error("Failed to fetch lock status:", error);
-     notificationError("Error", "Unable to check TPC status.");
-   });
 });
 
 function runEditTPCETS(file, callback, SuccessNotification = false) {
-    axios.get("https://www.nightstruckstyling.com/app/locked")
-    .then(response => {
-      const locked = response.data.locked;
-  
-      if (locked) {
-        notificationError("Edit Failed", "TPC is currently disabled, check back later!");
-        return;
-      }
     const documentsPath = app.getPath('documents');
     const ETSCams = path.join(documentsPath, "Euro Truck Simulator 2", "cams.txt");
     fs.readFile(ETSCams, "utf8", function (err, data) {
@@ -553,11 +532,6 @@ function runEditTPCETS(file, callback, SuccessNotification = false) {
             });
         });
     });
-   })
-   .catch(error => {
-     console.error("Failed to fetch lock status:", error);
-     notificationError("Error", "Unable to check TPC status.");
-   });
 }
 
 ipcMain.handle("EditTPCETS", (event, file, callback) => {

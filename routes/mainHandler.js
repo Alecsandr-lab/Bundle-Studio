@@ -51,7 +51,7 @@ ipcMain.handle("Copy", (event, text) => {
 });
 
 ipcMain.handle("Uninstall", () => {
-    shell.openPath("Uninstall ntsses.exe").rootPath;
+    shell.openPath("Uninstall Bundle-Studio.exe").rootPath;
     app.quit();
 })
 
